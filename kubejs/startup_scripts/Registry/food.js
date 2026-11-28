@@ -80,6 +80,7 @@ StartupEvents.registry('item', event => {
         .effect('minecraft:nausea', 1200*3, 0, 1.0)
         .effect('minecraft:blindness', 20, 0, 1.0)
         .effect('minecraft:darkness', 20, 0, 1.0)
+        .usingConvertsTo(Item.of('minecraft:flower_pot'))
         .alwaysEdible()
         .build()
 
@@ -93,6 +94,7 @@ StartupEvents.registry('item', event => {
         .saturation(0.6)
         .effect('minecraft:haste', 1200*3, 1, 1.0)
         .effect('kaleidoscope_cookery:warmth', 1200*1, 0, 1.0)
+        .usingConvertsTo(Item.of('minecraft:bowl'))
         .alwaysEdible()
         .build()
 
@@ -109,6 +111,16 @@ StartupEvents.registry('item', event => {
     event.createCustom(
         'csd:baba_meat_slice',
         () =>new $FoodWithEffectsItem(babameatFood)
+    )
+    //卡比
+    const kirbyeatFood = new $FoodBuilder()
+        .nutrition(10)
+        .saturation(1)
+        .build()
+
+    event.createCustom(
+        'csd:baba_meat_slice',
+        () =>new $FoodWithEffectsItem(kirbyeatFood)
     )
 })
 

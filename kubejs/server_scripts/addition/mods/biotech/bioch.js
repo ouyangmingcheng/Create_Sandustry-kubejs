@@ -21,7 +21,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_cardboard_box')
     .loops(8)
-    .id('csd:spider_deploying')
+    .id('kubejs:spider_deploying')
     //苦力怕
     C.sequenced_assembly(
         [
@@ -39,7 +39,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_cardboard_box')
     .loops(4)
-    .id('csd:creeper_deploying')
+    .id('kubejs:creeper_deploying')
 
     //猪灵
     C.sequenced_assembly(
@@ -59,7 +59,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_cardboard_box')
     .loops(4)
-    .id('csd:piglin_deploying')
+    .id('kubejs:piglin_deploying')
     //兔子
     C.sequenced_assembly(
         [
@@ -77,7 +77,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_cardboard_box')
     .loops(4)
-    .id('csd:rabbit_deploying')
+    .id('kubejs:rabbit_deploying')
     //骷髅
     C.sequenced_assembly(
         [
@@ -93,5 +93,5 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_cardboard_box')
     .loops(12)
-    .id('csd:skeleton_deploying')
+    .id('kubejs:skeleton_deploying')
 })

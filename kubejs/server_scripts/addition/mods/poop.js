@@ -73,7 +73,7 @@ ServerEvents.recipes(event =>{
             B: 'minecraft:quartz_block',
             C: 'csd:poop_hydraulic_engine'
         }
-    ).id('csd:kjs/poopsky_flush_toilet')
+    )
     S(
         'poopsky:golden_flush_toilet',
         [
@@ -85,7 +85,7 @@ ServerEvents.recipes(event =>{
             B: 'minecraft:gold_block',
             C: 'csd:ominous_mechanism'
         }
-    ).id('csd:kjs/poopsky_golden_flush_toilet')
+    )
     //马桶车
     event.remove({id:'poopsky:flush_toilet_cart'})
     event.remove({id:'poopsky:golden_flush_toilet_cart'})
@@ -98,7 +98,7 @@ ServerEvents.recipes(event =>{
             C: 'poopsky:flush_toilet',
             B: 'offroad:small_tire'
         }
-    ).id('csd:kjs/poopsky_flush_toilet_cart')
+    )
     S(
         'poopsky:golden_flush_toilet_cart',
         [
@@ -108,16 +108,16 @@ ServerEvents.recipes(event =>{
             C: 'poopsky:golden_flush_toilet',
             B: 'offroad:small_tire'
         }
-    ).id('csd:kjs/poopsky_golden_flush_toilet_cart')
+    )
     //天使方块<->天屎方块
     Sl(
         'angelus:angel_block',
         'poopsky:poopsky_block'
-    ).id('csd:kjs/angelus_angel_block')
+    )
     Sl(
         'poopsky:poopsky_block',
         'angelus:angel_block'
-    ).id('csd:kjs/poopsky_poopsky_block')
+    )
     //代币
     event.remove({id:'poopsky:token'})
     C.sequenced_assembly(
@@ -136,7 +136,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_token')
     .loops(4)
-    .id('csd:token')
+    .id('kubejs:token')
     //温床的诅咒
     event.remove({id:'poopsky:seedbed_curse'})
     const $PotionFluidHandler = Java.loadClass(
@@ -192,7 +192,7 @@ ServerEvents.recipes(event =>{
     )
     .loops(1)
     .transitionalItem('csd:incomplete_rainbow_toilet')
-    .id('csd:rainbow_toilet')
+    .id('kubejs:rainbow_toilet')
     //粪便锭
     S(
         'csd:poop_ingot',
@@ -205,7 +205,7 @@ ServerEvents.recipes(event =>{
             A: 'poopsky:poop',
             B: 'minecraft:copper_ingot'
         }
-    ).id('csd:kjs/csd_poop_ingot')
+    )
     //水力引擎->粪力引擎
     Sl(
         'csd:poop_hydraulic_engine',
@@ -215,7 +215,7 @@ ServerEvents.recipes(event =>{
             'csd:poop_ingot',
             'csd:poop_ingot'
         ]
-    ).id('csd:kjs/csd_poop_hydraulic_engine')
+    )
     //繁育箱
     event.remove({id:'poopsky:breeding_chest'})
     S(
@@ -230,7 +230,7 @@ ServerEvents.recipes(event =>{
             B: 'csd:poop_hydraulic_engine',
             C: 'minecraft:barrel'
         }
-    ).id('csd:kjs/poopsky_breeding_chest')
+    )
     //苍蝇桶
     event.remove({id:'poopsky:fly_barrel'})
     C.mechanical_crafting(

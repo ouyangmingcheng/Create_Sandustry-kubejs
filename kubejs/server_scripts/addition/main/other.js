@@ -31,7 +31,7 @@ ServerEvents.recipes(event =>{
             '#minecraft:coals'
         ]
 
-    ).id('csd:kjs/torch')
+    )
     //石头磨碎石
     C.crushing(
        [ CreateItem.of('poopsky:spall',0.2),
@@ -182,7 +182,7 @@ ServerEvents.recipes(event =>{
         results: [
             { id: 'poopsky:dragon_breath_chili' }
         ]
-    }).id('csd:dragon_breath_chili_infiltrating')
+    }).id('kubejs:dragon_breath_chili_infiltrating')
     event.remove({id: 'poopsky:sieve/cactus'})
     event.custom({
         type: 'laowu:infiltrating',
@@ -199,7 +199,7 @@ ServerEvents.recipes(event =>{
         results: [
             { id: 'poopsky:king_of_dragon_fruit' }
         ]
-    }).id('csd:king_of_dragon_fruit_infiltrating')
+    }).id('kubejs:king_of_dragon_fruit_infiltrating')
     //冰箱
     event.remove({id:'kaleidoscope_chinesefood:freezer'})
     S(
@@ -214,7 +214,7 @@ ServerEvents.recipes(event =>{
             B: '#c:chests',
             C: 'createcraftedbeginning:breeze_cooler'
         }
-    ).id('csd:kjs/kaleidoscope_chinesefood_freezer')
+    )
     //熬猪油
     K.stockpot(
         'csd:lard',
@@ -244,7 +244,7 @@ ServerEvents.recipes(event =>{
         ['csd:lard']
     )
         .replaceIngredient({ item: 'csd:lard' }, 'minecraft:flower_pot')
-        .id('csd:lard_to_oil')
+        .id('kubejs:lard_to_oil')
 
     //方解石
     event.custom({
@@ -289,7 +289,7 @@ ServerEvents.recipes(event =>{
             B: 'create:andesite_casing',
             C: 'minecraft:iron_ingot'
         }
-    ).id('csd:kjs/vintageimprovements_curving_press')
+    )
     //动力冲压机
     S(
         'create:mechanical_press',
@@ -302,7 +302,7 @@ ServerEvents.recipes(event =>{
             A: 'vintageimprovements:curving_press',
             B: 'minecraft:iron_ingot',
         }
-    ).id('csd:kjs/create_mechanical_press')
+    )
     //木棍->木板
     S(
         'minecraft:oak_planks',
@@ -314,7 +314,7 @@ ServerEvents.recipes(event =>{
         {
             A: 'minecraft:stick'
         }
-    ).id('csd:kjs/oak_planks')
+    )
 
     //闪电磨烈焰粉
     C.crushing(
@@ -324,7 +324,7 @@ ServerEvents.recipes(event =>{
         ],
         'touhou_little_maid:entity_placeholder[touhou_little_maid:recipe_id="spawn_lightning_bolt"]'
     )
-    .id('csd:blaze_powder_from_lightning_bolt')
+    .id('kubejs:blaze_powder_from_lightning_bolt')
     //粑粑肉制作
     D.compression_molding(
         'csd:bar_of_baba_meat',
@@ -335,12 +335,12 @@ ServerEvents.recipes(event =>{
             '#c:eggs'
         ]
     )
-    .id('csd:bar_of_baba_meat')
+    .id('kubejs:bar_of_baba_meat')
     K.steamer(
         '2x csd:baba_meat_slice',
         'csd:bar_of_baba_meat'
     )
-    .id('csd:baba_meat_slice')
+    .id('kubejs:baba_meat_slice')
     K.flex_stockpot(
         'csd:xiang_wan',
         [
@@ -349,7 +349,7 @@ ServerEvents.recipes(event =>{
         ],
         'water'
     )
-    .id('csd:flex_xiang_wan')
+    .id('kubejs:flex_xiang_wan')
     K.stockpot(
         'csd:xiang_wan',
         [
@@ -361,7 +361,7 @@ ServerEvents.recipes(event =>{
         ],
         'water'
     )
-    .id('csd:xiang_wan')
+    .id('kubejs:xiang_wan')
     //充能紫水晶
     //珍珠->末影珍珠
     C.mixing(
@@ -379,7 +379,17 @@ ServerEvents.recipes(event =>{
             'supplementaries:bomb'
         ]
     )
-    
+    //作者配方
+    C.mixing(
+        CreateItem('csd:kirby',0.1),
+        [
+            Fluid.of('creategearsandtavern:sakura_wine',250),
+            Fluid.of('create_biotech:liquid_living_slime',250),
+            'create:goggles',
+            'minecraft:pink_dye'
+
+        ]
+    )
 })
 
 

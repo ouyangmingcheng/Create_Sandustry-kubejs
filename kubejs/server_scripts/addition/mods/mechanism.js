@@ -24,7 +24,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_void_mechanism')
     .loops(4)
-    .id('csd:void_mechanism')
+    .id('kubejs:void_mechanism')
     //污秽构件
     C.sequenced_assembly(
 
@@ -48,7 +48,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_ominous_mechanism')
     .loops(4)
-    .id('csd:ominous_mechanism')
+    .id('kubejs:ominous_mechanism')
     //无用构件
     C.sequenced_assembly(
 
@@ -77,7 +77,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_useless_mechanism')
     .loops(2)
-    .id('csd:useless_mechanism')
+    .id('kubejs:useless_mechanism')
     //黄金phi
     C.sequenced_assembly(
         [
@@ -116,7 +116,7 @@ ServerEvents.recipes(event =>{
     )
     .loops(1)
     .transitionalItem('csd:incomplete_golden_phi')
-    .id('csd:golden_phi')
+    .id('kubejs:golden_phi')
 
     C.sequenced_assembly(
         [
@@ -131,5 +131,5 @@ ServerEvents.recipes(event =>{
     )
     .loops(1)
     .transitionalItem('csd:incomplete_seekdeep')
-    .id('csd:seekdeep')
+    .id('kubejs:seekdeep')
 })

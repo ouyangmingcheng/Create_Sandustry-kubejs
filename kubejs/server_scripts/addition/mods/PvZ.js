@@ -28,7 +28,7 @@ ServerEvents.recipes(event =>{
             A: 'horrrs_pvz:sunshine_gem',
             B: 'minecraft:iron_ingot'
         }
-    ).id('csd:kjs/horrrs_pvz_sun_ingot')
+    )
     //双发豌豆射手->豌豆射手
     event.recipes.minecraft.smithing_transform(
         'horrrs_pvz:peashooter_card',

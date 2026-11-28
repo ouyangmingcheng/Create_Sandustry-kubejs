@@ -1,4 +1,5 @@
 {
+    "block.csd.golden_moon_core": "Golden Moon Core",
     "item.csd.golden_maggot": "Golden Maggot",
     "trait.csd.golden_maggot_production": "Golden Maggot Production",
     "trait.csd.golden_maggot_production.description": "Retain both a fly's body and a piglin's head to automatically produce %3$s Golden Maggot(s) after a random delay of %1$s to %2$s seconds each cycle.",

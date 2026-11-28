@@ -69,7 +69,7 @@ ServerEvents.recipes(event =>{
             'minecraft:gold_nugget',
             'minecraft:gold_nugget',
         ]
-    ).id('csd:kjs/csd_golden_sandpaper')
+    )
 
 
 

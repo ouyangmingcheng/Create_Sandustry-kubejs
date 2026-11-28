@@ -53,6 +53,6 @@ ServerEvents.recipes(event => {
         .mode(5)
         .itemAsHead('poopsky:golden_poop')
         .headDamage(0)
-        .id('csd:curving/golden_poop')
+        .id('kubejs:curving/golden_poop')
     
 })

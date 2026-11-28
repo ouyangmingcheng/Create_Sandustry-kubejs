@@ -172,7 +172,7 @@ ServerEvents.recipes(event => {
     C.cutting(
         'csd:mold',
         'vintageimprovements:cast_iron_sheet'
-    ).id('csd:cutting/blank_mold')
+    ).id('kubejs:cutting/blank_mold')
 
     // Create all curving molds, including the trapdoor mold.
     PRESS_CURVING_HEADS.forEach(entry => {
@@ -187,7 +187,7 @@ ServerEvents.recipes(event => {
         .mode(5)
         .itemAsHead(entry.head)
         .headDamage(0)
-        .id('csd:curving/' + entry.mold + '_mold')
+        .id('kubejs:curving/' + entry.mold + '_mold')
     })
 
     // Sword, pickaxe and axe compression recipes.
@@ -214,7 +214,7 @@ ServerEvents.recipes(event => {
                 [outputId],
                 moldId,
                 ingredients
-            ).id('csd:compression_molding/' + materialId + '_' + tool.mold)
+            ).id('kubejs:compression_molding/' + materialId + '_' + tool.mold)
         })
     })
 
@@ -228,6 +228,6 @@ ServerEvents.recipes(event => {
             [entry.output],
             'csd:trapdoor',
             [entry.ingredient]
-        ).id('csd:compression_molding/trapdoor/' + recipeKey)
+        ).id('kubejs:compression_molding/trapdoor/' + recipeKey)
     })
 })

@@ -52,7 +52,7 @@ ServerEvents.recipes(event =>{
     V.vacuumizing('laowu:cat_fur', ['laowu:cat_pancake'])
         .secondaryFluidOutput(Fluid.of('laowu:hissing_gas', 250))
         .heated()
-        .id('csd:cat_pancake_vacuumizing')
+        .id('kubejs:cat_pancake_vacuumizing')
 
     //基金
     event.custom({
@@ -70,5 +70,5 @@ ServerEvents.recipes(event =>{
         results: [
             { id: 'csd:golden_cat' }
         ]
-    }).id('csd:golden_cat_infiltrating')
+    }).id('kubejs:golden_cat_infiltrating')
 })

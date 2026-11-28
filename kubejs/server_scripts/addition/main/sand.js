@@ -21,7 +21,7 @@ ServerEvents.recipes(event =>{
     [
         '4x createsandustry:sand_ball'
     ]
-   ).id('csd:kjs/sand')
+   )
     
     event.remove({output:'create:sand_paper'})
     event.remove({output:'minecraft:sandstone'})
@@ -34,7 +34,7 @@ ServerEvents.recipes(event =>{
             'minecraft:sand',
             'minecraft:sand'
         ]
-    ).id('csd:kjs/createsandustry_hardened_sand')
+    )
     //砂纸
     Sl(
         'create:sand_paper[damage=7]',
@@ -42,7 +42,7 @@ ServerEvents.recipes(event =>{
             'createsandustry:hardened_sand',
             'createsandustry:hardened_sand'
         ]
-    ).id('csd:kjs/create_sand_paper')
+    )
     //铁砂纸
     Sl(
         'csd:iron_sandpaper',
@@ -50,7 +50,7 @@ ServerEvents.recipes(event =>{
             'create:sand_paper',
             'create:iron_sheet'
         ]
-    ).id('csd:kjs/csd_iron_sandpaper')
+    )
     //砂纸->纸
     C.splashing(
         [
@@ -93,7 +93,7 @@ ServerEvents.recipes(event =>{
             'minecraft:sand',
             'minecraft:sand'
         ]
-    ).id('csd:kjs/sandstone')
+    )
     //砂纸磨砂纸
     C.sandpaper_polishing(
         
@@ -216,7 +216,7 @@ ServerEvents.recipes(event =>{
             'createsandustry:petrified_sand',
             'createsandustry:petrified_sand'
         ]
-    ).id('csd:kjs/andesite')
+    )
     //砂纸->砂带
     event.remove('vintageimprovements:craft/grinder_belt')
     S(
@@ -229,7 +229,7 @@ ServerEvents.recipes(event =>{
         {
             A: 'create:sand_paper[unbreakable={}]'
         }
-    ).id('csd:kjs/vintageimprovements_grinder_belt')
+    )
     //魔法脆角：最下排中间改为猫面团
     event.remove({id:'kaleidoscope_world_liquor:magic_crispy_corner'})
     event.shaped(
