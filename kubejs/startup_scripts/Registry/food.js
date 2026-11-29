@@ -113,14 +113,17 @@ StartupEvents.registry('item', event => {
         () =>new $FoodWithEffectsItem(babameatFood)
     )
     //卡比
-    const kirbyeatFood = new $FoodBuilder()
-        .nutrition(10)
-        .saturation(1)
-        .build()
+    event.createCustom('csd:kirby', () => {
+        const kirbyeatFood = new $FoodBuilder()
+            .nutrition(10)
+            .saturation(1)
+            .effect('kaleidoscope_nether:star_blessing', 1200*1, 0, 1.0)
+            .effect('minecraft:saturation', 1200*10, 0, 1.0)
+            .effect('create_biotech:bouncing', 1200*10, 0, 1.0)
+            .usingConvertsTo(Item.of('csd:golden_moon_core'))
+            .build()
 
-    event.createCustom(
-        'csd:baba_meat_slice',
-        () =>new $FoodWithEffectsItem(kirbyeatFood)
-    )
+        return new $FoodWithEffectsItem(kirbyeatFood)
+    })
 })
 

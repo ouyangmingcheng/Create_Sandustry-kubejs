@@ -70,6 +70,11 @@ ServerEvents.recipes(event =>{
             'minecraft:gold_nugget',
         ]
     )
+    //猫屎淘金
+    C.splashing(
+        CreateItem.of('minecraft:gold_nugget',0.1),
+        'createsandustry:mysterious_lump'
+    )
 
 
 

@@ -164,8 +164,13 @@ ServerEvents.recipes(event =>{
         'poopsky:poop',
         'csd:poop',
         Fluid.of('poopsky:urine',888)
+    ).heatRequirement('heated')
+    D.compression_molding(
+        'poopsky:poop',
+        'csd:poop',
+        '8x createsandustry:mysterious_lump'
     )
-    .heatRequirement('heated')
+    
     //彩虹厕所
     event.remove({id:'poopsky:hard_toilet_from_rainbow'})
     C.sequenced_assembly(
@@ -249,4 +254,20 @@ ServerEvents.recipes(event =>{
             D: 'minecraft:barrel'
         }
     )
+    //黄金大便
+    event.remove({id:"poopsky:golden_shit_from_golden_poop"})
+    //扭蛋机
+    event.remove({id:'poopsky:gacha_machine'})
+    C.sequenced_assembly(
+        'poopsky:gacha_machine',
+        'csd:ominous_mechanism',
+        [
+            C.deploying('csd:incomplete_gacha_machine',['csd:incomplete_gacha_machine','create:iron_sheet']),
+            C.deploying('csd:incomplete_gacha_machine',['csd:incomplete_gacha_machine',Ingredient.of('#c:glass_panes')]),
+            C.deploying('csd:incomplete_gacha_machine',['csd:incomplete_gacha_machine',Ingredient.of('#c:foods/eggs')]),
+        ]
+    )
+    .transitionalItem('csd:incomplete_gacha_machine')
+    .loops(12)
+    .id("csd:gacha_machine")
 })

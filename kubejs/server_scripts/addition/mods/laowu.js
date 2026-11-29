@@ -71,4 +71,9 @@ ServerEvents.recipes(event =>{
             { id: 'csd:golden_cat' }
         ]
     }).id('kubejs:golden_cat_infiltrating')
+    //吞噬猫
+    C.deploying(
+        'laowu:devouring_cat',
+        ['laowu:cat_ball','csd:void_mechanism']
+    )
 })

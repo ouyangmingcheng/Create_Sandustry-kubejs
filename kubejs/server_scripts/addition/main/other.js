@@ -380,16 +380,19 @@ ServerEvents.recipes(event =>{
         ]
     )
     //作者配方
-    C.mixing(
-        CreateItem('csd:kirby',0.1),
+    V.vacuumizing(
+        CreateItem.of('csd:kirby',0.1),
         [
             Fluid.of('creategearsandtavern:sakura_wine',250),
             Fluid.of('create_biotech:liquid_living_slime',250),
             'create:goggles',
-            'minecraft:pink_dye'
-
+            'minecraft:pink_dye',
+            'createsandustry:moonhop'
         ]
     )
+    .heatRequirement("superheated")
+    .id("kirby")
+
 })
 
 

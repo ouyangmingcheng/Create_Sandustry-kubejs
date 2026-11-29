@@ -9,13 +9,13 @@
     "item.csd.golden_egg": "金蛋",
     "item.csd.golden_kitchen_shovel": "金锅铲",
     "item.csd.golden_cat": "基金",
-    "block.csd.golden_moon_core": "金色星核",
     "item.csd.bar_of_baba_meat": "粑粑肉棒",
     "item.csd.charged_amethyst_shard": "充能紫水晶",
     "item.csd.pearl": "珍珠",
-    "item.csd.kirby": "Minechai",
     "item.csd.poop_ingot": "粪便锭",
     "item.csd.poop_hydraulic_engine": "粪力引擎",
+
+
     "item.csd.plant_downgrade_smithing_template": "植物降级锻造模板",
     "item.csd.plant_downgrade_smithing_template.tooltip.summary": "用于在_锻造台_中对_植物卡片_进行降级。",
     "item.csd.plant_downgrade_smithing_template.tooltip.condition1": "使用方式",
@@ -32,6 +32,9 @@
     "item.csd.smithing_template.plant_upgrade_smithing_template.base_slot_description": "放入植物卡片",
     "item.csd.smithing_template.plant_upgrade_smithing_template.ingredients": "阳光锭",
     "item.csd.smithing_template.plant_upgrade_smithing_template.ingredient_slot_description": "放入阳光锭",
+
+    "block.csd.golden_moon_core.tooltip.summary": "神秘粉色生物在外太空吞下的星球，_金光闪闪_",
+    "item.csd.ominous_mechanism.tooltip.summary": "_污秽_却孕育着_生命_",
 
 
     "fluid_type.csd.molten_gold": "熔融金",
@@ -52,12 +55,15 @@
     "item.csd.incomplete_golden_phi": "未完成的φ",
     "item.csd.seekdeep": "金鲸",
     "item.csd.incomplete_seekdeep": "鲸鲸",
+
+
     "item.csd.incomplete_cardboard_box": "正在组装的生物纸箱",
     "item.csd.incomplete_cardboard_box_captured": "正在组装的生物纸箱",
     "item.csd.incomplete_warp_stone":"未完成的传送石",
     "item.csd.incomplete_mini_phantom":"未完成的运输幻翼",
     "item.csd.incomplete_token":"未完成的代币",
     "item.csd.incomplete_rainbow_toilet":"未完成的彩虹厕所",
+    "item.csd.incomplete_gacha_machine_toilet":"未完成的扭蛋机",
 
 
     "item.csd.sea_sand_noodles": "海沙子面",   
@@ -75,6 +81,11 @@
     "tooltip.csd.xiang_wan.maxim": "川南地区逢年过节必不可少的硬菜之一",
     "item.csd.baba_meat_slice": "粑粑肉",
     "tooltip.csd.baba_meat_slice.maxim": "“粑(耙)”字在西南官话中意为软糯黏连",
+    "item.csd.kirby": "Minechai",
+    "tooltip.csd.kirby.maxim": "你不会真想吃掉我吧？",
+    
+    
+    "block.csd.golden_moon_core": "金色星核",
 
 
 
