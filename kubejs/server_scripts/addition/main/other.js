@@ -363,6 +363,13 @@ ServerEvents.recipes(event =>{
     )
     .id('kubejs:xiang_wan')
     //充能紫水晶
+    event.custom({
+        type: 'createaddition:charging',
+        ingredients: [{ item: 'minecraft:amethyst_shard' }],
+        results: [{ id: 'csd:charged_amethyst_shard', count: 1 }],
+        energy: 4000,
+        max_charge_rate: 200
+    }).id('csd:charging/charged_amethyst_shard')
     //珍珠->末影珍珠
     C.mixing(
         CreateItem.of('minecraft:ender_pearl',0.5),

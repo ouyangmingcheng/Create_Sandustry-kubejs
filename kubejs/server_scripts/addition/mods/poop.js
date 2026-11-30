@@ -118,7 +118,7 @@ ServerEvents.recipes(event =>{
         'poopsky:poopsky_block',
         'angelus:angel_block'
     )
-    //代币
+    //代币(Token)
     event.remove({id:'poopsky:token'})
     C.sequenced_assembly(
 
@@ -136,7 +136,66 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_token')
     .loops(4)
-    .id('kubejs:token')
+    .id('csd:token')
+    //土豆服务器->Token
+    V.vacuumizing(
+       [
+            'poopsky:token',
+            'csd:incomplete_potato_server[create:sequenced_assembly={id:"csd:potato_server",progress:0.0625f,step:1}]',
+            CreateItem.of('create:integrated_circuit',0.8), 
+       ],
+       [
+            'create:integrated_circuit',
+            'fluidlogistics:potato_server',
+            Fluid.of('fluidlogistics:powder_snow',1000)
+       ]
+    )
+    .secondaryFluidOutput(Fluid.of('minecraft:water',1000))
+    .id("csd:token_vacuumizing")
+    //土豆服务器
+    event.remove({id:'fluidlogistics:potato_server'})
+    C.sequenced_assembly(
+        'fluidlogistics:potato_server',
+        'create:copper_casing',
+        [
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server','create:precision_mechanism']),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')]),
+            C.deploying('csd:incomplete_potato_server',['csd:incomplete_potato_server',Ingredient.of('#c:crops/potato')])
+        ]
+    )
+    .loops(1)
+    .transitionalItem('csd:incomplete_potato_server')
+    .id("csd:potato_server")
+    
+    //紫晶芯片
+    C.mechanical_crafting(
+        'csd:amethyst_integrated_circuit',
+        [
+            ' BAB ',
+            'DEEED',
+            'BDBDB'
+        ],
+        {
+            A: 'createcraftedbeginning:amethyst_crystal_sheet',
+            B: 'createaddition:capacitor',
+            D: 'create:electron_tube',
+            E: 'createaddition:electrum_nugget'
+        }
+    )
+
     //温床的诅咒
     event.remove({id:'poopsky:seedbed_curse'})
     const $PotionFluidHandler = Java.loadClass(
@@ -197,7 +256,7 @@ ServerEvents.recipes(event =>{
     )
     .loops(1)
     .transitionalItem('csd:incomplete_rainbow_toilet')
-    .id('kubejs:rainbow_toilet')
+    .id('csd:rainbow_toilet')
     //粪便锭
     S(
         'csd:poop_ingot',

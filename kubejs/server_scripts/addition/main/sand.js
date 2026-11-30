@@ -230,21 +230,28 @@ ServerEvents.recipes(event =>{
             A: 'create:sand_paper[unbreakable={}]'
         }
     )
-    //魔法脆角：最下排中间改为猫面团
-    event.remove({id:'kaleidoscope_world_liquor:magic_crispy_corner'})
-    event.shaped(
-        'kaleidoscope_twilight:magic_crispy_corner',
+    //残渣+灰烬+富钙粉=生玻璃料,烧玻璃
+    Sl(
+        '2x csd:glass_batch',
         [
-            'III',
-            'ILI',
-            'IDI'
-        ],
-        {
-            I: 'minecraft:gold_nugget',
-            L: 'minecraft:cookie',
-            D: 'laowu:cat_dough'
-        }
-    ).id('kaleidoscope_world_liquor:magic_crispy_corner')
+            'create_aquatic_ambitions:calcium_rich_powder',
+            '#c:ash',
+            'createsandustry:residue',
+            'createsandustry:residue',
+            'createsandustry:residue',
+            'createsandustry:residue'
+        ]
+    )
+    .id("csd:glass_batch")
+    event.remove({id:'minecraft:glass'})
+    event.smelting(
+        'minecraft:glass',
+        'csd:glass_batch',
+        1,
+        40
+    )
+    .id("csd:glass")
+  
 })
 
 

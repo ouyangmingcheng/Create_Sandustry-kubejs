@@ -14,6 +14,8 @@
     "item.csd.pearl": "珍珠",
     "item.csd.poop_ingot": "粪便锭",
     "item.csd.poop_hydraulic_engine": "粪力引擎",
+    "item.csd.glass_batch": "生玻璃料",
+    "item.csd.amethyst_integrated_circuit": "紫晶芯片",
 
 
     "item.csd.plant_downgrade_smithing_template": "植物降级锻造模板",
@@ -55,6 +57,8 @@
     "item.csd.incomplete_golden_phi": "未完成的φ",
     "item.csd.seekdeep": "金鲸",
     "item.csd.incomplete_seekdeep": "鲸鲸",
+    "item.create.integrated_circuit": "集成电路",
+    "item.csd.incomplete_integrated_circuit": "未完成的集成电路",
 
 
     "item.csd.incomplete_cardboard_box": "正在组装的生物纸箱",
@@ -64,6 +68,7 @@
     "item.csd.incomplete_token":"未完成的代币",
     "item.csd.incomplete_rainbow_toilet":"未完成的彩虹厕所",
     "item.csd.incomplete_gacha_machine_toilet":"未完成的扭蛋机",
+    "item.csd.incomplete_potato_server":"未完成的土豆服务器",
 
 
     "item.csd.sea_sand_noodles": "海沙子面",   

@@ -1,25 +1,45 @@
 //物品名称配色
-//金色(0xFFAA00)，粉色(0xFF80B5)，屎色(0x986126)
+//金色(0xFFAA00)，粉色(0xFF80B5)，屎色(0x986126)，紫色(0xFF55FF)，土豆色(0xD4A64A)
 ItemEvents.modification(event => {
+    //卡比
     event.modify('csd:kirby', item => {
         item.setItemName(Text.translate('item.csd.kirby').withColor(0xFF80B5))
     })
+    //金色星核
     event.modify('csd:golden_moon_core', item => {
         item.setItemName(Text.translate('block.csd.golden_moon_core').withColor(0xFFAA00))
     })
+    //污秽构件
     event.modify('csd:ominous_mechanism', item => {
         item.setItemName(Text.translate('item.csd.ominous_mechanism').withColor(0x986126))
     })
+    //金粪便
     event.modify('poopsky:golden_poop', item => {
         item.setItemName(Text.translate('item.poopsky.golden_poop').withColor(0xFFAA00))
     })
+    //扭蛋机
+    event.modify('poopsky:gacha_machine', item => {
+        item.setItemName(Text.translate('block.poopsky.gacha_machine').withColor(0xFF55FF))
+    })
+    //土豆服务器
+    event.modify('fluidlogistics:potato_server', item => {
+        item.setItemName(Text.translate('block.fluidlogistics.potato_server').withColor(0xD4A64A))
+    })
+    //紫晶芯片
+    event.modify('csd:amethyst_integrated_circuit', item => {
+        item.setItemName(Text.translate('item.csd.amethyst_integrated_circuit').withColor(0xFF55FF))
+    })
+    //集成电路
+    event.modify('create:integrated_circuit', item => {
+        item.setItemName(Text.translate('item.create.integrated_circuit').withColor(0xFFAA00))
+    })
+    
     
 })
 
 //机械动力风Tooltip
 
 CreateTooltipEvents.register(event => {
-    event.add('csd:iron_sandpaper', 'STANDARD_CREATE')
     event.addWithKey(
         'csd:plant_downgrade_smithing_template',
         'STANDARD_CREATE',

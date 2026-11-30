@@ -1,0 +1,34 @@
+ServerEvents.recipes(event =>{
+
+    event.custom(
+                    {
+            "type": "minecraft:crafting_shaped",
+            "pattern": [
+                "IGI",
+                "CAC",
+                "IEI"
+            ],
+            "key": {
+                "I": {
+                "tag": "c:plates/iron"
+                },
+                "G": {
+                "tag": "c:glass_blocks/tinted"
+                },
+                "C": {
+                "tag": "c:plates/copper"
+                },
+                "A": {
+                "item": "csd:amethyst_integrated_circuit"
+                },
+                "E": {
+                "item": "create:electron_tube"
+                }
+            },
+            "result": {
+                "count": 1,
+                "id": "createcraftedbeginning:laser_emitter"
+            }
+        }
+    )
+})

@@ -18,6 +18,7 @@ StartupEvents.registry('item', event =>{
     event.create("csd:incomplete_token","create:sequenced_assembly")
     event.create("csd:incomplete_rainbow_toilet","create:sequenced_assembly")
     event.create("csd:incomplete_gacha_machine","create:sequenced_assembly")
+    event.create("csd:incomplete_potato_server","create:sequenced_assembly")
     //普通物品
     event.create("csd:bar_of_baba_meat")
     event.create("csd:charged_amethyst_shard")
@@ -28,11 +29,14 @@ StartupEvents.registry('item', event =>{
     event.create("csd:poop_hydraulic_engine")
     event.create("csd:golden_egg")
     event.create("csd:golden_cat")
+    event.create("csd:glass_batch")
+    event.create("csd:amethyst_integrated_circuit")
     //序列组装（完整）
     event.create("csd:golden_phi")
     event.create("csd:incomplete_golden_phi","create:sequenced_assembly")
     event.create("csd:seekdeep")
     event.create("csd:incomplete_seekdeep","create:sequenced_assembly")
+    
     
     //锻造模板
     event.create("csd:plant_downgrade_smithing_template","smithing_template")
@@ -54,7 +58,11 @@ StartupEvents.registry('item', event =>{
     
     //黄金锅铲
     const KitchenShovelItem = Java.loadClass('com.github.ysbbbbbb.kaleidoscopecookery.item.KitchenShovelItem')
-    event.createCustom('csd:golden_kitchen_shovel', () => new KitchenShovelItem())
+    event.createCustom('csd:golden_kitchen_shovel', () => new KitchenShovelItem()) 
+    //集成电路
+    event.create("create:integrated_circuit")
+        .texture('create:item/integrated_circuit')
+    event.create("csd:incomplete_integrated_circuit","create:sequenced_assembly")
 })
 
 
