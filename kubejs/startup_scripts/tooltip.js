@@ -1,5 +1,5 @@
 //物品名称配色
-//金色(0xFFAA00)，粉色(0xFF80B5)，屎色(0x986126)，紫色(0xFF55FF)，土豆色(0xD4A64A)
+//金色(0xFFAA00)，粉色(0xFF80B5)，屎色(0x986126)，紫色(0xFF55FF)，土豆色(0xD4A64A)，红色(0xFF5555)
 ItemEvents.modification(event => {
     //卡比
     event.modify('csd:kirby', item => {
@@ -33,6 +33,16 @@ ItemEvents.modification(event => {
     event.modify('create:integrated_circuit', item => {
         item.setItemName(Text.translate('item.create.integrated_circuit').withColor(0xFFAA00))
     })
+    //金鲸
+    event.modify('csd:seekdeep', item => {
+        item.setItemName(Text.translate('item.csd.seekdeep').withColor(0xFF5555))
+    })
+    
+    //金基米
+    event.modify('laowu:cat_roly_poly', item => {
+        item.setItemName(Text.translate('item.laowu.cat_roly_poly').withColor(0xFFAA00))
+    })
+    
     
     
 })
@@ -59,5 +69,10 @@ CreateTooltipEvents.register(event => {
         'csd:ominous_mechanism',
         'STANDARD_CREATE',
         'item.csd.ominous_mechanism'
+    )
+    event.addWithKey(
+        'csd:burning_coal',
+        'STANDARD_CREATE',
+        'item.csd.burning_coal'
     )
 })

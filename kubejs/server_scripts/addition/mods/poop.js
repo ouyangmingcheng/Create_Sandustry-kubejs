@@ -129,13 +129,13 @@ ServerEvents.recipes(event =>{
         [ 
            
             C.deploying('csd:incomplete_token',['csd:incomplete_token','poopsky:roundworm']),
-            C.deploying('csd:incomplete_token',['csd:incomplete_token','jackseconomy:dollar_bill']),
+            C.deploying('csd:incomplete_token',['csd:incomplete_token','jackseconomy:five_dollar_bill']),
             C.deploying('csd:incomplete_token',['csd:incomplete_token','minecraft:emerald']),
         ]
               
     )
     .transitionalItem('csd:incomplete_token')
-    .loops(4)
+    .loops(66)
     .id('csd:token')
     //土豆服务器->Token
     V.vacuumizing(
@@ -315,6 +315,27 @@ ServerEvents.recipes(event =>{
     )
     //黄金大便
     event.remove({id:"poopsky:golden_shit_from_golden_poop"})
+    //粪便块
+    event.remove({id:'poopsky:golden_poop_block_from_golden_poop'})
+    event.remove({id:'poopsky:poop_block_from_poop'})
+    Sl(
+        'poopsky:golden_poop_block',
+        [
+            'poopsky:golden_shit',
+            'poopsky:golden_shit',
+            'poopsky:golden_shit',
+            'poopsky:golden_shit'
+        ]
+    ).id("csd:golden_poop_block")
+    Sl(
+        'poopsky:poop_block',
+        [
+            'poopsky:shit',
+            'poopsky:shit',
+            'poopsky:shit',
+            'poopsky:shit'
+        ]
+    ).id("csd:poop_block")
     //扭蛋机
     event.remove({id:'poopsky:gacha_machine'})
     C.sequenced_assembly(

@@ -23,7 +23,7 @@ ServerEvents.recipes(event =>{
     ]
    )
     
-    event.remove({output:'create:sand_paper'})
+    
     event.remove({output:'minecraft:sandstone'})
     //硬化沙子
     event.remove({output:'minecraft:suspicious_sand'})

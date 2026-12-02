@@ -1,5 +1,6 @@
 ServerEvents.recipes(event =>{
-
+    //激光发射器
+    event.remove({id:'createcraftedbeginning:crafting/opticalpower/laser_emitter'})
     event.custom(
                     {
             "type": "minecraft:crafting_shaped",
@@ -22,7 +23,7 @@ ServerEvents.recipes(event =>{
                 "item": "csd:amethyst_integrated_circuit"
                 },
                 "E": {
-                "item": "create:electron_tube"
+                "item": "createcraftedbeginning:amethyst_crystal_sheet"
                 }
             },
             "result": {
@@ -30,5 +31,5 @@ ServerEvents.recipes(event =>{
                 "id": "createcraftedbeginning:laser_emitter"
             }
         }
-    )
+    ).id("csd:laser_emitter")
 })

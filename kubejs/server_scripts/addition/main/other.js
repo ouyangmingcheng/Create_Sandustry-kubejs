@@ -244,8 +244,51 @@ ServerEvents.recipes(event =>{
         ['csd:lard']
     )
         .replaceIngredient({ item: 'csd:lard' }, 'minecraft:flower_pot')
-        .id('kubejs:lard_to_oil')
+        .id('csd:lard_to_oil_manual_only')
+    // 烈焰煤：分别注册工作台和搅拌配方
+    event.shapeless(
+        '3x csd:burning_coal',
+        [
+            '#minecraft:coals',
+            '#minecraft:coals',
+            '#minecraft:coals',
+            'minecraft:lava_bucket'
+        ]
+    )
+    .replaceIngredient({ item: 'minecraft:lava_bucket' }, 'minecraft:bucket')
+    .id('csd:burning_coal_manual_only')
+    C.mixing(
+        'csd:burning_coal', 
+        [
+            Ingredient.of('#minecraft:coals'),
+            Fluid.of('minecraft:lava',250)
+        ]
+    )
+    .id('csd:mixing_burning_coal')
 
+    //铁锭+烈焰煤=铸造铁
+    C.compacting(
+        'createbigcannons:cast_iron_ingot',
+        [
+            'minecraft:iron_ingot',
+            'csd:burning_coal'
+        ]
+    ).id("csd:compacting_cast_iron_ingot")
+
+    //铁锭+烈焰煤=钢锭
+    event.remove({id:'createbigcannons:mixing/alloy_steel'})
+    C.mixing(
+        '2x createbigcannons:steel_ingot',
+        [
+            '2x minecraft:iron_ingot',
+            'csd:burning_coal'
+        ]
+    )
+    .heatRequirement("heated")
+    .id("csd:mixing_steel_ingot")
+    
+
+    
     //方解石
     event.custom({
         type: 'laowu:infiltrating',

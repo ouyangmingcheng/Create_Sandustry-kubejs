@@ -16,6 +16,7 @@
     "item.csd.poop_hydraulic_engine": "粪力引擎",
     "item.csd.glass_batch": "生玻璃料",
     "item.csd.amethyst_integrated_circuit": "紫晶芯片",
+    "item.csd.burning_coal": "烈焰煤",
 
 
     "item.csd.plant_downgrade_smithing_template": "植物降级锻造模板",
@@ -37,6 +38,7 @@
 
     "block.csd.golden_moon_core.tooltip.summary": "神秘粉色生物在外太空吞下的星球，_金光闪闪_",
     "item.csd.ominous_mechanism.tooltip.summary": "_污秽_却孕育着_生命_",
+    "item.csd.burning_coal.tooltip.summary": "努力_燃烧_自己真的能变成烈焰粉吗？",
 
 
     "fluid_type.csd.molten_gold": "熔融金",
@@ -67,7 +69,7 @@
     "item.csd.incomplete_mini_phantom":"未完成的运输幻翼",
     "item.csd.incomplete_token":"未完成的代币",
     "item.csd.incomplete_rainbow_toilet":"未完成的彩虹厕所",
-    "item.csd.incomplete_gacha_machine_toilet":"未完成的扭蛋机",
+    "item.csd.incomplete_gacha_machine":"未完成的扭蛋机",
     "item.csd.incomplete_potato_server":"未完成的土豆服务器",
 
 

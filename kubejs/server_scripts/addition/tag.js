@@ -8,6 +8,9 @@ ServerEvents.tags('item', event => {
     event.add('c:foods/eggs', 'csd:golden_egg')
     //毒马铃薯土豆作物标签
     event.add('c:crops/potato', 'minecraft:poisonous_potato')
+    //烈焰煤标签
+    event.add('c:hot_spices', 'csd:burning_coal')
+    event.add('waystones:warp_modifiers', 'csd:burning_coal')
 })
 //流体
 ServerEvents.tags('fluid', event => {
