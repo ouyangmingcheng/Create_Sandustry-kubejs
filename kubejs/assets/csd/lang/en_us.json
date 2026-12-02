@@ -1,4 +1,6 @@
 {
+    "trait.csd.emerald_coin_production": "Emerald Coin Production",
+    "trait.csd.emerald_coin_production.description": "Attach a Marigold to a complete Villager to produce one Fifty Dollar Bill every 5–10 minutes at random.",
     "block.csd.golden_moon_core": "Golden Moon Core",
     "item.csd.golden_maggot": "Golden Maggot",
     "trait.csd.golden_maggot_production": "Golden Maggot Production",

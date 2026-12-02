@@ -102,14 +102,6 @@ ServerEvents.recipes(event =>{
          'create:sand_paper'
     )
 
-    //石磨磨沙子
-   // event.remove({id:'kaleidoscope_cookery:millstone/smooth_sandstone_from_sand'})
-   event.remove({input:'createsandustry:wet_sand'})
-    K.millstone(
-        'minecraft:gold_nugget',
-        'createsandustry:wet_sand'
-    )
-
     //振动台湿沙子
     V.vibrating(
         [

@@ -24,7 +24,7 @@ StartupEvents.registry('item', event =>{
     event.create("csd:charged_amethyst_shard")
     event.create("csd:pearl")
     event.create('csd:mold')
-    event.create('csd:burning_coal')
+    
     event.create("csd:poop_ingot")
     event.create("csd:poop_hydraulic_engine")
     event.create("csd:golden_maggot")
@@ -37,6 +37,9 @@ StartupEvents.registry('item', event =>{
     event.create("csd:incomplete_golden_phi","create:sequenced_assembly")
     event.create("csd:seekdeep")
     event.create("csd:incomplete_seekdeep","create:sequenced_assembly")
+    event.create("csd:burning_coal").burnTime(6400)
+    event.create("csd:overburning_coal", "create:sequenced_assembly")
+
     
     
     //锻造模板
@@ -57,9 +60,6 @@ StartupEvents.registry('item', event =>{
 
     
     
-    //黄金锅铲
-    const KitchenShovelItem = Java.loadClass('com.github.ysbbbbbb.kaleidoscopecookery.item.KitchenShovelItem')
-    event.createCustom('csd:golden_kitchen_shovel', () => new KitchenShovelItem()) 
     //集成电路
     event.create("create:integrated_circuit")
         .texture('create:item/integrated_circuit')

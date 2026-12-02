@@ -1,4 +1,6 @@
 {
+    "trait.csd.emerald_coin_production": "绿宝石币生产",
+    "trait.csd.emerald_coin_production.description": "将金盏花接到完整村民身上，改造体每轮随机等待约 5～10 分钟，自动产出 1 张五十美元钞票。",
     "item.csd.golden_maggot": "金蛆",
     "trait.csd.golden_maggot_production": "金蛆生产",
     "trait.csd.golden_maggot_production.description": "同时保留苍蝇躯干与猪灵头部时，每轮随机等待 %s～%s 秒，自动产出 %s 个金蛆。",
@@ -7,7 +9,6 @@
     "item.csd.iron_sandpaper": "碎铁细粒砂纸",
     "item.csd.golden_sandpaper": "镀金砂纸",
     "item.csd.golden_egg": "金蛋",
-    "item.csd.golden_kitchen_shovel": "金锅铲",
     "item.csd.golden_cat": "基金",
     "item.csd.bar_of_baba_meat": "粑粑肉棒",
     "item.csd.charged_amethyst_shard": "充能紫水晶",
@@ -17,6 +18,7 @@
     "item.csd.glass_batch": "生玻璃料",
     "item.csd.amethyst_integrated_circuit": "紫晶芯片",
     "item.csd.burning_coal": "烈焰煤",
+    "item.csd.overburning_coal": "过度燃烧的烈焰煤",
 
 
     "item.csd.plant_downgrade_smithing_template": "植物降级锻造模板",
