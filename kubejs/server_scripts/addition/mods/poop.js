@@ -179,22 +179,6 @@ ServerEvents.recipes(event =>{
     .loops(1)
     .transitionalItem('csd:incomplete_potato_server')
     .id("csd:potato_server")
-    
-    //紫晶芯片
-    C.mechanical_crafting(
-        'csd:amethyst_integrated_circuit',
-        [
-            ' BAB ',
-            'DEEED',
-            'BDBDB'
-        ],
-        {
-            A: 'createcraftedbeginning:amethyst_crystal_sheet',
-            B: 'createaddition:capacitor',
-            D: 'create:electron_tube',
-            E: 'createaddition:electrum_nugget'
-        }
-    )
 
     //温床的诅咒
     event.remove({id:'poopsky:seedbed_curse'})
