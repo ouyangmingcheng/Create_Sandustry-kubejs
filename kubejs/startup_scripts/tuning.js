@@ -96,8 +96,4 @@ ItemEvents.modification(event => {
   event.modify('csd:golden_sandpaper', item => {
     item.maxDamage = 1
   })
-  //黄金锅铲耐久
-  event.modify('csd:golden_kitchen_shovel', item => {
-    item.maxDamage = 128
-  })
 })

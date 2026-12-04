@@ -42,6 +42,10 @@ ItemEvents.modification(event => {
     event.modify('laowu:cat_roly_poly', item => {
         item.setItemName(Text.translate('item.laowu.cat_roly_poly').withColor(0xFFAA00))
     })
+    //黄金φ
+    event.modify('csd:golden_phi', item => {
+        item.setItemName(Text.translate('item.csd.golden_phi').withColor(0xFFAA00))
+    })
     
     
     

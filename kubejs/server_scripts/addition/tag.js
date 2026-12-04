@@ -11,6 +11,7 @@ ServerEvents.tags('item', event => {
     //烈焰煤标签
     event.add('c:hot_spices', 'csd:burning_coal')
     event.add('waystones:warp_modifiers', 'csd:burning_coal')
+    event.add('create:upright_on_belt', 'csd:burning_coal')
 })
 //流体
 ServerEvents.tags('fluid', event => {

@@ -117,7 +117,29 @@ ServerEvents.recipes(event =>{
     .loops(1)
     .transitionalItem('csd:incomplete_golden_phi')
     .id('kubejs:golden_phi')
+    
+    //黄金phi——2
+    C.sequenced_assembly(
+        [
+            CreateItem.of('csd:golden_phi',0.618),
+            CreateItem.of('createaddition:electrum_wire',0.382)
+        ],
+        'createaddition:gold_wire',
+        [
+            C.pressing('csd:incomplete_golden_phi','csd:incomplete_golden_phi'),
+            C.cutting('csd:incomplete_golden_phi','csd:incomplete_golden_phi'),
+            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"kubejs:golden_phi_2",progress:0.33333334f,step:2}]']),
+            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"kubejs:golden_phi_2",progress:0.5f,step:3}]']),
+            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"kubejs:golden_phi_2",progress:0.6666667f,step:4}]']),
+            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"kubejs:golden_phi_2",progress:0.8333333f,step:5}]']),
+        ]
+    )
+    .loops(1)
+    .transitionalItem('csd:incomplete_golden_phi')
+    .id('kubejs:golden_phi_2')
+    
 
+    //大肥鱼
     C.sequenced_assembly(
         [
             CreateItem.of('csd:seekdeep',1)

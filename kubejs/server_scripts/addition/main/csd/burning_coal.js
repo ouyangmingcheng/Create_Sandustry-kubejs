@@ -5,6 +5,7 @@ ServerEvents.recipes(event =>{
     const S = event.shaped
     const K = event.recipes.kaleidoscope_cookery
     const V =event.recipes.vintageimprovements
+    const B = event.recipes.createcraftedbeginning
 
     // 烈焰煤：分别注册工作台和搅拌配方
     event.shapeless(
@@ -64,21 +65,10 @@ ServerEvents.recipes(event =>{
         ],
         'csd:burning_coal',
         [
-            event.recipes.createcraftedbeginning.gas_injection(
-                ['csd:overburning_coal'],
-                ['csd:overburning_coal'],
-                [
-                    {
-                        amount: 250,
-                        ingredient: {
-                            gas: 'createcraftedbeginning:energized_ultrawarm_air'
-                        }
-                    }
-                ]
-            )
-        ]
-    )
+            B.gas_injection(['csd:overburning_coal'],['csd:overburning_coal'],[{amount: 250,ingredient: {gas: 'createcraftedbeginning:energized_natural_air'}}]),
+            B.gas_injection(['csd:overburning_coal'],['csd:overburning_coal'],[{amount: 250,ingredient: {gas: 'createcraftedbeginning:energized_ultrawarm_air'}}]),
+        ])
         .transitionalItem('csd:overburning_coal')
-        .loops(2)
+        .loops(1)
         .id('csd:blaze_powder_from_burning_coal')
 })
