@@ -19,6 +19,7 @@ StartupEvents.registry('item', event =>{
     event.create("csd:incomplete_rainbow_toilet","create:sequenced_assembly")
     event.create("csd:incomplete_gacha_machine","create:sequenced_assembly")
     event.create("csd:incomplete_potato_server","create:sequenced_assembly")
+    event.create("csd:incomplete_bullet","create:sequenced_assembly")
     //普通物品
     event.create("csd:bar_of_baba_meat")
     event.create("csd:charged_amethyst_shard")

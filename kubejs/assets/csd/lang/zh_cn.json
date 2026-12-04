@@ -1,6 +1,4 @@
 {
-    "trait.csd.emerald_coin_production": "绿宝石币生产",
-    "trait.csd.emerald_coin_production.description": "将金盏花接到完整村民身上，改造体每轮随机等待约 5～10 分钟，自动产出 1 张五十美元钞票。",
     "item.csd.golden_maggot": "金蛆",
     "trait.csd.golden_maggot_production": "金蛆生产",
     "trait.csd.golden_maggot_production.description": "同时保留苍蝇躯干与猪灵头部时，每轮随机等待 %s～%s 秒，自动产出 %s 个金蛆。",
@@ -40,7 +38,7 @@
 
     "block.csd.golden_moon_core.tooltip.summary": "神秘粉色生物在外太空吞下的星球，_金光闪闪_",
     "item.csd.ominous_mechanism.tooltip.summary": "_污秽_却孕育着_生命_",
-    "item.csd.burning_coal.tooltip.summary": "努力_燃烧_自己真的能变成烈焰粉吗？",
+    "item.csd.burning_coal.tooltip.summary": "努力_燃烧_自己真的能变成_烈焰粉_吗？",
 
 
     "fluid_type.csd.molten_gold": "熔融金",
@@ -67,6 +65,7 @@
 
     "item.csd.incomplete_cardboard_box": "正在组装的生物纸箱",
     "item.csd.incomplete_cardboard_box_captured": "正在组装的生物纸箱",
+    "item.csd.incomplete_bullet": "正在组装的子弹",
     "item.csd.incomplete_warp_stone":"未完成的传送石",
     "item.csd.incomplete_mini_phantom":"未完成的运输幻翼",
     "item.csd.incomplete_token":"未完成的代币",
