@@ -14,13 +14,19 @@ const PRESS_TOOL_MOLDS = [
         head: 'minecraft:scrape_pottery_sherd'
     }
 ]
-
+//活板门
 const TRAPDOOR_HEAD = {
     mold: 'trapdoor',
     head: 'minecraft:iron_trapdoor'
 }
 
-const PRESS_CURVING_HEADS = PRESS_TOOL_MOLDS.concat([TRAPDOOR_HEAD])
+const PRESS_CURVING_HEADS = PRESS_TOOL_MOLDS.concat([
+    TRAPDOOR_HEAD,
+    {
+        mold: 'icon',
+        head: 'jackseconomy:ten_dollar_bill'
+    }
+])
 
 const PRESS_TOOL_MATERIALS = [
     { namespace: 'minecraft', prefix: 'wooden', ingredient: '#minecraft:planks' },
@@ -174,7 +180,7 @@ ServerEvents.recipes(event => {
         'vintageimprovements:cast_iron_sheet'
     ).id('kubejs:cutting/blank_mold')
 
-    // Create all curving molds, including the trapdoor mold.
+    // Create all curving molds.
     PRESS_CURVING_HEADS.forEach(entry => {
         const moldId = 'csd:' + entry.mold
         const moldItem = 'createdieselgenerators:mold[createdieselgenerators:mold_type="' + moldId + '"]'

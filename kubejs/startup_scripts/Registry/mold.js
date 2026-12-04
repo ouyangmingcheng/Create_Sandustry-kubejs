@@ -9,7 +9,8 @@ CDGEvents.molds(() => {
         axe: 'Axe Mold',
         trapdoor: 'Trapdoor Mold',
         poop: 'Poop Mold',
-        wheat: 'Wheat Mold'
+        wheat: 'Wheat Mold',
+        icon: 'Icon Mold'
     }
 
     Object.keys(molds).forEach(path => {
