@@ -167,24 +167,6 @@ ServerEvents.recipes(event =>{
         'quicksand:quicksand_bucket'
     )
 
-    //沙之魂
-    V.centrifugation(
-        [
-            'minecraft:sand',
-            'createsandustry:sand_soul'
-        ],
-        'minecraft:soul_sand',
-        1000,
-        128
-    )
-    V.vibrating(
-        [
-            'minecraft:sand',
-            CreateItem.of('createsandustry:sand_soul',0.3)
-        ],
-        'minecraft:soul_sand',
-        300
-    )
     V.centrifugation(
         [
             'createsandustry:sand_ball',
