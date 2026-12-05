@@ -3,6 +3,7 @@ StartupEvents.registry('item', event =>{
     //砂纸
     event.create('csd:iron_sandpaper','create:sandpaper')
     event.create('csd:golden_sandpaper','create:sandpaper')
+        .tag('curios:charm')
     //构件
     event.create('csd:void_mechanism')
     event.create('csd:incomplete_void_mechanism','create:sequenced_assembly')

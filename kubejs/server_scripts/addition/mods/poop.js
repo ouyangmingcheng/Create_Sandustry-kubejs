@@ -242,18 +242,19 @@ ServerEvents.recipes(event =>{
     .transitionalItem('csd:incomplete_rainbow_toilet')
     .id('csd:rainbow_toilet')
     //粪便锭
-    S(
+    Sl(
         'csd:poop_ingot',
         [
-            'AAA',
-            'ABB',
-            'BB '
-        ],
-        {
-            A: 'poopsky:poop',
-            B: 'minecraft:copper_ingot'
-        }
-    )
+            'poopsky:poop',
+            'poopsky:poop',
+            'poopsky:poop',
+            'poopsky:poop',
+            'minecraft:copper_ingot',
+            'minecraft:copper_ingot',
+            'minecraft:copper_ingot',
+            'minecraft:copper_ingot'
+        ]
+    ).id("csd:poop_ingot")
     //水力引擎->粪力引擎
     Sl(
         'csd:poop_hydraulic_engine',
@@ -263,7 +264,7 @@ ServerEvents.recipes(event =>{
             'csd:poop_ingot',
             'csd:poop_ingot'
         ]
-    )
+    ).id('csd:poop_hydraulic_engine')
     //繁育箱
     event.remove({id:'poopsky:breeding_chest'})
     S(
@@ -278,7 +279,7 @@ ServerEvents.recipes(event =>{
             B: 'csd:poop_hydraulic_engine',
             C: 'minecraft:barrel'
         }
-    )
+    ).id("csd:breeding_chest")
     //苍蝇桶
     event.remove({id:'poopsky:fly_barrel'})
     C.mechanical_crafting(
@@ -296,7 +297,7 @@ ServerEvents.recipes(event =>{
             C: 'csd:poop_hydraulic_engine',
             D: 'minecraft:barrel'
         }
-    )
+    ).id("csd:fly_barrel")
     //黄金大便
     event.remove({id:"poopsky:golden_shit_from_golden_poop"})
     //粪便块

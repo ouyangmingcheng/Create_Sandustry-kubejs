@@ -1,5 +1,6 @@
 //物品
 ServerEvents.tags('item', event => {
+    event.add('curios:charm', 'poopsky:golden_poop')
     event.add('create:upright_on_belt', 'quicksand:quicksand_bucket')
     event.add('kaleidoscope_cookery:kitchen_shovel', 'csd:golden_kitchen_shovel')
     event.add('kaleidoscope_cookery:kitchen_shovels', 'csd:golden_kitchen_shovel')

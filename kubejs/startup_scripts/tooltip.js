@@ -79,4 +79,21 @@ CreateTooltipEvents.register(event => {
         'STANDARD_CREATE',
         'item.csd.burning_coal'
     )
+    event.addWithKey(
+        'csd:golden_sandpaper',
+        'STANDARD_CREATE',
+        'item.csd.golden_sandpaper'
+    )
+    event.addWithKey(
+        'poopsky:golden_poop',
+        'STANDARD_CREATE',
+        'item.csd.golden_poop'
+    )
+    if (Platform.isLoaded('ae2') && Platform.isLoaded('ohmymeteors')) {
+        event.addWithKey(
+            'ae2:meteorite_compass',
+            'STANDARD_CREATE',
+            'item.csd.meteorite_compass'
+        )
+    }
 })
