@@ -69,4 +69,17 @@ ServerEvents.recipes(event => {
     )
     
     .id('createbigcannons:chilled_mixing/guncotton')
+
+
+    //奇点配件
+    event.remove({ output: 'irons_artifice:singularity_charge_modifier' })
+    event.shaped('irons_artifice:singularity_charge_modifier', [
+    ' AB',
+    'ACA',
+    'BA '
+], {
+    'A': 'csd:charged_amethyst_shard',
+    'B': 'irons_artifice:blackpowder',
+    'C': 'ae2:singularity'
+}).id("csd:singularity_charge_modifier")
 })

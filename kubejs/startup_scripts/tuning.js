@@ -1,5 +1,43 @@
 //数值平衡调整
 ItemEvents.modification(event => {
+  if (Platform.isLoaded('ae2')) {
+    event.modify('ae2:certus_quartz_sword', item => {
+      item.setMaxDamage(25)
+    })
+
+    event.modify('ae2:certus_quartz_pickaxe', item => {
+      item.setMaxDamage(25)
+    })
+
+    event.modify('ae2:certus_quartz_axe', item => {
+      item.setMaxDamage(25)
+    })
+
+    event.modify('ae2:nether_quartz_sword', item => {
+      item.setMaxDamage(25)
+    })
+
+    event.modify('ae2:nether_quartz_pickaxe', item => {
+      item.setMaxDamage(25)
+    })
+
+    event.modify('ae2:nether_quartz_axe', item => {
+      item.setMaxDamage(25)
+    })
+
+    event.modify('ae2:fluix_sword', item => {
+      item.setMaxDamage(50)
+    })
+
+    event.modify('ae2:fluix_pickaxe', item => {
+      item.setMaxDamage(50)
+    })
+
+    event.modify('ae2:fluix_axe', item => {
+      item.setMaxDamage(50)
+    })
+  }
+
   //基础工具数值
   event.modify('minecraft:wooden_sword', item => {
     item.setMaxDamage(5)

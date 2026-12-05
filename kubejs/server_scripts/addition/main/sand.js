@@ -6,6 +6,7 @@ ServerEvents.recipes(event =>{
     const S = event.shaped
     const K = event.recipes.kaleidoscope_cookery
     const V =event.recipes.vintageimprovements
+    const B = event.recipes.createcraftedbeginning
 
     //沙子磨砂配方
     C.sandpaper_polishing(
@@ -225,6 +226,15 @@ ServerEvents.recipes(event =>{
         40
     )
     .id("csd:glass")
+    //湿沙子+烈性沙子=雷霆沙子
+    B.chilled_mixing(
+        'createsandustry:thunder_sand',
+        [
+            'createsandustry:wet_sand',
+            'createsandustry:volatile_sand'
+        ]
+    ).id("csd:mixing_thunder_sand")
+    
   
 })
 

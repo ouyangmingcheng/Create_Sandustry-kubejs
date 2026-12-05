@@ -13,8 +13,7 @@ ServerEvents.recipes(event =>{
         'csd:amethyst_integrated_circuit',
         [
             ' BAB ',
-            'DEEED',
-            'BDBDB'
+            'BDEDB'
         ],
         {
             A: 'createcraftedbeginning:amethyst_crystal_sheet',
@@ -23,4 +22,74 @@ ServerEvents.recipes(event =>{
             E: 'ae2:printed_silicon'
         }
     )
+    //集成电路
+    const incomplete = 'csd:incomplete_integrated_circuit'
+    C.sequenced_assembly(
+        'create:integrated_circuit',
+        'csd:amethyst_integrated_circuit',
+        [
+            event.custom({
+                type: 'createaddition:charging',
+                ingredients: [{ item: incomplete }],
+                results: [{ id: incomplete }],
+                energy: 36000,
+                max_charge_rate: 900
+            }),
+            event.custom({
+                type: 'vintageimprovements:laser_cutting',
+                ingredients: [{ item: incomplete }],
+                results: [{ id: incomplete }],
+                energy: 2000,
+                max_charge_rate: 10
+            }),
+            C.deploying(incomplete, [incomplete, 'ae2:logic_processor']),
+            C.deploying(incomplete, [incomplete, 'ae2:calculation_processor']),
+            C.deploying(incomplete, [incomplete, 'ae2:engineering_processor']),
+            event.recipes.createcraftedbeginning.gas_injection([incomplete],[incomplete],[{amount: 250,ingredient: {gas: 'createcraftedbeginning:energized_ultrawarm_air'}}])
+        ]
+    )
+    .transitionalItem(incomplete)
+    .loops(1)
+    .id('csd:integrated_circuit')
+
+    //处理器
+    C.mechanical_crafting(
+        'ae2:logic_processor',
+        [
+            ' A ',
+            ' B ',
+            ' C '
+        ],
+        {
+            A: 'ae2:printed_silicon',
+            B: 'minecraft:redstone',
+            C: 'ae2:printed_logic_processor'
+        }
+    ).id("csd:logic_processor")
+    C.mechanical_crafting(
+        'ae2:calculation_processor',
+        [
+            ' A ',
+            ' B ',
+            ' C '
+        ],
+        {
+            A: 'ae2:printed_calculation_processor',
+            B: 'minecraft:redstone',
+            C: 'ae2:printed_logic_processor'
+        }
+    ).id("csd:calculation_processor")
+    C.mechanical_crafting(
+        'ae2:engineering_processor',
+        [
+            ' A ',
+            ' B ',
+            ' C '
+        ],
+        {
+            A: 'ae2:printed_engineering_processor',
+            B: 'minecraft:redstone',
+            C: 'ae2:printed_logic_processor'
+        }
+    ).id("csd:engineering_processor")
 })

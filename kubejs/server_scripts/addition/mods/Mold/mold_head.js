@@ -19,7 +19,7 @@ const TRAPDOOR_HEAD = {
     mold: 'trapdoor',
     head: 'minecraft:iron_trapdoor'
 }
-
+//钱币模板
 const PRESS_CURVING_HEADS = PRESS_TOOL_MOLDS.concat([
     TRAPDOOR_HEAD,
     {
@@ -35,6 +35,20 @@ const PRESS_TOOL_MATERIALS = [
     { namespace: 'minecraft', prefix: 'golden', ingredient: '#c:ingots/gold' },
     { namespace: 'minecraft', prefix: 'diamond', ingredient: '#c:gems/diamond' },
 ]
+//AE2模板
+const AE2_PRESS_RECIPES = [
+    { name: 'engineering_processor', input: '#c:gems/diamond', output: 'printed_engineering_processor' },
+    { name: 'calculation_processor', input: 'ae2:certus_quartz_crystal', output: 'printed_calculation_processor' },
+    { name: 'silicon', input: '#c:silicon', output: 'printed_silicon' },
+    { name: 'logic_processor', input: '#c:ingots/gold', output: 'printed_logic_processor' }
+]
+
+if (Platform.isLoaded('ae2')) {
+    PRESS_TOOL_MATERIALS.push(
+        { namespace: 'ae2', prefix: 'certus_quartz', ingredient: '#c:gems/certus_quartz' },
+        { namespace: 'ae2', prefix: 'nether_quartz', ingredient: '#c:gems/quartz' }
+    )
+}
 
 if (Platform.isLoaded('create_sa')) {
     PRESS_TOOL_MATERIALS.push(
@@ -167,6 +181,11 @@ ServerEvents.tags('item', event => {
         event.add('vintageimprovements:curving_heads', entry.head)
     })
     event.add('vintageimprovements:curving_heads', 'poopsky:golden_poop')
+    if (Platform.isLoaded('ae2')) {
+        AE2_PRESS_RECIPES.forEach(entry => {
+            event.add('vintageimprovements:curving_heads', 'ae2:' + entry.name + '_press')
+        })
+    }
 })
 
 ServerEvents.recipes(event => {
@@ -174,13 +193,34 @@ ServerEvents.recipes(event => {
     const D = event.recipes.createdieselgenerators
     const C = event.recipes.create
 
+    if (Platform.isLoaded('ae2')) {
+        AE2_PRESS_RECIPES.forEach(entry => {
+            const head = 'ae2:' + entry.name + '_press'
+            const print = 'ae2:' + entry.output
+
+            V.curving([print], [Ingredient.of(entry.input)], 100)
+                .mode(5)
+                .itemAsHead(head)
+                .headDamage(0)
+                .id('csd:curving/ae2/' + entry.name + '_print')
+
+            V.curving([head], ['minecraft:iron_block'], 100)
+                .mode(5)
+                .itemAsHead(head)
+                .headDamage(0)
+                .id('csd:curving/ae2/' + entry.name + '_press')
+
+        })
+
+    }
+
     // Blank mold
     C.cutting(
         'csd:mold',
         'vintageimprovements:cast_iron_sheet'
-    ).id('kubejs:cutting/blank_mold')
+    ).id('csd:cutting/blank_mold')
 
-    // Create all curving molds.
+    // 车间制作模板
     PRESS_CURVING_HEADS.forEach(entry => {
         const moldId = 'csd:' + entry.mold
         const moldItem = 'createdieselgenerators:mold[createdieselgenerators:mold_type="' + moldId + '"]'
@@ -193,10 +233,11 @@ ServerEvents.recipes(event => {
         .mode(5)
         .itemAsHead(entry.head)
         .headDamage(0)
-        .id('kubejs:curving/' + entry.mold + '_mold')
+        .id('csd:curving/' + entry.mold + '_mold')
     })
 
-    // Sword, pickaxe and axe compression recipes.
+    // 剑，镐子，斧子配方
+
     PRESS_TOOL_MOLDS.forEach(tool => {
         const moldId = 'csd:' + tool.mold
 
@@ -220,7 +261,7 @@ ServerEvents.recipes(event => {
                 [outputId],
                 moldId,
                 ingredients
-            ).id('kubejs:compression_molding/' + materialId + '_' + tool.mold)
+            ).id('csd:compression_molding/' + materialId + '_' + tool.mold)
         })
     })
 
@@ -234,6 +275,6 @@ ServerEvents.recipes(event => {
             [entry.output],
             'csd:trapdoor',
             [entry.ingredient]
-        ).id('kubejs:compression_molding/trapdoor/' + recipeKey)
+        ).id('csd:compression_molding/trapdoor/' + recipeKey)
     })
 })

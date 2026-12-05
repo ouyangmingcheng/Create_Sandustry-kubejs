@@ -20,13 +20,12 @@ ServerEvents.recipes(e =>{
 })
 //工具
 ServerEvents.recipes(event => {
-    const materials = [
+    const standardMaterials = [
         'wooden',
         'stone',
         'iron',
         'golden',
         'diamond',
-        'netherite',
         'brass',
         'experience',
         'spall',
@@ -34,7 +33,7 @@ ServerEvents.recipes(event => {
         'copper'
     ]
 
-    const tools = [
+    const standardTools = [
         'shovel',
         'pickaxe',
         'axe',
@@ -42,22 +41,32 @@ ServerEvents.recipes(event => {
         'hoe'
     ]
 
-    const mods = [
-        'minecraft',
-        'create_sa',
-        'laowu',
-        'poopsky'
+    const toolGroups = [
+        {
+            mods: ['minecraft', 'create_sa', 'laowu', 'poopsky'],
+            materials: standardMaterials,
+            tools: standardTools
+        },
+        {
+            mods: ['ae2'],
+            materials: ['certus_quartz', 'nether_quartz'],
+            tools: standardTools,
+            recipePath: 'tools/'
+        }
     ]
 
-    materials.forEach(material => {
-        tools.forEach(tool => {
-            mods.forEach(mod =>{
-                const itemId = `${mod}:${material}_${tool}`
-                if (Item.exists(itemId)) {
-                    event.remove({
-                        output: itemId
-                    })
-                }
+    toolGroups.forEach(group => {
+        group.materials.forEach(material => {
+            group.tools.forEach(tool => {
+                group.mods.forEach(mod => {
+                    const name = material + '_' + tool
+                    const itemId = mod + ':' + name
+                    if (Item.exists(itemId)) {
+                        event.remove(group.recipePath && tool !== 'shovel'
+                            ? { id: mod + ':' + group.recipePath + name }
+                            : { output: itemId })
+                    }
+                })
             })
         })
     })

@@ -6,6 +6,8 @@
     "part.csd.golden_maggot.piglin_head": "猪灵头部",
     "item.csd.iron_sandpaper": "碎铁细粒砂纸",
     "item.csd.golden_sandpaper": "镀金砂纸",
+    "item.csd.golden_sandpaper.tooltip.charm": "佩戴时，手动砂纸打磨耗时减半。",
+    "item.csd.golden_poop.tooltip.charm": "佩戴后，蹲在厕所上排便的间隔减半。",
     "item.csd.golden_egg": "金蛋",
     "item.csd.golden_cat": "基金",
     "item.csd.bar_of_baba_meat": "粑粑肉棒",
@@ -39,6 +41,9 @@
     "block.csd.golden_moon_core.tooltip.summary": "神秘粉色生物在外太空吞下的星球，_金光闪闪_",
     "item.csd.ominous_mechanism.tooltip.summary": "_污秽_却孕育着_生命_",
     "item.csd.burning_coal.tooltip.summary": "努力_燃烧_自己真的能变成_烈焰粉_吗？",
+    "item.csd.meteorite_compass.tooltip.summary": "引导一颗_小型陨石_坠向指定方块。",
+    "item.csd.meteorite_compass.tooltip.condition1": "潜行时右键方块",
+    "item.csd.meteorite_compass.tooltip.behaviour1": "目标上方需要_无遮挡_。提示出现 _3 秒后_ 陨石开始坠落，召唤成功时_消耗 1 个陨石罗盘_。",
 
 
     "fluid_type.csd.molten_gold": "熔融金",
