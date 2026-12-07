@@ -29,7 +29,9 @@ StartupEvents.registry('item', event =>{
     
     event.create("csd:poop_ingot")
     event.create("csd:poop_hydraulic_engine")
+        .tag('curios:charm')
     event.create("csd:golden_maggot")
+        .tag('curios:charm')
     event.create("csd:golden_egg")
     event.create("csd:golden_cat")
     event.create("csd:glass_batch")

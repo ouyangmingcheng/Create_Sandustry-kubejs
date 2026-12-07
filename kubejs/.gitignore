@@ -9,3 +9,6 @@
 !/data/
 !/server_scripts/
 !/startup_scripts/
+!/output/
+/output/*
+!/output/existence/

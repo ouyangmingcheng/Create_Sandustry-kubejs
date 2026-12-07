@@ -46,6 +46,10 @@ ItemEvents.modification(event => {
     event.modify('csd:golden_phi', item => {
         item.setItemName(Text.translate('item.csd.golden_phi').withColor(0xFFAA00))
     })
+    //金蛆
+    event.modify('csd:golden_maggot', item => {
+        item.setItemName(Text.translate('item.csd.golden_maggot').withColor(0xFFAA00))
+    })
     
     
     
@@ -88,6 +92,21 @@ CreateTooltipEvents.register(event => {
         'poopsky:golden_poop',
         'STANDARD_CREATE',
         'item.csd.golden_poop'
+    )
+    event.addWithKey(
+        'csd:poop_hydraulic_engine',
+        'STANDARD_CREATE',
+        'item.csd.poop_hydraulic_engine'
+    )
+    event.addWithKey(
+        'csd:golden_maggot',
+        'STANDARD_CREATE',
+        'item.csd.golden_maggot'
+    )
+    event.addWithKey(
+        'poopsky:golden_shit',
+        'STANDARD_CREATE',
+        'item.csd.golden_shit'
     )
     if (Platform.isLoaded('ae2') && Platform.isLoaded('ohmymeteors')) {
         event.addWithKey(
