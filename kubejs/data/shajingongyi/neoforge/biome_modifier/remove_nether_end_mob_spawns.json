@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": {
+    "type": "neoforge:or",
+    "values": ["#minecraft:is_nether", "#minecraft:is_end"]
+  },
+  "entity_types": ["minecraft:ender_dragon", "minecraft:husk", "minecraft:phantom"]
+}
