@@ -56,33 +56,35 @@ StartupEvents.postInit(() => {
     ].concat(rules.filter(rule => rule.mob !== blockedMobTag && rule.scoreboardtags_any !== marker))
     if (JSON.stringify(rules) !== JSON.stringify(updatedRules)) JsonIO.write(rulesPath, updatedRules)
 
+    function usesBiomePool(serverLevel, biome, category, pos, biomePool) {
+        const structures = serverLevel.structureManager()
+        // 1.21.1 的下界要塞有额外的地狱砖判定。其余结构使用生成器的刷怪表。
+        if ($NaturalSpawner.isInNetherFortressBounds(pos, serverLevel, category, structures) &&
+            structures.registryAccess().registryOrThrow($Registries.STRUCTURE)
+                .get($BuiltinStructures.FORTRESS).spawnOverrides().containsKey(category)) return false
+
+        const pool = serverLevel.getChunkSource().getGenerator().getMobsAt(biome, structures, category, pos)
+        return $Objects.equals(biomePool, pool)
+    }
+
     NativeEvents.onEvent($EventPriority.HIGH, $PositionCheck, event => {
         const reason = String(event.getSpawnType().name())
         if (reason !== 'NATURAL' && reason !== 'CHUNK_GENERATION') return
 
         const mob = event.getEntity()
-        const type = mob.getType()
-        const id = String($BuiltInRegistries.ENTITY_TYPE.getKey(type))
+        // KubeJS 的 getType() 返回注册 ID。这里先用它匹配名单，再取 Java EntityType。
+        const id = String(mob.getType())
         const pos = mob.blockPosition()
         const level = event.getLevel()
         const biome = level.getBiome(pos)
-        if (!restrictions.some(rule => rule.mobs.has(id) && biome.is(rule.tag))) return
+        // Rhino 可能把 Holder.is(TagKey) 误选成接收资源 ID 的重载。
+        if (!restrictions.some(rule => rule.mobs.has(id) && biome.tags().anyMatch(tag => $Objects.equals(tag, rule.tag)))) return
 
+        const type = $BuiltInRegistries.ENTITY_TYPE.get($ResourceLocation.parse(id))
         const category = type.getCategory()
         const biomePool = biome.value().getMobSettings().getMobs(category)
         if (!biomePool.unwrap().stream().anyMatch(entry => String($BuiltInRegistries.ENTITY_TYPE.getKey(entry.type)) === id)) return
-
-        if (reason === 'NATURAL') {
-            const serverLevel = level.getLevel()
-            const structures = serverLevel.structureManager()
-            // 1.21.1 的下界要塞有额外的地狱砖判定。其余结构使用生成器的刷怪表。
-            if ($NaturalSpawner.isInNetherFortressBounds(pos, serverLevel, category, structures)) {
-                const fortress = structures.registryAccess().registryOrThrow($Registries.STRUCTURE).get($BuiltinStructures.FORTRESS)
-                if (fortress.spawnOverrides().containsKey(category)) return
-            }
-            const pool = serverLevel.getChunkSource().getGenerator().getMobsAt(biome, structures, category, pos)
-            if (!$Objects.equals(biomePool, pool)) return
-        }
+        if (reason === 'NATURAL' && !usesBiomePool(level.getLevel(), biome, category, pos, biomePool)) return
 
         mob.addTag(marker)
     })

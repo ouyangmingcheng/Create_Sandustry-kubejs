@@ -5,7 +5,7 @@ StartupEvents.registry('item', event =>{
     event.create('csd:golden_sandpaper','create:sandpaper')
         .tag('curios:charm')
     //构件
-    event.create('csd:void_mechanism')
+    event.create('csd:waste_mechanism').texture('csd:item/void_mechanism')
     event.create('csd:incomplete_void_mechanism','create:sequenced_assembly')
     event.create('csd:useless_mechanism')
     event.create('csd:incomplete_useless_mechanism','create:sequenced_assembly')
@@ -26,7 +26,6 @@ StartupEvents.registry('item', event =>{
     event.create("csd:charged_amethyst_shard")
     event.create("csd:pearl")
     event.create('csd:mold')
-    
     event.create("csd:poop_ingot")
     event.create("csd:poop_hydraulic_engine")
         .tag('curios:charm')
@@ -36,6 +35,7 @@ StartupEvents.registry('item', event =>{
     event.create("csd:golden_cat")
     event.create("csd:glass_batch")
     event.create("csd:amethyst_integrated_circuit")
+    event.create("csd:crushed_wheel")
     //序列组装（完整）
     event.create("csd:golden_phi")
     event.create("csd:incomplete_golden_phi","create:sequenced_assembly")

@@ -2,7 +2,7 @@ ServerEvents.recipes(event => {
     const stages = [
         {
             id: 'nothing',
-            inputs: [['csd:void_mechanism', 1], ['csd:useless_mechanism', 1]],
+            inputs: [['csd:answer_mechanism', 1], ['csd:error_mechanism', 1]],
             output: 'csd:existence/nothing',
             outputCount: 1,
             heat: 'none'

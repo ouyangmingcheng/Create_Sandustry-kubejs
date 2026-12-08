@@ -4,9 +4,8 @@
 
 | 文件或目录 | 内容 |
 | --- | --- |
-| `kubejs/startup_scripts/existence/items.js` | 注册 86 种物品并为客户端、服务端共享碎片表 |
+| `kubejs/startup_scripts/existence/items.js` | 注册 86 种物品、碎片专用创造栏及共享碎片表 |
 | `kubejs/client_scripts/existence/tooltips.js` | 注册中英文名称和 Tooltip 翻译 |
-| `kubejs/client_scripts/existence/jei.js` | 将创造栏隐藏的碎片提供给 JEI |
 | `kubejs/server_scripts/existence/{compacting,exact_cover}.js` | 新增 Create 配方 |
 | `kubejs/server_scripts/existence/attribute_tags.js` | 为 Create 属性过滤器生成九个属性位标签 |
 | `kubejs/assets/csd/textures/item/existence/` | 86 张 16×16 RGBA PNG |
@@ -14,7 +13,7 @@
 | `kubejs/output/existence/existence_random_output_integration.md` | 主模组接入任务 |
 | `kubejs/.gitignore` | 只开放此功能的输出子目录供 Git 跟踪 |
 
-物品为 `csd:existence/nothing`、`csd:existence/existence` 和 `csd:existence/existence_fragment_<i>_<j>_<k>`，其中 `1 ≤ i < j < k ≤ 9`。例如 `csd:existence/existence_fragment_1_3_5` 对应亮起第 1、3、5 位。旧版三位连写的碎片 ID 通过注册表别名解析到新 ID。碎片在 KubeJS 创造栏和创造模式搜索中隐藏。KubeJS 注册 API 根据 `.texture()` 生成 `csd:item/existence/…` 模型。语言由 `ClientEvents.lang` 加载。
+物品为 `csd:existence/nothing`、`csd:existence/existence` 和 `csd:existence/existence_fragment_<i>_<j>_<k>`，其中 `1 ≤ i < j < k ≤ 9`。例如 `csd:existence/existence_fragment_1_3_5` 对应亮起第 1、3、5 位。旧版三位连写的碎片 ID 通过注册表别名解析到新 ID。84 种碎片集中在「有之碎片」创造栏，创造搜索、FTB Filter System 的创造模式物品来源和 JEI 均可从该分类收录它们。KubeJS 注册 API 根据 `.texture()` 生成 `csd:item/existence/…` 模型。语言由 `ClientEvents.lang` 加载。
 
 Create 属性过滤器以物品标签匹配属性位。放入 `1_3_5` 碎片作为参考物品，可以分别选择「标签为 `#csd:existence/attribute/1`」、`/3` 或 `/5`。每个属性位标签包含 28 种碎片和「无」。将这三个标签设为「全部匹配」时，`1_3_5` 碎片和「无」都会通过。
 
@@ -31,12 +30,12 @@ Create 属性过滤器以物品标签匹配属性位。放入 `1_3_5` 碎片作�
 | `minecraft:beetroot_seeds` | 原版甜菜收获会积压的种子 |
 | `minecraft:poisonous_potato` | 可积压的种植副产物，已有旧无用构件用途，保留为可选原料 |
 
-垃圾构件 `csd:void_mechanism` 与无用构件 `csd:useless_mechanism` 通过已有序列组装获取。产线使用 282 条 Create 原生配方，ID 归入 `csd:existence/`。
+废物构件 `csd:waste_mechanism` 与无用构件 `csd:useless_mechanism` 通过已有序列组装获取。产线使用 282 条 Create 原生配方，ID 归入 `csd:existence/`。
 
 | 类型 | 数量 | 内容 |
 | --- | ---: | --- |
 | 动力搅拌 | 280 | 三个明确的碎片 ID 各消耗一个，获得一个「有」 |
-| 动力压块 | 2 | 两类构件各一个压成「无」，以及「有」与「无」各一个压成 `ae2:singularity` |
+| 动力压块 | 2 | 答案构件与错误构件各一个压成「无」，以及「有」与「无」各一个压成 `ae2:singularity` |
 
 压块的数量和热条件在 `compacting.js` 中设置，默认无需加热。Create 6.0.10 的动力压制由 `PressingBehaviour` 推进机器循环，当前压制路径未读取配方的 processingTime 来决定长短，因此使用机器原生加工节奏。
 

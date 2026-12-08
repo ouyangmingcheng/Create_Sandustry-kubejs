@@ -9,7 +9,7 @@ ServerEvents.recipes(event =>{
     C.sequenced_assembly(
 
         [
-            CreateItem.of('csd:void_mechanism',0.6),
+            CreateItem.of('csd:waste_mechanism',0.6),
             CreateItem.of('create:iron_sheet',0.1),
             CreateItem.of('minecraft:green_dye',0.1),
             CreateItem.of('minecraft:tnt',0.1)

@@ -74,6 +74,6 @@ ServerEvents.recipes(event =>{
     //吞噬猫
     C.deploying(
         'laowu:devouring_cat',
-        ['laowu:cat_ball','csd:void_mechanism']
+        ['laowu:cat_ball','csd:waste_mechanism']
     )
 })

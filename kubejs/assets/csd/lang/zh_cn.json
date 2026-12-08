@@ -14,6 +14,7 @@
     "part.csd.golden_maggot.piglin_head": "猪灵头部",
     "item.csd.iron_sandpaper": "碎铁细粒砂纸",
     "item.csd.golden_sandpaper": "镀金砂纸",
+    "item.csd.crushed_wheel": "量子缠绕态的粉碎轮",
     
     "item.csd.golden_egg": "金蛋",
     "item.csd.golden_cat": "基金",
@@ -74,7 +75,7 @@
     "item.csd.quicksand_bucket": "沙汤桶",
 
 
-    "item.csd.void_mechanism": "垃圾构件",
+    "item.csd.waste_mechanism": "废物构件",
     "item.csd.incomplete_void_mechanism": "未完成的垃圾构件",
     "item.csd.incomplete_useless_mechanism": "未完成的无用构件",
     "item.csd.useless_mechanism": "无用构件",

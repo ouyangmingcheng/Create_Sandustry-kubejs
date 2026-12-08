@@ -11,4 +11,8 @@ StartupEvents.postInit(() => {
             }
         })
     })
+
+    const wasteMechanism = ResourceLocation.parse('csd:waste_mechanism')
+    BuiltInRegistries.ITEM.addAlias(ResourceLocation.parse('csd:void_mechanism'), wasteMechanism)
+    BuiltInRegistries.ITEM.addAlias(ResourceLocation.parse('kubejs:void_mechanism'), wasteMechanism)
 })

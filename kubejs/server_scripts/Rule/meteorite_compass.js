@@ -22,7 +22,7 @@
         const source = event.getSource()
         if (!source.is($DamageTypes.IS_EXPLOSION)) return
 
-        const meteor = source.getDirectEntity()
+        const meteor = source.getImmediate()
         if (meteor == null || !meteor.getTags().contains(compassMeteorTag)) return
 
         const settings = $OhMyMeteors.CONFIG.meteorBehaviourSection

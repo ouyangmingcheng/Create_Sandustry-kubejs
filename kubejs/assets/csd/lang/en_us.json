@@ -2,6 +2,7 @@
     "trait.csd.magma_cow_milking": "Lava Milking (requires a cow body)",
     "trait.csd.magma_cow_milking.description": "Mount Magma Cube tissue as the head of a cow that can still be milked, then right-click it with an empty bucket to collect lava.",
     "block.csd.golden_moon_core": "Golden Moon Core",
+    "item.csd.waste_mechanism": "Waste Mechanism",
     "item.csd.golden_sandpaper.tooltip.summary": "Used to _polish items_. A Deployer can automate the process.",
     "item.csd.golden_sandpaper.tooltip.condition1": "When Used",
     "item.csd.golden_sandpaper.tooltip.behaviour1": "Polishes items held in the _offhand_ or lying on the _ground_ where you are aiming.",

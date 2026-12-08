@@ -36,6 +36,13 @@ StartupEvents.registry('item', event => {
     }
 })
 
+StartupEvents.registry('creative_mode_tab', event => {
+    event.create('csd:existence_fragments')
+        .icon(() => 'csd:existence/existence_fragment_1_3_5')
+        .content(() => global.existenceFragments.map(fragment => 'csd:' + fragment.path))
+        .displayName(Text.translate('itemGroup.csd.existence_fragments'))
+})
+
 StartupEvents.modifyCreativeTab('kubejs:tab', event => {
     event.remove(stack => String(stack.id).startsWith('csd:existence/existence_fragment_'))
 })
