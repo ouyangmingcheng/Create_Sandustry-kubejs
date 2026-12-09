@@ -3,10 +3,12 @@
 
 // 隐藏配方：传入配方 ID，物品本身仍可在查看器中显示。
 RecipeViewerEvents.removeRecipes(event => {
-    event.remove([
+    if (Platform.isLoaded('create_biotech')) {
         // 生物科技：唤魔者附魔室的「强运」附魔配方。
-        'create_biotech:evoker_enchanting_chamber/jackseconomycompat_strong_fortune',
+        event.remove(['create_biotech:evoker_enchanting_chamber/jackseconomycompat_strong_fortune'])
+    }
 
+    event.remove([
         // 机械动力：整合包流沙桶的注液、排液配方。
         'create:fill_minecraft_bucket_with_csd_quicksand',
         'create:empty_csd_quicksand_bucket_of_csd_quicksand'

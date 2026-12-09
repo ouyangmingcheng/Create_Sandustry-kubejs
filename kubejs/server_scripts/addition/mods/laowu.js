@@ -1,9 +1,5 @@
 ServerEvents.recipes(event =>{
 
-    const C = event.recipes.create
-    const Sl = event.shapeless
-    const K = event.recipes.kaleidoscope_cookery
-    const V =event.recipes.vintageimprovements
     //吞噬猫
     event.remove({id:'laowu:devouring_cat_infiltrating'})
 

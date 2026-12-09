@@ -1,8 +1,5 @@
 
 ServerEvents.recipes(event => {
-    const D = event.recipes.createdieselgenerators
-    const C = event.recipes.create
-    const V = event.recipes.vintageimprovements
     event.custom({
         type: 'createaddition:liquid_burning',
         burn_time: 240,

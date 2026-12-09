@@ -1,10 +1,6 @@
 
 ServerEvents.recipes(event =>{
 
-    const C = event.recipes.create
-    const Sl = event.shapeless
-    const K = event.recipes.kaleidoscope_cookery
-    const V =event.recipes.vintageimprovements
     //废物构件
     C.sequenced_assembly(
 
@@ -140,18 +136,20 @@ ServerEvents.recipes(event =>{
     
 
     //大肥鱼
-    C.sequenced_assembly(
-        [
-            CreateItem.of('csd:seekdeep',1)
-        ],
-        '#minecraft:fishes',
-        [
-            C.deploying('csd:incomplete_seekdeep',['csd:incomplete_seekdeep','create_biotech:asurine_alloy']),
-            C.deploying('csd:incomplete_seekdeep',['csd:incomplete_seekdeep','poopsky:token']),
-            C.deploying('csd:incomplete_seekdeep',['csd:incomplete_seekdeep','kaleidoscope_cookery:cooked_rice']),
-        ]
-    )
-    .loops(1)
-    .transitionalItem('csd:incomplete_seekdeep')
-    .id('kubejs:seekdeep')
+    if (Platform.isLoaded('create_biotech')) {
+        C.sequenced_assembly(
+            [
+                CreateItem.of('csd:seekdeep',1)
+            ],
+            '#minecraft:fishes',
+            [
+                C.deploying('csd:incomplete_seekdeep',['csd:incomplete_seekdeep','create_biotech:asurine_alloy']),
+                C.deploying('csd:incomplete_seekdeep',['csd:incomplete_seekdeep','poopsky:token']),
+                C.deploying('csd:incomplete_seekdeep',['csd:incomplete_seekdeep','kaleidoscope_cookery:cooked_rice']),
+            ]
+        )
+        .loops(1)
+        .transitionalItem('csd:incomplete_seekdeep')
+        .id('kubejs:seekdeep')
+    }
 })

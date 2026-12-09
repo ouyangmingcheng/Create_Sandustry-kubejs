@@ -1,3 +1,5 @@
+// requires: create_biotech
+
 const MagmaCowCollections = Java.loadClass('java.util.Collections')
 
 BionicTraitEvents.definitions(event => {

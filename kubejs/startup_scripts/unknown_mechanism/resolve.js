@@ -11,6 +11,8 @@ function unknownMechanismState(seedTag) {
 }
 
 StartupEvents.postInit(() => {
+    if (!Platform.isLoaded('create_biotech')) return
+
     const $Search = Java.loadClass('com.simibubi.create.content.kinetics.deployer.DeployerRecipeSearchEvent')
     const $Deploying = Java.loadClass('com.simibubi.create.content.kinetics.deployer.DeployerApplicationRecipe')
     const $Builder = Java.loadClass('com.simibubi.create.content.kinetics.deployer.ItemApplicationRecipe$Builder')

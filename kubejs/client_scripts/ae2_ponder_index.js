@@ -1,4 +1,6 @@
 Ponder.tags(event => {
+    if (!Platform.isLoaded('ponderer') || !Platform.isLoaded('ae2')) return
+
     // 目录只登记代表物品，各物品的思索入口仍由场景脚本绑定
     const tag = 'ponderer:ae_components'
     event.add(tag, 'ae2:fluix_glass_cable')

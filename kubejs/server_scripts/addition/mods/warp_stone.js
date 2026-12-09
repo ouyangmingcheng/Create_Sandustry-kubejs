@@ -1,4 +1,5 @@
 ServerEvents.recipes(event => {
+    if (!Platform.isLoaded('create_biotech')) return
 
     const create = event.recipes.create
     const incomplete = 'csd:incomplete_warp_stone'

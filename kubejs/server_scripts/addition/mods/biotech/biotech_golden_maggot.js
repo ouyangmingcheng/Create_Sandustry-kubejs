@@ -1,3 +1,5 @@
+// requires: create_biotech
+
 // Create: Biotech 2.0.0-beta.3: 苍蝇躯干 + 猪灵头部随机间隔产出金蛆。
 // 对齐 PoopSky FlyEntity 的 nextInt(6000) + 6000：6000～11999 游戏刻。
 // 20 TPS 时约 5～10 分钟；每轮重新随机，不受 randomTickSpeed 控制。

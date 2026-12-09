@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_biotech"
+    }
+  ],
   "type": "create_biotech:squid_printer_enchantment_rule",
   "enabled": false
 }

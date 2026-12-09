@@ -1,4 +1,5 @@
 ServerEvents.recipes(event =>{
+    if (!Platform.isLoaded('create_biotech')) return
     
     event.remove({id:'createphantom:mini_phantom'})
 

@@ -1,11 +1,5 @@
 ServerEvents.recipes(event => {
     
-    const C = event.recipes.create
-    const D = event.recipes.createdieselgenerators
-    const Sl = event.shapeless
-    const S = event.shaped
-    const V =event.recipes.vintageimprovements
-    const B = event.recipes.createcraftedbeginning
 
     //黑火药配方 红石->硝粉
     event.replaceInput(

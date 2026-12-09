@@ -2,12 +2,6 @@
 
 ServerEvents.recipes(event =>{
 
-    const C = event.recipes.create
-    const D = event.recipes.createdieselgenerators
-    const Sl = event.shapeless
-    const S = event.shaped
-    const K = event.recipes.kaleidoscope_cookery
-    const V =event.recipes.vintageimprovements
     //火把
     K.chopping_board(
         [
@@ -373,14 +367,17 @@ ServerEvents.recipes(event =>{
         energy: 4000,
         max_charge_rate: 200
     }).id('csd:charging/charged_amethyst_shard')
+    const biotechLoaded = Platform.isLoaded('create_biotech')
     //珍珠->末影珍珠
-    C.mixing(
-        CreateItem.of('minecraft:ender_pearl',0.5),
-        [
-            'csd:pearl',
-            Fluid.of('create_biotech:teleportation',1000)
-        ]
-    ).heatRequirement('heated')
+    if (biotechLoaded) {
+        C.mixing(
+            CreateItem.of('minecraft:ender_pearl',0.5),
+            [
+                'csd:pearl',
+                Fluid.of('create_biotech:teleportation',1000)
+            ]
+        ).heatRequirement('heated')
+    }
     //火箭土豆
     C.deploying(
         'createsandustry:potato_rocket',
@@ -390,18 +387,20 @@ ServerEvents.recipes(event =>{
         ]
     )
     //作者配方
-    V.vacuumizing(
-        CreateItem.of('csd:kirby',0.1),
-        [
-            Fluid.of('creategearsandtavern:sakura_wine',250),
-            Fluid.of('create_biotech:liquid_living_slime',250),
-            'create:goggles',
-            'minecraft:pink_dye',
-            'createsandustry:moonhop'
-        ]
-    )
-    .heatRequirement("superheated")
-    .id("kirby")
+    if (biotechLoaded) {
+        V.vacuumizing(
+            CreateItem.of('csd:kirby',0.1),
+            [
+                Fluid.of('creategearsandtavern:sakura_wine',250),
+                Fluid.of('create_biotech:liquid_living_slime',250),
+                'create:goggles',
+                'minecraft:pink_dye',
+                'createsandustry:moonhop'
+            ]
+        )
+        .heatRequirement("superheated")
+        .id("kirby")
+    }
 
 })
 

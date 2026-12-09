@@ -1,12 +1,6 @@
 ServerEvents.recipes(event =>{
 
 
-    const C = event.recipes.create
-    const Sl = event.shapeless
-    const S = event.shaped
-    const K = event.recipes.kaleidoscope_cookery
-    const V =event.recipes.vintageimprovements
-    const B = event.recipes.createcraftedbeginning
 
     //沙子磨砂配方
     C.sandpaper_polishing(

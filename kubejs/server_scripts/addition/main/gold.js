@@ -1,9 +1,5 @@
 ServerEvents.recipes(event =>{
 
-    const C = event.recipes.create
-    const Sl = event.shapeless
-    const K = event.recipes.kaleidoscope_cookery
-    const V =event.recipes.vintageimprovements
 
     //金锭金块
     event.remove({output:'minecraft:gold_ingot'})

@@ -1,11 +1,5 @@
 ServerEvents.recipes(event =>{
 
-    const C = event.recipes.create
-    const Sl = event.shapeless
-    const S = event.shaped
-    const D = event.recipes.createdieselgenerators
-    const K = event.recipes.kaleidoscope_cookery
-    const V =event.recipes.vintageimprovements
 
     C.mixing(
         'horrrs_pvz:chla_gem',

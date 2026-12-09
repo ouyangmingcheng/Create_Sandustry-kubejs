@@ -4,11 +4,13 @@ ServerEvents.recipes(event => {
     const transitional = 'csd:incomplete_unknown_mechanism'
     const consumeBrassHand = true
 
-    create.sequenced_assembly(
-        states.map(id => CreateItem.of(id, 1)),
-        'create_biotech:butter_cat_engine',
-        [create.deploying(transitional, [transitional,'csd:crushed_wheel' ])]
-    ).transitionalItem(transitional).loops(3).id('csd:unknown_mechanism/assembly')
+    if (Platform.isLoaded('create_biotech')) {
+        create.sequenced_assembly(
+            states.map(id => CreateItem.of(id, 1)),
+            'create_biotech:butter_cat_engine',
+            [create.deploying(transitional, [transitional,'csd:crushed_wheel' ])]
+        ).transitionalItem(transitional).loops(3).id('csd:unknown_mechanism/assembly')
+    }
 
     for (let index = 0; index < states.length; index++) {
         let nextState = states[(index + 1) % states.length]

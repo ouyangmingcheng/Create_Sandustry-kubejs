@@ -1,9 +1,6 @@
 ServerEvents.recipes(event =>{
+    if (!Platform.isLoaded('create_biotech')) return
 
-    const C = event.recipes.create
-    const Sl = event.shapeless
-    const K = event.recipes.kaleidoscope_cookery
-    const V =event.recipes.vintageimprovements
     //蜘蛛
     C.sequenced_assembly(
         [

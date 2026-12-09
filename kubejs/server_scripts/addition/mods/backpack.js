@@ -1,6 +1,4 @@
 ServerEvents.recipes(event =>{
-    const Sl = event.shapeless
-    const S = event.shaped
 
     //女仆背包
     //背包转女仆背包

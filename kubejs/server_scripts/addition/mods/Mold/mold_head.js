@@ -189,9 +189,6 @@ ServerEvents.tags('item', event => {
 })
 
 ServerEvents.recipes(event => {
-    const V = event.recipes.vintageimprovements
-    const D = event.recipes.createdieselgenerators
-    const C = event.recipes.create
 
     if (Platform.isLoaded('ae2')) {
         AE2_PRESS_RECIPES.forEach(entry => {

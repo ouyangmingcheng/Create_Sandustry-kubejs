@@ -1,7 +1,4 @@
 ServerEvents.recipes(event => {
-    const D = event.recipes.createdieselgenerators
-    const C = event.recipes.create
-    const V = event.recipes.vintageimprovements
 
     // 模具
     event.remove({ id: 'createdieselgenerators:cutting/bar_mold' })

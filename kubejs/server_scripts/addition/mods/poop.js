@@ -1,11 +1,5 @@
 ServerEvents.recipes(event =>{
 
-    const C = event.recipes.create
-    const Sl = event.shapeless
-    const S = event.shaped
-    const D = event.recipes.createdieselgenerators
-    const K = event.recipes.kaleidoscope_cookery
-    const V =event.recipes.vintageimprovements
 
     //菜板切屎
     K.chopping_board(
