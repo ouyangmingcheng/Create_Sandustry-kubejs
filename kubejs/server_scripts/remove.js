@@ -12,11 +12,14 @@ ServerEvents.recipes(e =>{
     e.remove({output:'jackseconomy:hundred_dollar_bill_stack'})
     e.remove({output:'jackseconomy:thousand_dollar_bill_stack'})
 
-    //
+    //经典改进
     e.remove({id:'vintageimprovements:curving/diamond'})
     //poopsky
     e.remove({id:'poopsky:mossy_cobblestone_from_compacting'})
     e.remove({id:'poopsky:sand_from_smelting_roundworm_block'})
+
+    //黄铜立方
+    e.remove({id:"create_sa:brass_cube_recipe"})
 })
 //工具
 ServerEvents.recipes(event => {

@@ -15,6 +15,7 @@
     "item.csd.iron_sandpaper": "碎铁细粒砂纸",
     "item.csd.golden_sandpaper": "镀金砂纸",
     "item.csd.crushed_wheel": "量子缠绕态的粉碎轮",
+    "item.csd.brass_compass": "黄铜罗盘",
     
     "item.csd.golden_egg": "金蛋",
     "item.csd.golden_cat": "基金",
@@ -53,6 +54,9 @@
     "item.csd.meteorite_compass.tooltip.summary": "引导一颗_小型陨石_坠向指定方块。",
     "item.csd.meteorite_compass.tooltip.condition1": "潜行时右键方块",
     "item.csd.meteorite_compass.tooltip.behaviour1": "目标上方需要_无遮挡_。提示出现 _3 秒后_ 陨石开始坠落，召唤成功时_消耗 1 个陨石罗盘_。",
+    "item.csd.brass_compass.tooltip.summary": "指向最近的陨石，也可引导一颗带有_黄铜立方_的陨石坠落。",
+    "item.csd.brass_compass.tooltip.condition1": "潜行时右键方块",
+    "item.csd.brass_compass.tooltip.behaviour1": "目标上方需要_无遮挡_。约 _3 秒后_ 陨石开始坠落，并_消耗 1 个黄铜罗盘_。",
     
     "item.csd.golden_sandpaper.tooltip.summary": "可用于_打磨物品_，也可用机械手自动打磨。",
     "item.csd.golden_sandpaper.tooltip.condition1": "手持使用时",

@@ -114,5 +114,10 @@ CreateTooltipEvents.register(event => {
             'STANDARD_CREATE',
             'item.csd.meteorite_compass'
         )
+        event.addWithKey(
+            'csd:brass_compass',
+            'STANDARD_CREATE',
+            'item.csd.brass_compass'
+        )
     }
 })
