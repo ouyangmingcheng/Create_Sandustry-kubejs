@@ -161,7 +161,7 @@ ServerEvents.recipes(event =>{
         [Fluid.of('csd:quicksand', 1000), 'minecraft:bucket'],
         'quicksand:quicksand_bucket'
     )
-
+    //筛振活沙
     V.centrifugation(
         [
             'createsandustry:sand_ball',
@@ -171,6 +171,34 @@ ServerEvents.recipes(event =>{
         1000,
         128
     )
+    //活沙配方
+    Sl(
+        'createsandustry:living_sand', 
+        [
+            'createsandustry:soul_residue',
+            'createsandustry:soul_residue',
+            'createsandustry:soul_residue',
+            'createsandustry:soul_residue',
+            'minecraft:suspicious_sand',
+            'createsandustry:soul_residue',
+            'createsandustry:soul_residue',
+            'createsandustry:soul_residue',
+            'createsandustry:soul_residue'
+        ]).id("createsandustry:living_sand")
+    //可疑的沙子的配方
+    Sl(
+        'minecraft:suspicious_sand',
+        [
+            'create_aquatic_ambitions:suspicious_rock',
+            'create_aquatic_ambitions:suspicious_rock',
+            'create_aquatic_ambitions:suspicious_rock',
+            'create_aquatic_ambitions:suspicious_rock',
+            'minecraft:sand',
+            'create_aquatic_ambitions:suspicious_rock',
+            'create_aquatic_ambitions:suspicious_rock',
+            'create_aquatic_ambitions:suspicious_rock',
+            'create_aquatic_ambitions:suspicious_rock'
+        ]).id("createsandustry:suspicious_sand")
     //沙包
     K.steamer(
         'csd:sand_baozi',
@@ -228,6 +256,16 @@ ServerEvents.recipes(event =>{
             'createsandustry:volatile_sand'
         ]
     ).id("csd:mixing_thunder_sand")
+    //烈焰人燃烧室
+    V.pressurizing(
+        CreateItem.of('create:blaze_burner',1),
+        [
+            'minecraft:campfire',
+            'minecraft:soul_campfire'
+        ]
+    )
+        .secondaryFluidInput(Fluid.of('create_biotech:teleportation',250))
+        .id("csd:blaze_burner")
     
   
 })

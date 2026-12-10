@@ -50,6 +50,12 @@ ItemEvents.modification(event => {
     event.modify('csd:golden_maggot', item => {
         item.setItemName(Text.translate('item.csd.golden_maggot').withColor(0xFFAA00))
     })
+    //轮回余烬
+    event.modify('csd:eternal_flour', item => {
+        item.setItemName(Text.translate('item.csd.eternal_flour').withColor(0xFF55FF))
+    })
+    
+
     
     
     

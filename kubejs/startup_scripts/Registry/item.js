@@ -21,6 +21,7 @@ StartupEvents.registry('item', event =>{
     event.create("csd:incomplete_gacha_machine","create:sequenced_assembly")
     event.create("csd:incomplete_potato_server","create:sequenced_assembly")
     event.create("csd:incomplete_bullet","create:sequenced_assembly")
+    event.create("csd:incomplete_campfire","create:sequenced_assembly")
     //普通物品
     event.create("csd:bar_of_baba_meat")
     event.create("csd:charged_amethyst_shard")
@@ -35,7 +36,14 @@ StartupEvents.registry('item', event =>{
     event.create("csd:golden_cat")
     event.create("csd:glass_batch")
     event.create("csd:amethyst_integrated_circuit")
-    event.create("csd:crushed_wheel")
+    event.create("csd:crushed_wheel")     
+    event.create("csd:smouldering_flame")     
+    event.create("csd:kindled_flame")
+        .texture('minecraft:block/campfire_fire')     
+    event.create("csd:seething_flame")  
+        .texture('minecraft:block/soul_campfire_fire')   
+    event.create("csd:fading_flame")     
+    event.create("csd:eternal_flour")     
     //序列组装（完整）
     event.create("csd:golden_phi")
     event.create("csd:incomplete_golden_phi","create:sequenced_assembly")

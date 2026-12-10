@@ -60,8 +60,24 @@ ServerEvents.recipes(event =>{
         [
             B.gas_injection(['csd:overburning_coal'],['csd:overburning_coal'],[{amount: 250,ingredient: {gas: 'createcraftedbeginning:energized_natural_air'}}]),
             B.gas_injection(['csd:overburning_coal'],['csd:overburning_coal'],[{amount: 250,ingredient: {gas: 'createcraftedbeginning:energized_ultrawarm_air'}}]),
-        ])
+        ]
+    )
         .transitionalItem('csd:overburning_coal')
         .loops(1)
         .id('csd:blaze_powder_from_burning_coal')
+
+    //木板+烈焰煤=营火
+    C.sequenced_assembly(
+        [
+            'minecraft:campfire'
+        ],
+        '#minecraft:planks',
+        [
+            C.cutting('csd:incomplete_campfire','csd:incomplete_campfire'),
+            C.deploying('csd:incomplete_campfire',['csd:incomplete_campfire','csd:burning_coal'])
+        ]
+    )
+        .transitionalItem('csd:incomplete_campfire')
+        .loops(1)
+        .id("minecraft:campfire_sequenced_assembly")
 })

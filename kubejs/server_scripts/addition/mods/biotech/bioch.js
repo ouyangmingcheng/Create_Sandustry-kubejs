@@ -1,3 +1,6 @@
+//生物制造（字面意思）
+
+
 ServerEvents.recipes(event =>{
     if (!Platform.isLoaded('create_biotech')) return
 
@@ -11,14 +14,14 @@ ServerEvents.recipes(event =>{
         ],
         'create_biotech:empty_large_cardboard_box',
         [
-            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:red_dye']),
-            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:black_dye']),
-            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:string'])
+            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:redstone']),
+            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:string']),
+            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','createsandustry:living_sand'])
         ]
     )
     .transitionalItem('csd:incomplete_cardboard_box')
     .loops(8)
-    .id('kubejs:spider_deploying')
+    .id('csd:spider_deploying')
     //苦力怕
     C.sequenced_assembly(
         [
@@ -30,13 +33,13 @@ ServerEvents.recipes(event =>{
         [
             C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:lime_dye']),
             C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:gunpowder']),
-            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:flint'])
+            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','createsandustry:living_sand'])
         ]
 
     )
     .transitionalItem('csd:incomplete_cardboard_box')
     .loops(4)
-    .id('kubejs:creeper_deploying')
+    .id('csd:creeper_deploying')
 
     //猪灵
     C.sequenced_assembly(
@@ -51,12 +54,12 @@ ServerEvents.recipes(event =>{
         [
             C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:porkchop']),
             C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:gilded_blackstone']),
-            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','createsandustry:sand_soul'])
+            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','createsandustry:living_sand'])
         ]
     )
     .transitionalItem('csd:incomplete_cardboard_box')
     .loops(4)
-    .id('kubejs:piglin_deploying')
+    .id('csd:piglin_deploying')
     //兔子
     C.sequenced_assembly(
         [
@@ -74,7 +77,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_cardboard_box')
     .loops(4)
-    .id('kubejs:rabbit_deploying')
+    .id('csd:rabbit_deploying')
     //骷髅
     C.sequenced_assembly(
         [
@@ -86,9 +89,10 @@ ServerEvents.recipes(event =>{
         'create_biotech:empty_large_cardboard_box',
         [
             C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','minecraft:bone']),
+            C.deploying('csd:incomplete_cardboard_box',['csd:incomplete_cardboard_box','createsandustry:living_sand'])
         ]
     )
     .transitionalItem('csd:incomplete_cardboard_box')
     .loops(12)
-    .id('kubejs:skeleton_deploying')
+    .id('csd:skeleton_deploying')
 })

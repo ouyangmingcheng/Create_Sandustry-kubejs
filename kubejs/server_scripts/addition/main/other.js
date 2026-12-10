@@ -388,7 +388,7 @@ ServerEvents.recipes(event =>{
     )
     //作者配方
     if (biotechLoaded) {
-        V.vacuumizing(
+        V.pressurizing(
             CreateItem.of('csd:kirby',0.1),
             [
                 Fluid.of('creategearsandtavern:sakura_wine',250),
