@@ -20,6 +20,8 @@ ServerEvents.recipes(e =>{
 
     //黄铜立方
     e.remove({id:"create_sa:brass_cube_recipe"})
+
+    //e.remove({id:"bakeries:integration/create/mixing/butter_flour_sand"})
 })
 //工具
 ServerEvents.recipes(event => {

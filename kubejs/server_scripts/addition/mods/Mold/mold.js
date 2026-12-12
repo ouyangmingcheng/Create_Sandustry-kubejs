@@ -36,12 +36,17 @@ ServerEvents.recipes(event => {
         100
     )
 
-    // 铸造
+    // 金锭铸造
     D.casting(
         'minecraft:gold_ingot',
         'createdieselgenerators:bar',
         Fluid.of('csd:molten_gold', 125)
     )
+    D.compression_molding(
+        'minecraft:gold_ingot',
+        '10x minecraft:gold_nugget'
+    )
+    //屎铸模
     V.curving(
             'createdieselgenerators:mold[createdieselgenerators:mold_type="csd:poop"]',
             ['csd:mold'],

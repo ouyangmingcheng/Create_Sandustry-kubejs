@@ -22,6 +22,7 @@ StartupEvents.registry('item', event =>{
     event.create("csd:incomplete_potato_server","create:sequenced_assembly")
     event.create("csd:incomplete_bullet","create:sequenced_assembly")
     event.create("csd:incomplete_campfire","create:sequenced_assembly")
+    event.create("csd:creative_blaze_cake_base","create:sequenced_assembly")
     //普通物品
     event.create("csd:bar_of_baba_meat")
     event.create("csd:charged_amethyst_shard")
@@ -51,6 +52,8 @@ StartupEvents.registry('item', event =>{
     event.create("csd:incomplete_seekdeep","create:sequenced_assembly")
     event.create("csd:burning_coal").burnTime(6400)
     event.create("csd:overburning_coal", "create:sequenced_assembly")
+    event.create("create:precision_mechanism_0.3.2")
+    event.create("create:clockwork_component", "create:sequenced_assembly")
 
     
     

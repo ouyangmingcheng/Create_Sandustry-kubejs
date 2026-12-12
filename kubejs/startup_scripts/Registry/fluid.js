@@ -1,5 +1,6 @@
 //流体注册
 StartupEvents.registry('fluid', event => {
+    //熔融金
     event.create('csd:molten_gold', 'thick')
         .type(type => {
             type.descriptionId('fluid_type.csd.molten_gold')
@@ -9,7 +10,18 @@ StartupEvents.registry('fluid', event => {
         .stillTexture('csd:block/molten_gold_still')
         .flowingTexture('csd:block/molten_gold_flow')
         .tint(0xFFFFB000)
+    
+    //野生狗奶
+    event.create('csd:eternal_cream', 'thick')
+        .type(type => {
+            type.descriptionId('fluid_type.csd.eternal_cream')
+                .lightLevel(2)
+        })
+        .stillTexture('csd:block/eternal_cream_still')
+        .flowingTexture('csd:block/eternal_cream_flow')
+        .tint(0xFFFFFF)
 
+    //流沙
     event.create('csd:quicksand', 'thick')
         .type(type => {
             type.descriptionId('fluid_type.csd.quicksand')
