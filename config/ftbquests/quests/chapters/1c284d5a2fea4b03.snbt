@@ -183,5 +183,98 @@
 			x: 2.5d
 			y: -1.5d
 		}
+		{
+			dependencies: ["3384B570003A389E"]
+			entity_vis_size: 1.0f
+			id: "0B2A31E86A39A892"
+			tasks: [{
+				id: "0FFCC815E9A182F4"
+				item: { count: 1, id: "create:brass_funnel" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["57835938E5E55B19"]
+			entity_vis_size: 1.0f
+			id: "14D9071A4D2A7EC1"
+			tasks: [{
+				id: "1D382BC423E40891"
+				item: { count: 1, id: "create:smart_chute" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3F7CEFBCA173F0A6"]
+			entity_vis_size: 1.0f
+			id: "12D8CB0A7894851D"
+			tasks: [{
+				id: "1A5B4102C6196E4B"
+				item: { count: 1, id: "create:brass_tunnel" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3F7CEFBCA173F0A6"
+			tasks: [{
+				id: "22DAF6A5114C64CF"
+				item: { count: 1, id: "create:andesite_tunnel" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "57835938E5E55B19"
+			tasks: [{
+				id: "7E704E4405170208"
+				item: { count: 1, id: "create:chute" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3384B570003A389E"
+			tasks: [{
+				id: "65621BAFB01AF206"
+				item: { count: 1, id: "create:andesite_funnel" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"14D9071A4D2A7EC1"
+				"0B2A31E86A39A892"
+				"12D8CB0A7894851D"
+			]
+			dependency_requirement: "one_completed"
+			entity_vis_size: 1.0f
+			id: "6E17786E08E2E65A"
+			tasks: [
+				{
+					id: "2B193E82F0926FB7"
+					item: { count: 1, id: "create:attribute_filter" }
+					type: "item"
+				}
+				{
+					id: "1C69F63A38EBCBB3"
+					item: { count: 1, id: "create:filter" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.0d
+		}
 	]
 }

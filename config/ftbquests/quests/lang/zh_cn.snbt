@@ -177,6 +177,7 @@
 	]
 	quest.0EBF14072220B159.quest_subtitle: "风味热菜"
 	quest.0EBF14072220B159.title: "青椒炒肉"
+	quest.0FAEF0D7A1DEB2BE.quest_subtitle: "解？"
 	quest.102CFF0CA54AD785.quest_desc: [
 		"把同时符合四项条件的猫饼放进心愿领养箱左侧，从右侧取出金基咪。交易会一并领走猫饼和它携带的物品，记得先卸下想保留的装备。"
 		""
@@ -254,6 +255,7 @@
 	]
 	quest.1A053B0234EA7A03.quest_subtitle: "汤羹炖煮"
 	quest.1A053B0234EA7A03.title: "土豆炖牛肉（烟火版）"
+	quest.1A514AD8CF1DDB14.quest_subtitle: "让我看看"
 	quest.1ABBF3009E12BD20.quest_desc: [
 		"获得一个&6工作台&r"
 		"9个&6木棍&r可以合成一个&6木板&r，这是一个省钱的办法"
@@ -652,6 +654,18 @@
 	]
 	quest.486D698E7183B6E8.quest_subtitle: "搓搓沙"
 	quest.486D698E7183B6E8.title: "奇特的淘金"
+	quest.48F87A13B959F86F.quest_desc: [
+		"天下万物生于有，有生于无。"
+		""
+		"将&6「无」&r投入粉碎轮，你将获得随机的&6有之碎片&r。每块碎片都拥有九种存在属性中的三种，但它们并不完整。"
+		""
+		"你需要利用机械动力的&6属性过滤器&r、&6列表过滤器&r与&e物流系统&r，将这些看似杂乱的碎片分类、分流，再通过&6动力搅拌器&r完成精确覆盖：三个碎片的属性必须&e互不重叠&r，且&e恰好填满&r全部九个属性位，方能合成为&6「有」&r。"
+		""
+		"如何识别碎片之间的联系，如何安排它们的流向，又如何让一条随机产出的生产线持续运转？这些都交给你来解决。"
+		""
+		"最后，让&6「有」&r与&6「无」&r相合，创造 AE2 的&5奇点&r。"
+	]
+	quest.48F87A13B959F86F.quest_subtitle: "有无相生"
 	quest.494B7B8E3CABFF4B.quest_desc: ["饮食记录写了「晚餐，沙拉一份」。当晚你的教练成了销冠。"]
 	quest.494B7B8E3CABFF4B.quest_subtitle: "大盘宴席"
 	quest.494B7B8E3CABFF4B.title: "黄金沙拉"
@@ -699,6 +713,15 @@
 	quest.506C90895AC297AE.quest_desc: ["不可思议，这个世界居然还有活着的生命"]
 	quest.506C90895AC297AE.quest_subtitle: "寻找生命"
 	quest.506C90895AC297AE.title: "找到村庄"
+	quest.508D15D7E907C1AB.quest_desc: [
+		"本章谜题灵感来源于作者非常喜欢的游戏：任天堂的《塞尔达传说：大地的汽笛》"
+		""
+		"获取&6谜面唱片&r，放入&6唱片机&r，等待&e谜面音乐&r播放结束后，用蒸汽笛以同样的旋律进行&e演奏&r。"
+		""
+		"演奏错误则唱片弹出，正确则播放谜底音乐后给予奖励。"
+	]
+	quest.508D15D7E907C1AB.quest_subtitle: "演奏"
+	quest.508D15D7E907C1AB.title: "概要"
 	quest.51229DD941DD9591.quest_subtitle: "更加紧致"
 	quest.51B39F7D13A2016C.quest_subtitle: "看看我把谁请来了"
 	quest.523627B0F4D08B66.quest_desc: [
@@ -753,7 +776,22 @@
 	quest.58C6F2946D28B03E.quest_subtitle: "炭火烤串"
 	quest.58C6F2946D28B03E.title: "烤骨肉相连串"
 	quest.58D0789AD0EB0852.quest_subtitle: "我们可是挚友啊"
-	quest.591B99A736DBA3CD.quest_subtitle: "从无到有"
+	quest.591B99A736DBA3CD.quest_desc: [
+		"你能相信自己的眼睛吗？"
+		""
+		"利用&e粉碎轮悖论&r与&e黄油猫悖论&r，尝试制造一种名为&6「未知构件」&r的特殊机械装置。它们看起来完全相同，却拥有&e不同的内部状态&r。"
+		""
+		"通过&6机械手&r安装&6黄铜手&r，对未知构件进行&e观测&r。你会得到&4红石&r或&a萤石粉&r作为观测结果，但请注意：观测并非单纯地揭示真相，它也会&e改变&r被观测对象本身。"
+		""
+		"每个世界都有属于自己的正确答案。利用实验认识未知构件，借助黄铜漏斗进行识别与分流，再通过&6薛定谔的猫&r尝试解答它们。"
+		""
+		"正确的解答将产生&6「答案构件」&r，错误的解答则会产生&6「错误构件」&r。"
+		""
+		"但不要试图消灭所有错误。你的最终目标是让正确与错误的产量恰好保持在 &e1:1&r。"
+		""
+		"毕竟，在这条产线上，失败也是一种必要的产物。"
+	]
+	quest.591B99A736DBA3CD.quest_subtitle: "对与错"
 	quest.591B99A736DBA3CD.title: "概要"
 	quest.593FC267A686CEC3.quest_desc: [
 		"鱿鱼须烤串用弹韧质地接住酱香与炭火香，须的形状又让表面更容易挂料。受热时间要合适，既保留咬劲，也避免失去鲜嫩，入口才有弹而不硬的节奏。"
@@ -837,6 +875,16 @@
 	quest.60791D4E83A84066.quest_desc: ["&z忠诚！&r"]
 	quest.60791D4E83A84066.quest_subtitle: "谁把我宿舍放mc里了？"
 	quest.60791D4E83A84066.title: "至尊王座"
+	quest.609D6879AFBBB71D.quest_desc: [
+		"设计次谜题的初衷纯粹是作者觉得序列组装中间产物作为组装材料很好玩，如果觉得&e无趣&r或者&e过于困难&r都是&6正常的&r。直接忽略这一章节就行。"
+		""
+		"当然，如果你真的完成了谜题，那得到的奖励也是丰厚的："
+		""
+		"{\"translate\":\"item.createsandustry.gold_mechanism\",\"hoverEvent\":{\"contents\":{\"id\":\"createsandustry:gold_mechanism\",\"count\":1},\"action\":\"show_item\"},\"clickEvent\":{\"action\":\"open_url\",\"value\":\"recipe:id=createsandustry:gold_mechanism&type=item\"},\"color\":\"#AA00AA\"}"
+		""
+		"可以跳过&e序列组装&r的后续步骤，让所有中间产物一步到位（自身除外）"
+	]
+	quest.609D6879AFBBB71D.quest_subtitle: "递归组装"
 	quest.61AF79D54795540B.quest_desc: [
 		"卤肉饭把细切肉与卤汁浇在白饭上，脂香、酱香与米香很容易融合。肉块的大小影响入口的软糯，卤汁的浓淡则决定拌饭的滋味，一碗里细节不少。"
 		""
@@ -906,6 +954,9 @@
 	quest.6E0A05336ED3EAB3.quest_desc: ["筷子敲上去挺响的。我先吃别的，这盘解冻了叫我。"]
 	quest.6E0A05336ED3EAB3.quest_subtitle: "大盘宴席"
 	quest.6E0A05336ED3EAB3.title: "寒带风味刺身"
+	quest.6E17786E08E2E65A.quest_desc: ["&6列表过滤器&r可以放入&6其他过滤器&r，这在进行一些复杂的过滤管理时非常有用"]
+	quest.6E17786E08E2E65A.quest_subtitle: "黑白名单"
+	quest.6E17786E08E2E65A.title: "过滤器"
 	quest.6E2C1BD8D5D23CDE.title: "厕所"
 	quest.6EACA26E337B746E.quest_desc: ["刚才还有一块肉。我才拿起筷子，怎么就对我关闭访问了？"]
 	quest.6EACA26E337B746E.quest_subtitle: "米面主食"
@@ -1057,6 +1108,7 @@
 	task.3366C3E5F07B0A1F.title: "观察雕刻南瓜"
 	task.379ABD031E0300B0.title: "Any #minecraft:logs"
 	task.37E2BEABB7D18BE8.title: "实现Token自由"
+	task.40A9E2576AC3B6E2.title: "概要"
 	task.40F27D0D02ED3F59.title: "任意植物"
 	task.4193786D2A5BA7A3.title: "有之碎片"
 	task.4252D20F9C507024.title: "进入海洋群系"
@@ -1073,6 +1125,7 @@
 	task.722E678A1A6DEE31.title: "一桶粪水"
 	task.723AD139E3D220FC.title: "任意肉"
 	task.735F089ED4CB16A2.title: "饮下长岛冰茶，听见命运的回响"
+	task.743935A8E9198C91.title: "概要"
 	task.78DF3D560520B9CA.title: "观察村民"
 	task.7FE79757177922A1.title: "种子"
 	task.D2BECBCC65E44879.title: "取回重新灌满的水桶"

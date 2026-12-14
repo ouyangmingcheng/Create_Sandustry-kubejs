@@ -13,7 +13,7 @@
 		{
 			id: "0988AA124D5155C2"
 			linked_quest: "1ABBF3009E12BD20"
-			x: -1.5d
+			x: -3.5d
 			y: 0.0d
 		}
 		{
@@ -21,6 +21,18 @@
 			linked_quest: "45C766F512EA21B3"
 			x: 3.5d
 			y: 0.0d
+		}
+		{
+			id: "08B93869E4C55A56"
+			linked_quest: "08D1F909B69C7D82"
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			id: "6FAA052D4F0C8C1D"
+			linked_quest: "4C7A088D164D9629"
+			x: 1.0d
+			y: -1.5d
 		}
 	]
 	quests: [
@@ -32,7 +44,7 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -5.5d
 			y: 0.0d
 		}
 		{
@@ -45,7 +57,7 @@
 				id: "26B74F2CF6DB8CD5"
 				type: "checkmark"
 			}]
-			x: 1.0d
+			x: -1.0d
 			y: 0.0d
 		}
 		{

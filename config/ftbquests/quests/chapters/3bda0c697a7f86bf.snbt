@@ -56,5 +56,16 @@
 			x: 2.0d
 			y: -0.5d
 		}
+		{
+			entity_vis_size: 1.0f
+			id: "1A514AD8CF1DDB14"
+			tasks: [{
+				id: "6459B7D40448D327"
+				item: { count: 1, id: "create:content_observer" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
 	]
 }

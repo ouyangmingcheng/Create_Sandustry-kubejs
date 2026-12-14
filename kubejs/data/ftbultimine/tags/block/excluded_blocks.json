@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:sand",
+    "#c:sands",
+    "minecraft:soul_sand",
+    {
+      "id": "#createsandustry:sand",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:casting_sand",
+      "required": false
+    }
+  ]
+}

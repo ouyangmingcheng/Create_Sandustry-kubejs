@@ -19,7 +19,20 @@
 		y: 1.5d
 	}]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "69E9741E19926D69"
+			linked_quest: "1A514AD8CF1DDB14"
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			id: "33DEB4CA7B47D8F7"
+			linked_quest: "6E17786E08E2E65A"
+			x: 4.0d
+			y: 2.5d
+		}
+	]
 	quests: [
 		{
 			dependencies: [
@@ -153,12 +166,26 @@
 		{
 			entity_vis_size: 1.0f
 			id: "591B99A736DBA3CD"
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "175951C86026D57E"
 				type: "checkmark"
 			}]
 			x: -4.0d
 			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "48F87A13B959F86F"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "40A9E2576AC3B6E2"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.25d
 		}
 	]
 }

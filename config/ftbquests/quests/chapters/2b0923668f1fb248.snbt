@@ -138,5 +138,17 @@
 			x: 4.5d
 			y: -4.0d
 		}
+		{
+			entity_vis_size: 1.0f
+			id: "508D15D7E907C1AB"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "743935A8E9198C91"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -6.0d
+		}
 	]
 }

@@ -35,6 +35,15 @@
 			dependencies: ["5F6E05626658C423"]
 			entity_vis_size: 1.0f
 			id: "67EE641990665877"
+			rewards: [{
+				count: 100
+				id: "0541B5FD5D60280A"
+				item: {
+					count: 1
+					id: "create:precision_mechanism"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "6CB9B15818C044B1"
 				item: { count: 1, id: "csd:golden_phi" }
@@ -98,6 +107,8 @@
 		{
 			entity_vis_size: 1.0f
 			id: "609D6879AFBBB71D"
+			shape: "diamond"
+			size: 2.0d
 			tasks: [{
 				id: "44A8326F3CA48CB9"
 				type: "checkmark"
