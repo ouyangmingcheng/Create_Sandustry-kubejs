@@ -38,7 +38,14 @@ ServerEvents.recipes(event =>{
             C.deploying(incomplete, [incomplete, 'ae2:logic_processor']),
             C.deploying(incomplete, [incomplete, 'ae2:calculation_processor']),
             C.deploying(incomplete, [incomplete, 'ae2:engineering_processor']),
-            event.recipes.createcraftedbeginning.gas_injection([incomplete],[incomplete],[{amount: 250,ingredient: {gas: 'createcraftedbeginning:energized_ultrawarm_air'}}])
+            event.custom({
+                type: 'createcraftedbeginning:gas_injection',
+                ingredients: [{ item: incomplete }],
+                results: [{ id: incomplete }],
+                gas_ingredients: [
+                    { amount: 250, ingredient: { gas: 'createcraftedbeginning:energized_ultrawarm_air' } }
+                ]
+            })
         ]
     )
     .transitionalItem(incomplete)

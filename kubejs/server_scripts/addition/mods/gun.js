@@ -82,7 +82,7 @@ ServerEvents.recipes(event => {
     // 火棉
     event.remove({ id: 'createbigcannons:mixing/guncotton' })
     B.chilled_mixing(
-        'createbigcannons:guncotton',
+        ['createbigcannons:guncotton'],
         [
             'create:pulp',
             'createbigcannons:nitropowder',

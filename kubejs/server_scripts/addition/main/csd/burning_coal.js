@@ -58,8 +58,22 @@ ServerEvents.recipes(event =>{
         ],
         'csd:burning_coal',
         [
-            B.gas_injection(['csd:overburning_coal'],['csd:overburning_coal'],[{amount: 250,ingredient: {gas: 'createcraftedbeginning:energized_natural_air'}}]),
-            B.gas_injection(['csd:overburning_coal'],['csd:overburning_coal'],[{amount: 250,ingredient: {gas: 'createcraftedbeginning:energized_ultrawarm_air'}}]),
+            event.custom({
+                type: 'createcraftedbeginning:gas_injection',
+                ingredients: [{ item: 'csd:overburning_coal' }],
+                results: [{ id: 'csd:overburning_coal' }],
+                gas_ingredients: [
+                    { amount: 250, ingredient: { gas: 'createcraftedbeginning:energized_natural_air' } }
+                ]
+            }),
+            event.custom({
+                type: 'createcraftedbeginning:gas_injection',
+                ingredients: [{ item: 'csd:overburning_coal' }],
+                results: [{ id: 'csd:overburning_coal' }],
+                gas_ingredients: [
+                    { amount: 250, ingredient: { gas: 'createcraftedbeginning:energized_ultrawarm_air' } }
+                ]
+            })
         ]
     )
         .transitionalItem('csd:overburning_coal')

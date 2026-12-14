@@ -250,7 +250,7 @@ ServerEvents.recipes(event =>{
     .id("csd:glass")
     //湿沙子+烈性沙子=雷霆沙子
     B.chilled_mixing(
-        'createsandustry:thunder_sand',
+        ['createsandustry:thunder_sand'],
         [
             'createsandustry:wet_sand',
             'createsandustry:volatile_sand'
