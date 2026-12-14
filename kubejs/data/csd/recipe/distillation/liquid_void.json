@@ -1,0 +1,22 @@
+{
+  "type": "createdieselgenerators:distillation",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "fluid": "createdieselgenerators:diesel",
+      "amount": 500
+    }
+  ],
+  "heat_requirement": "superheated",
+  "processing_time": 600,
+  "results": [
+    {
+      "id": "csd:liquid_void",
+      "amount": 10
+    },
+    {
+      "id": "createdieselgenerators:gasoline",
+      "amount": 490
+    }
+  ]
+}

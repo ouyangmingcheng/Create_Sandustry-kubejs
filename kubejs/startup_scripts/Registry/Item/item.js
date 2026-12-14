@@ -9,7 +9,7 @@ StartupEvents.registry('item', event =>{
     event.create('csd:incomplete_void_mechanism','create:sequenced_assembly')
     event.create('csd:useless_mechanism')
     event.create('csd:incomplete_useless_mechanism','create:sequenced_assembly')
-    event.create('csd:ominous_mechanism')
+    // 污秽构件本体在 Gun/ominous_mechanism.js 中注册为改装件。
     event.create('csd:incomplete_ominous_mechanism','create:sequenced_assembly')
     //序列组装中间产物
     event.create('csd:incomplete_cardboard_box','create:sequenced_assembly')

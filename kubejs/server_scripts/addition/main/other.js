@@ -2,6 +2,15 @@
 
 ServerEvents.recipes(event =>{
 
+    //吸管：铁棒轧制
+    event.remove({ id: 'create:rolling/bamboo' })
+    event.remove({ id: 'create:rolling/paper' })
+    event.custom({
+        type: 'createaddition:rolling',
+        ingredients: [{ item: 'createaddition:iron_rod' }],
+        results: [{ id: 'createaddition:straw', count: 1 }]
+    }).id('csd:rolling/straw')
+
     //火把
     K.chopping_board(
         [

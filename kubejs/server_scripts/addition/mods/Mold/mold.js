@@ -44,6 +44,7 @@ ServerEvents.recipes(event => {
     )
     D.compression_molding(
         'minecraft:gold_ingot',
+        'createdieselgenerators:bar',
         '10x minecraft:gold_nugget'
     )
     //屎铸模

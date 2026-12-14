@@ -1,4 +1,32 @@
 ServerEvents.recipes(event => {
+    // 屎包蛆弹改装件
+    event.shaped(
+        'csd:poop_bullet', 
+        [
+            ' A ',
+            'ABA',
+            'BCB'
+        ], 
+        {
+            'A': 'poopsky:maggots_block',
+            'B': 'csd:poop_ingot',
+            'C': 'irons_artifice:blackpowder'
+        }
+    )
+        .id('csd:poop_bullet')
+
+    // 用创造烈焰蛋糕升级燃烧配件
+    event.shapeless('csd:creative_blaze_cake_modifier', [
+        'irons_artifice:incendiary_tip_modifier',
+        'create:creative_blaze_cake'
+    ]).id('csd:creative_blaze_cake_modifier')
+
+    // 诅咒硬币
+    event.shapeless('csd:cursed_coin', [
+        'irons_artifice:soulfire_coin_modifier',
+        'jackseconomy:ten_dollar_bill',
+        'minecraft:echo_shard'
+    ]).id('csd:cursed_coin')
     
 
     //黑火药配方 红石->硝粉
@@ -76,4 +104,16 @@ ServerEvents.recipes(event => {
     'B': 'irons_artifice:blackpowder',
     'C': 'ae2:singularity'
 }).id("csd:singularity_charge_modifier")
+
+    //抓钩配件
+    event.remove({ output: 'irons_artifice:hook_shot_modifier' })
+    event.shaped('irons_artifice:hook_shot_modifier', [
+    'AAB',
+    ' CA',
+    'C A'
+], {
+    'A': 'create:iron_sheet',
+    'B': 'irons_artifice:bullet',
+    'C': 'create:minecart_coupling'
+}).id("csd:hook_shot_modifier")
 })

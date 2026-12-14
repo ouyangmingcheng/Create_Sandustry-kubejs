@@ -20,7 +20,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_void_mechanism')
     .loops(4)
-    .id('kubejs:void_mechanism')
+    .id('csd:void_mechanism')
     //污秽构件
     C.sequenced_assembly(
 
@@ -44,7 +44,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_ominous_mechanism')
     .loops(4)
-    .id('kubejs:ominous_mechanism')
+    .id('csd:ominous_mechanism')
     //无用构件
     C.sequenced_assembly(
 
@@ -73,7 +73,7 @@ ServerEvents.recipes(event =>{
     )
     .transitionalItem('csd:incomplete_useless_mechanism')
     .loops(2)
-    .id('kubejs:useless_mechanism')
+    .id('csd:useless_mechanism')
     //黄金phi
     C.sequenced_assembly(
         [
@@ -112,7 +112,7 @@ ServerEvents.recipes(event =>{
     )
     .loops(1)
     .transitionalItem('csd:incomplete_golden_phi')
-    .id('kubejs:golden_phi')
+    .id('csd:golden_phi')
     
     //黄金phi——2
     C.sequenced_assembly(
@@ -124,15 +124,46 @@ ServerEvents.recipes(event =>{
         [
             C.pressing('csd:incomplete_golden_phi','csd:incomplete_golden_phi'),
             C.cutting('csd:incomplete_golden_phi','csd:incomplete_golden_phi'),
-            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"kubejs:golden_phi_2",progress:0.33333334f,step:2}]']),
-            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"kubejs:golden_phi_2",progress:0.5f,step:3}]']),
-            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"kubejs:golden_phi_2",progress:0.6666667f,step:4}]']),
-            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"kubejs:golden_phi_2",progress:0.8333333f,step:5}]']),
+            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"csd:golden_phi_2",progress:0.33333334f,step:2}]']),
+            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"csd:golden_phi_2",progress:0.5f,step:3}]']),
+            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"csd:golden_phi_2",progress:0.6666667f,step:4}]']),
+            C.deploying('csd:incomplete_golden_phi',['csd:incomplete_golden_phi','csd:incomplete_golden_phi[create:sequenced_assembly={id:"csd:golden_phi_2",progress:0.8333333f,step:5}]']),
         ]
     )
     .loops(1)
     .transitionalItem('csd:incomplete_golden_phi')
-    .id('kubejs:golden_phi_2')
+    .id('csd:golden_phi_2')
+
+    //精建国
+    C.sequenced_assembly(
+        [
+            CreateItem.of('create:precision_mechanism_0.3.2',0.80537),
+            CreateItem.of('create:precision_mechanism',0.19463)
+        ],
+        'create:precision_mechanism',
+        [
+            C.cutting('create:clockwork_component','create:clockwork_component'),
+            C.filling('create:clockwork_component',['create:clockwork_component',Fluid.of('csd:eternal_cream',50)]),
+            C.pressing('create:clockwork_component','create:clockwork_component'),
+        ]
+    )
+    .loops(1)
+    .transitionalItem('create:clockwork_component')
+    .id('create:precision_mechanism_0.3.2')
+
+    //批量精密构件
+    C.deploying(
+        [
+            CreateItem.of('create:precision_mechanism',0.8),
+            CreateItem.of('2x create:precision_mechanism',0.6),
+            CreateItem.of('4x create:precision_mechanism',0.4),
+            CreateItem.of('16x create:precision_mechanism',0.2)
+        ],
+        [
+            'create:precision_mechanism_0.3.2',
+            'csd:golden_phi'
+        ]
+    ).id("csd:deploying_precision_mechanism")
     
 
     //大肥鱼
@@ -150,6 +181,6 @@ ServerEvents.recipes(event =>{
         )
         .loops(1)
         .transitionalItem('csd:incomplete_seekdeep')
-        .id('kubejs:seekdeep')
+        .id('csd:seekdeep')
     }
 })

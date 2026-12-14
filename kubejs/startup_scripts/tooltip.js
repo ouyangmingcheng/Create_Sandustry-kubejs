@@ -65,6 +65,11 @@ ItemEvents.modification(event => {
 
 CreateTooltipEvents.register(event => {
     event.addWithKey(
+        'csd:liquid_void_bucket',
+        'STANDARD_CREATE',
+        'item.csd.liquid_void_bucket'
+    )
+    event.addWithKey(
         'csd:plant_downgrade_smithing_template',
         'STANDARD_CREATE',
         'item.csd.plant_downgrade_smithing_template'
@@ -83,6 +88,11 @@ CreateTooltipEvents.register(event => {
         'csd:ominous_mechanism',
         'STANDARD_CREATE',
         'item.csd.ominous_mechanism'
+    )
+    event.addWithKey(
+        'csd:cursed_coin',
+        'STANDARD_CREATE',
+        'item.csd.cursed_coin'
     )
     event.addWithKey(
         'csd:burning_coal',
@@ -113,6 +123,11 @@ CreateTooltipEvents.register(event => {
         'poopsky:golden_shit',
         'STANDARD_CREATE',
         'item.csd.golden_shit'
+    )
+    event.addWithKey(
+        'illagerinvasion:horn_of_sight',
+        'STANDARD_CREATE',
+        'item.csd.horn_of_sight'
     )
     if (Platform.isLoaded('ae2') && Platform.isLoaded('ohmymeteors')) {
         event.addWithKey(

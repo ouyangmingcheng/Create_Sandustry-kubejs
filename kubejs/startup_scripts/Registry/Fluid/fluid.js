@@ -21,6 +21,16 @@ StartupEvents.registry('fluid', event => {
         .flowingTexture('csd:block/eternal_cream_flow')
         .tint(0xFFFFFF)
 
+    //液态虚空
+    event.create('csd:liquid_void', 'thick')
+        .type(type => {
+            type.descriptionId('fluid_type.csd.liquid_void')
+        })
+        .stillTexture('csd:block/liquid_void_still')
+        .flowingTexture('csd:block/liquid_void_flow')
+        .tint(0xFFFFFFFF)
+        .translucent()
+
     //流沙
     event.create('csd:quicksand', 'thick')
         .type(type => {
