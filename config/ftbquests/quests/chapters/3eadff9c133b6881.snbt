@@ -1,0 +1,812 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "3eadff9c133b6881"
+	group: "3DDD51472462188C"
+	icon: {
+		id: "kaleidoscope_grilling:grilled_beef_skewer"
+	}
+	id: "3EADFF9C133B6881"
+	images: [
+		{
+			height: 1.2d
+			id: "18F7F454D82DE368"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.8d
+			x: -19.6d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			id: "20D91DC20DCFF540"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 17.6d
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			id: "0A31A3C8E67FF1FA"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.8d
+			x: 9.6d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			id: "3397C617200C0553"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.4d
+			x: 11.4d
+			y: 12.9d
+		}
+		{
+			height: 1.2d
+			id: "4278AE2C3BE62418"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.8d
+			x: 18.8d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			id: "1400FC6B4D8C2327"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.8d
+			x: -19.6d
+			y: 12.9d
+		}
+		{
+			height: 1.2d
+			id: "27211F2B66ACD160"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.8d
+			x: -19.6d
+			y: 22.2d
+		}
+	]
+	order_index: 1
+	quest_links: [
+		{
+			hide_dependency_lines: false
+			id: "61E3212CE0CA7135"
+			linked_quest: "6C39CFF19C142416"
+			size: 1.5d
+			x: -19.6d
+			y: 2.5d
+		}
+		{
+			hide_dependency_lines: false
+			id: "13C841BD24CFA2CA"
+			linked_quest: "32363E3CF516B631"
+			size: 1.5d
+			x: -12.2d
+			y: 2.5d
+		}
+	]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:red_sweet_potato_porridge"
+			}
+			id: "0A8D9A7587418B6D"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "7F91057383458451"
+				item: { count: 1, id: "kaleidoscope_grilling:red_sweet_potato_porridge" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 11.4d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:sour_spicy_noodles"
+			}
+			id: "40CB23ADAF8488D9"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "44644C2C7634FE35"
+				item: { count: 1, id: "kaleidoscope_grilling:sour_spicy_noodles" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 9.6d
+			y: 6.1d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:houttuynia_stir_fried_pork"
+			}
+			id: "7C496208C0D88D70"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "3D7A5B4429138D24"
+				item: { count: 1, id: "kaleidoscope_grilling:houttuynia_stir_fried_pork" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 7.8d
+			y: 15.4d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:green_pepper_squid_tentacles"
+			}
+			id: "56390498EF4FD079"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "63CBF5CAAC8677E7"
+				item: { count: 1, id: "kaleidoscope_grilling:green_pepper_squid_tentacles" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 15.0d
+			y: 15.4d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:braised_chicken_wings"
+			}
+			id: "22278E42FB67CAFD"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "3023A387D7F9E717"
+				item: { count: 1, id: "kaleidoscope_grilling:braised_chicken_wings" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 11.4d
+			y: 15.4d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:potato_beef_stew"
+			}
+			id: "1A053B0234EA7A03"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "43D790B4F79E78BB"
+				item: { count: 1, id: "kaleidoscope_grilling:potato_beef_stew" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -19.6d
+			y: 24.7d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:roasted_sweet_potato"
+			}
+			id: "19D1403AE3B1C697"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "78EBDFDECB8F2853"
+				item: { count: 1, id: "kaleidoscope_grilling:roasted_sweet_potato" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -21.4d
+			y: 15.4d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:roasted_chicken_wing"
+			}
+			id: "065A8F5B93C36B9B"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "148DF1CEF62CDD23"
+				item: { count: 1, id: "kaleidoscope_grilling:roasted_chicken_wing" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -17.8d
+			y: 15.4d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:cold_houttuynia"
+			}
+			id: "486877B828AEBA7B"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "60FA289EB7AFAD7A"
+				item: { count: 1, id: "kaleidoscope_grilling:cold_houttuynia" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 17.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:sugared_tomato"
+			}
+			id: "389685730A80CE0F"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "47AA37242405B8E5"
+				item: { count: 1, id: "kaleidoscope_grilling:sugared_tomato" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 20.6d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:secret_skewer"
+			}
+			id: "42871FB93FC59CE3"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "41F74F7F52566C84"
+				item: { count: 1, id: "kaleidoscope_grilling:secret_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -1.4d
+			y: 13.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:mysterious_skewer"
+			}
+			id: "47DEF5747238D6A6"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "28DC430303A3C847"
+				item: { count: 1, id: "kaleidoscope_grilling:mysterious_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.2d
+			y: 13.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:dark_grilling"
+			}
+			id: "2C31B4696AA4DCD7"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "169346F6CAB0DE4E"
+				item: { count: 1, id: "kaleidoscope_grilling:dark_grilling" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -3.2d
+			y: 16.9d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_lamb_skewer"
+			}
+			id: "5BD496F226150588"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "3A9F488E4B46252B"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_lamb_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.2d
+			y: 6.1d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_golden_skewer"
+			}
+			id: "3ED7F5D8E93E62B5"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "73ABCBC55B97F716"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_golden_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -6.8d
+			y: 16.9d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:ordinary_skewer"
+			}
+			id: "184771CDF6A556B4"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "39E2970115EBFF44"
+				item: { count: 1, id: "kaleidoscope_grilling:ordinary_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -8.6d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_beef_skewer"
+			}
+			id: "389862859556B3BD"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "25631C9E4F7FE5BA"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_beef_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 6.1d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_pork_belly_skewer"
+			}
+			id: "788D5C9711E828F2"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "69AC5DF188D8961A"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_pork_belly_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.2d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_chicken_skin_skewer"
+			}
+			id: "13B0203F5EC27DFB"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "77C2C504C385F9CE"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_chicken_skin_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -8.6d
+			y: 13.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_mid_wing_skewer"
+			}
+			id: "53153E4E64C9C259"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "4830A254E103F612"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_mid_wing_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_squid_tentacle_skewer"
+			}
+			id: "593FC267A686CEC3"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "1CAE779C0C88076D"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_squid_tentacle_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -12.2d
+			y: 13.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_fish_skewer"
+			}
+			id: "245E56425A19CCE9"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "1C0984666E19CAA1"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_fish_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.2d
+			y: 9.7d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_sweet_potato_sheet_skewer"
+			}
+			id: "3F5FC9431EC91332"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "38577DBC5F00742E"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_sweet_potato_sheet_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -12.2d
+			y: 9.7d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_potato_slice_skewer"
+			}
+			id: "484B9E208ED67E45"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "6B5409C9D9D3854E"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_potato_slice_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -12.2d
+			y: 6.1d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_caterpillar_skewer"
+			}
+			id: "331BA0EAF1006A26"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "3F2414D692923581"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_caterpillar_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -1.4d
+			y: 6.1d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_mushroom_skewer"
+			}
+			id: "523627B0F4D08B66"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "0888D347EC0208B0"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_mushroom_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -8.6d
+			y: 9.7d
+		}
+		{
+			dependencies: ["6C39CFF19C142416"]
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_bun_slice_skewer"
+			}
+			id: "27A5026F31280D50"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "43450886707F07BB"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_bun_slice_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -19.6d
+			y: 6.1d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_ender_pearl_skewer"
+			}
+			id: "4BB30CC9E58B8DA1"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "28A91A37BAD15292"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_ender_pearl_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -8.6d
+			y: 6.1d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_meatball_skewer"
+			}
+			id: "134934F0C9304DDC"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "1256A676A37DD080"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_meatball_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -1.4d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_slime_skewer"
+			}
+			id: "5C6A2CCBC53D0A95"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "46DB2AC606B05DB5"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_slime_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 13.3d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_meat_and_bone_skewer"
+			}
+			id: "58C6F2946D28B03E"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "33E204F0922DB80A"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_meat_and_bone_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -1.4d
+			y: 9.7d
+		}
+		{
+			dependencies: ["32363E3CF516B631"]
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_fried_egg_skewer"
+			}
+			id: "3D094435499DF7F7"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "16E33136EA657290"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_fried_egg_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -15.447619047619042d
+			y: 2.492857142857133d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_details_until_startable: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "kaleidoscope_grilling:grilled_gluten_skewer"
+			}
+			id: "6D5D65279F5DDD2D"
+			progression_mode: "linear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "653C8BCA16107DBA"
+				item: { count: 1, id: "kaleidoscope_grilling:grilled_gluten_skewer" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 9.7d
+		}
+	]
+}

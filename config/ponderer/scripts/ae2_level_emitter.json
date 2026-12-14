@@ -1,0 +1,396 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_level_emitter",
+  "internalId": "ponderer:ae2_level_emitter",
+  "exported": false,
+  "items": [
+    "ae2:level_emitter"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 标准发信器",
+    "en_us": "Using the ME Level Emitter"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_level_emitter_watch_stock"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "watch_stock",
+      "title": {
+        "zh_cn": "用库存点亮红石灯",
+        "en_us": "Light a lamp when stock reaches a threshold"
+      },
+      "steps": [
+        {
+          "id": "watch_stock_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "watch_stock_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "watch_stock_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_level_emitter_watch_stock",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            0
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "watch_stock_09",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "watch_stock_10",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "ME 标准发信器读取网络库存，用红石信号报告库存是否达到设定值",
+            "en_us": "The ME Level Emitter reads network stock and reports whether it meets a threshold"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "watch_stock_11",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "watch_stock_12",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "watch_stock_13",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "watch_stock_14",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "stock_settings_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:storage_level_emitter",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "0",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:1}},visual:{},north:{id:\"ae2:level_emitter\",visual:{powered:1b,missingChannel:0b,on:0b},config:[],craft_via_redstone:\"NO\",fuzzy_mode:\"IGNORE_ALL\",redstone_emitter:\"HIGH_SIGNAL\",lastReportedValue:63L,reportingValue:64L,prevState:0b}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "stock_settings_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "stock_settings_03",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "在右侧样品槽放圆石，发信器就会只数网络里的圆石",
+                "en_us": "Set cobblestone in the sample slot to count only cobblestone in the network"
+              },
+              "point": [
+                0.65,
+                0.48
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "stock_settings_04",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "stock_settings_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.65,
+                0.48
+              ],
+              "direction": "up",
+              "item": "minecraft:cobblestone"
+            },
+            {
+              "id": "stock_settings_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "stock_settings_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 1,
+                  "item": "minecraft:cobblestone"
+                }
+              ]
+            },
+            {
+              "id": "stock_settings_08",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "stock_settings_09",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "在数值框填 64，输出模式设为达到阈值时发出信号",
+                "en_us": "Set the threshold to 64 and choose to emit when the threshold is reached"
+              },
+              "point": [
+                -0.15,
+                0.48
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "stock_settings_10",
+              "type": "idle",
+              "duration": 75
+            }
+          ],
+          "panelCrop": [
+            0.05,
+            0.07,
+            0.86,
+            0.3
+          ],
+          "panelTransform": [
+            0,
+            0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "watch_stock_15",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "watch_stock_16",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:1}},visual:{},north:{id:\"ae2:level_emitter\",visual:{powered:1b,missingChannel:0b,on:0b},config:[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":0L}],craft_via_redstone:\"NO\",fuzzy_mode:\"IGNORE_ALL\",redstone_emitter:\"HIGH_SIGNAL\",lastReportedValue:63L,reportingValue:64L,prevState:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "watch_stock_17",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "watch_stock_18",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "现在只有 63 个圆石，发信器不亮，红石灯也保持熄灭",
+            "en_us": "At 63 cobblestone the emitter and the lamp are off"
+          },
+          "point": [
+            2.5,
+            1.98,
+            0.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "watch_stock_19",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "watch_stock_20",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            0.5,
+            1.5,
+            2.08
+          ],
+          "direction": "up",
+          "item": "minecraft:cobblestone"
+        },
+        {
+          "id": "watch_stock_21",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "watch_stock_22",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0"
+          },
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":64L}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "watch_stock_23",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:1}},visual:{},north:{id:\"ae2:level_emitter\",visual:{powered:1b,missingChannel:0b,on:1b},config:[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":0L}],craft_via_redstone:\"NO\",fuzzy_mode:\"IGNORE_ALL\",redstone_emitter:\"HIGH_SIGNAL\",lastReportedValue:64L,reportingValue:64L,prevState:1b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "watch_stock_24",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "blockProperties": {
+            "north": "side",
+            "south": "side",
+            "east": "none",
+            "west": "none",
+            "power": "15"
+          },
+          "reDrawBlocks": true
+        },
+        {
+          "id": "watch_stock_25",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            0
+          ],
+          "blockProperties": {
+            "lit": "true"
+          },
+          "reDrawBlocks": true
+        },
+        {
+          "id": "watch_stock_26",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "watch_stock_27",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "库存达到 64，发信器亮起，红石信号点亮前方的灯",
+            "en_us": "At 64 cobblestone the emitter turns on and lights the lamp in front"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "watch_stock_28",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "watch_stock_29",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "也可以改为低于阈值时发出信号，用来做缺货提醒",
+            "en_us": "Choose to emit below the threshold to make a low-stock alert"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "watch_stock_30",
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_energy_acceptor",
+  "internalId": "ponderer:ae2_energy_acceptor",
+  "exported": false,
+  "items": [
+    "ae2:energy_acceptor",
+    "ae2:cable_energy_acceptor"
+  ],
+  "title": {
+    "zh_cn": "使用能源接收器",
+    "en_us": "Using the Energy Acceptor"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_energy_acceptor_block_power",
+    "ponderer:ae2_energy_acceptor_part_power"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "block_power",
+      "title": {
+        "zh_cn": "给第一个 ME 网络供电",
+        "en_us": "Power your first ME network"
+      },
+      "steps": [
+        {
+          "id": "block_power_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "block_power_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "block_power_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_energy_acceptor_block_power",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "block_power_07",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "block_power_08",
+          "type": "text",
+          "duration": 70,
+          "point": [
+            4.5,
+            1.58,
+            2.12
+          ],
+          "text": {
+            "zh_cn": "这里用交流发电机提供 FE 给发电机接上旋转动力，它就能向相邻设备送电",
+            "en_us": "This alternator provides FE Supply rotational power and it can send energy to adjacent blocks"
+          },
+          "placeNearTarget": true
+        },
+        {
+          "id": "block_power_09",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "block_power_10",
+          "type": "text",
+          "duration": 70,
+          "point": [
+            3.5,
+            1.52,
+            2.5
+          ],
+          "text": {
+            "zh_cn": "把能源接收器夹在发电机和 ME 线缆之间，让它把 FE 转成网络所用的 AE",
+            "en_us": "Place the Energy Acceptor between the alternator and the ME cable It converts FE to AE for the network"
+          },
+          "placeNearTarget": true
+        },
+        {
+          "id": "block_power_11",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "block_power_12",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.52,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:energy_acceptor"
+        },
+        {
+          "id": "block_power_13",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "block_power_14",
+          "type": "set_block",
+          "block": "ae2:energy_acceptor",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "direction": "down",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "block_power_15",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "block_power_16",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:2,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}}}",
+          "reDrawBlocks": true,
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "9"
+          }
+        },
+        {
+          "id": "block_power_17",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "block_power_18",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "block_power_19",
+          "type": "text",
+          "duration": 60,
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "text": {
+            "zh_cn": "终端和驱动器亮起，小型 ME 网络就能开始存取物品",
+            "en_us": "When the terminal and drive light up, the small ME network can store and retrieve items"
+          },
+          "placeNearTarget": true
+        },
+        {
+          "id": "block_power_20",
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    },
+    {
+      "id": "part_power",
+      "title": {
+        "zh_cn": "在线缆末端安装扁平版",
+        "en_us": "Install the flat Energy Acceptor"
+      },
+      "steps": [
+        {
+          "id": "part_power_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "part_power_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "part_power_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_energy_acceptor_part_power",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "part_power_08",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "part_power_09",
+          "type": "text",
+          "duration": 70,
+          "point": [
+            3.5,
+            1.52,
+            2.47
+          ],
+          "text": {
+            "zh_cn": "在合成格里单独放入能源接收器，就能在方块版和扁平版之间切换",
+            "en_us": "Place an Energy Acceptor by itself in a crafting grid to switch between the block and flat versions"
+          },
+          "placeNearTarget": true
+        },
+        {
+          "id": "part_power_10",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "part_power_11",
+          "type": "text",
+          "duration": 60,
+          "point": [
+            3.87,
+            1.52,
+            2.5
+          ],
+          "text": {
+            "zh_cn": "把扁平版装在 ME 线缆朝向发电机的一面，让它贴住发电机",
+            "en_us": "Attach the flat version to the cable face touching the alternator"
+          },
+          "placeNearTarget": true
+        },
+        {
+          "id": "part_power_12",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "part_power_13",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.87,
+            1.52,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:cable_energy_acceptor"
+        },
+        {
+          "id": "part_power_14",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "part_power_15",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],channelsWest:2,powered:1b,missingChannel:0b}},visual:{},east:{id:\"ae2:cable_energy_acceptor\",visual:{powered:1b,missingChannel:0b}}}",
+          "reDrawBlocks": true,
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "0"
+          }
+        },
+        {
+          "id": "part_power_16",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:2,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}}}",
+          "reDrawBlocks": true,
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "9"
+          }
+        },
+        {
+          "id": "part_power_17",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "part_power_18",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "part_power_19",
+          "type": "text",
+          "duration": 45,
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "text": {
+            "zh_cn": "扁平版同样可以给这套网络供电",
+            "en_us": "The flat Energy Acceptor also powers this network"
+          },
+          "placeNearTarget": true
+        },
+        {
+          "id": "part_power_20",
+          "type": "idle",
+          "duration": 55
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_pattern_provider",
+  "internalId": "ponderer:ae2_pattern_provider",
+  "exported": false,
+  "items": [
+    "ae2:pattern_provider",
+    "ae2:cable_pattern_provider"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 样板供应器",
+    "en_us": "Using the ME Pattern Provider"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_pattern_provider_load_pattern",
+    "ponderer:ae2_pattern_provider_flat_provider"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "load_pattern",
+      "title": {
+        "zh_cn": "给样板供应器装入样板",
+        "en_us": "Install the pattern in the provider"
+      },
+      "steps": [
+        {
+          "id": "load_pattern_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "load_pattern_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "load_pattern_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_pattern_provider_load_pattern",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "load_pattern_10",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "load_pattern_11",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "右击 ME 样板供应器，打开样板槽",
+            "en_us": "Right-click the ME Pattern Provider to open its pattern slots"
+          },
+          "point": [
+            3.5,
+            1.55,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "load_pattern_12",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "load_pattern_13",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.55,
+            2.08
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "load_pattern_14",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "load_pattern_15",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "load_pattern_ui_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:pattern_provider",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:pattern_provider",
+                  "properties": {
+                    "push_direction": "all"
+                  },
+                  "nbt": "{id:\"ae2:pattern_provider\",blocking_mode:\"NO\",lock_crafting_mode:\"NONE\",pattern_access_terminal:\"YES\",priority:0,returnInv:[],sendList:[],visual:{}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                },
+                "interaction": "view"
+              }
+            },
+            {
+              "id": "load_pattern_ui_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "load_pattern_ui_03",
+              "type": "text",
+              "duration": 55,
+              "text": {
+                "zh_cn": "把编码好的木棍合成样板放进这一排",
+                "en_us": "Put the encoded stick pattern in this row"
+              },
+              "point": [
+                -0.82,
+                0.51
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "load_pattern_ui_04",
+              "type": "idle",
+              "duration": 65
+            },
+            {
+              "id": "load_pattern_ui_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.82,
+                0.51
+              ],
+              "direction": "up",
+              "item": "ae2:crafting_pattern"
+            },
+            {
+              "id": "load_pattern_ui_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "load_pattern_ui_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 36,
+                  "item": {
+                    "id": "ae2:crafting_pattern",
+                    "count": 1,
+                    "components": {
+                      "ae2:encoded_crafting_pattern": {
+                        "inputs": [
+                          {
+                            "id": "minecraft:oak_planks",
+                            "count": 1
+                          },
+                          {},
+                          {},
+                          {
+                            "id": "minecraft:oak_planks",
+                            "count": 1
+                          },
+                          {},
+                          {},
+                          {},
+                          {},
+                          {}
+                        ],
+                        "result": {
+                          "id": "minecraft:stick",
+                          "count": 4
+                        },
+                        "recipeId": "minecraft:stick",
+                        "canSubstitute": false,
+                        "canSubstituteFluids": true
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "load_pattern_ui_08",
+              "type": "idle",
+              "duration": 25
+            }
+          ],
+          "panelCrop": [
+            0.10431446335078516,
+            0.1618181818181818,
+            0.8689037958115188,
+            0.1481818181818182
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            3.5,
+            1.72,
+            2.12
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "load_pattern_16",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "load_pattern_17",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:pattern_provider\",blocking_mode:\"NO\",lock_crafting_mode:\"NONE\",pattern_access_terminal:\"YES\",priority:0,returnInv:[],sendList:[],patterns:[{\"Slot\":0,\"id\":\"ae2:crafting_pattern\",\"count\":1,\"components\":{\"ae2:encoded_crafting_pattern\":{\"inputs\":[{\"id\":\"minecraft:oak_planks\",\"count\":1},{},{},{\"id\":\"minecraft:oak_planks\",\"count\":1},{},{},{},{},{}],\"result\":{\"id\":\"minecraft:stick\",\"count\":4},\"recipeId\":\"minecraft:stick\",\"canSubstitute\":false,\"canSubstituteFluids\":true}}}],visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "load_pattern_18",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "load_pattern_19",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "接到订单后，供应器把木板和配方送到紧贴的分子装配室",
+            "en_us": "The provider sends the planks and recipe to the adjacent assembler when an order arrives"
+          },
+          "point": [
+            4.5,
+            1.55,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "load_pattern_20",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "load_pattern_21",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{\"id\":\"ae2:item_storage_cell_1k\",\"count\":1,\"components\":{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",\"id\":\"minecraft:oak_planks\",\"#\":6}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "load_pattern_22",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.55,
+            2.08
+          ],
+          "direction": "up",
+          "item": "minecraft:oak_planks"
+        },
+        {
+          "id": "load_pattern_23",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "load_pattern_24",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            4,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:molecular_assembler\",inv:{\"item0\":{\"id\":\"minecraft:oak_planks\",\"count\":1},\"item3\":{\"id\":\"minecraft:oak_planks\",\"count\":1}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "load_pattern_25",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            4.5,
+            2.0,
+            2.47
+          ],
+          "count": 7,
+          "particle": "minecraft:electric_spark",
+          "distribution": "point"
+        },
+        {
+          "id": "load_pattern_26",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "load_pattern_27",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            4,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:molecular_assembler\",inv:{},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "load_pattern_28",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.72,
+            2.08
+          ],
+          "direction": "up",
+          "item": "minecraft:stick"
+        },
+        {
+          "id": "load_pattern_29",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "load_pattern_30",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{\"id\":\"ae2:item_storage_cell_1k\",\"count\":1,\"components\":{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",\"id\":\"minecraft:oak_planks\",\"#\":6},{\"#t\":\"ae2:i\",\"id\":\"minecraft:stick\",\"#\":4}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "load_pattern_31",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "load_pattern_32",
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "做好的木棍会经过供应器回到网络",
+            "en_us": "The finished sticks return to the network through the provider"
+          },
+          "point": [
+            3.5,
+            1.55,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "load_pattern_33",
+          "type": "idle",
+          "duration": 65
+        }
+      ]
+    },
+    {
+      "id": "flat_provider",
+      "title": {
+        "zh_cn": "使用线缆版样板供应器",
+        "en_us": "Use a cable pattern provider"
+      },
+      "steps": [
+        {
+          "id": "flat_provider_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "flat_provider_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "flat_provider_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_pattern_provider_flat_provider",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "flat_provider_08",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "flat_provider_09",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "在合成格里单独放入供应器，可以切换方块版和线缆版",
+            "en_us": "Place the provider alone in a crafting grid to switch between the block and cable versions"
+          },
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "flat_provider_10",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "flat_provider_11",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "把线缆版装在线缆贴着装配室的一面，样板仍放在供应器里",
+            "en_us": "Mount the cable version on the face touching the assembler and load the pattern into the provider"
+          },
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "flat_provider_12",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "flat_provider_13",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:cable_pattern_provider"
+        },
+        {
+          "id": "flat_provider_14",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "flat_provider_15",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "light_level": "9",
+            "waterlogged": "false"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],channelsWest:4,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"},east:{id:\"ae2:cable_pattern_provider\",visual:{powered:1b,missingChannel:0b},blocking_mode:\"NO\",lock_crafting_mode:\"NONE\",pattern_access_terminal:\"YES\",priority:0,returnInv:[],sendList:[],patterns:[{\"Slot\":0,\"id\":\"ae2:crafting_pattern\",\"count\":1,\"components\":{\"ae2:encoded_crafting_pattern\":{\"inputs\":[{\"id\":\"minecraft:oak_planks\",\"count\":1},{},{},{\"id\":\"minecraft:oak_planks\",\"count\":1},{},{},{},{},{}],\"result\":{\"id\":\"minecraft:stick\",\"count\":4},\"recipeId\":\"minecraft:stick\",\"canSubstitute\":false,\"canSubstituteFluids\":true}}}]}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "flat_provider_16",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "flat_provider_17",
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "线缆版只向安装面相邻的机器派送原料",
+            "en_us": "The cable provider sends ingredients to the machine touching its mounted face"
+          },
+          "point": [
+            3.5,
+            1.55,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "flat_provider_18",
+          "type": "idle",
+          "duration": 65
+        }
+      ]
+    }
+  ]
+}

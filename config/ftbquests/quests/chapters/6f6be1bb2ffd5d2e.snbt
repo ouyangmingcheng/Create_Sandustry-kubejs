@@ -1,0 +1,196 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6f6be1bb2ffd5d2e"
+	group: "61E2BD36CDE0E3FD"
+	icon: {
+		id: "create_biotech:bionic_mechanism"
+	}
+	id: "6F6BE1BB2FFD5D2E"
+	images: [ ]
+	order_index: 0
+	quest_links: [
+		{
+			id: "52446629E474D4AF"
+			linked_quest: "7026EC95496E3E6D"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "7C20913DF7B0DC27"
+			linked_quest: "2F41270F8D7FD533"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			id: "46DE21A5BA27B790"
+			linked_quest: "5C5A5134AAA4B539"
+			x: 9.5d
+			y: 3.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"3077376333DBEBB8"
+				"2D42758BAAEAE6D3"
+				"7026EC95496E3E6D"
+				"6FCB8FA841B806B8"
+				"6A57BDC0671B0B15"
+				"2630C3CD2F656CED"
+			]
+			entity_vis_size: 1.0f
+			id: "07082D3287BDE819"
+			tasks: [{
+				id: "7EA669C73BA3893F"
+				item: { count: 1, id: "create_biotech:bionic_mechanism" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01EA660182C6CC45"]
+			entity_vis_size: 1.0f
+			id: "3077376333DBEBB8"
+			tasks: [{
+				id: "40F27D0D02ED3F59"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(create_biotech:plants)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47A62A195F0B183C"]
+			entity_vis_size: 1.0f
+			id: "01EA660182C6CC45"
+			optional: true
+			tasks: [{
+				id: "12F6E4E17806F3CE"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:saplings)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2D42758BAAEAE6D3"
+			tasks: [{
+				id: "0F9F9A0CAE9F89F2"
+				item: { count: 1, id: "minecraft:string" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6A57BDC0671B0B15"
+			tasks: [{
+				id: "6F12BBFB3E303A1D"
+				item: { count: 1, id: "minecraft:leather" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2630C3CD2F656CED"
+			tasks: [{
+				id: "723AD139E3D220FC"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:foods/raw_meats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6FCB8FA841B806B8"
+			tasks: [{
+				id: "2E22C6B0A4746089"
+				item: { count: 1, id: "minecraft:bone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"07082D3287BDE819"
+				"2F41270F8D7FD533"
+			]
+			entity_vis_size: 1.0f
+			id: "2AAF654F00A2BBFD"
+			shape: "placard_square"
+			size: 1.5d
+			tags: ["create"]
+			tasks: [{
+				id: "469940F166968CC5"
+				item: { count: 1, id: "create_biotech:spider_assembly_table" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07082D3287BDE819"]
+			entity_vis_size: 1.0f
+			id: "65F1C88BC741CAD3"
+			tasks: [{
+				id: "7E6EAA1EDBC7D509"
+				item: { count: 1, id: "create_biotech:petri_dish" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7026EC95496E3E6D"]
+			entity_vis_size: 1.0f
+			id: "46174DC2F25B2168"
+			tasks: [{
+				id: "60374ADBD5359651"
+				item: { count: 1, id: "create_biotech:captured_small_slime" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5C5A5134AAA4B539"]
+			entity_vis_size: 1.0f
+			id: "45CE3C53A179C96E"
+			tasks: [
+				{
+					id: "21A78A5045725B7E"
+					item: { count: 1, id: "create_biotech:empty_large_cardboard_box" }
+					type: "item"
+				}
+				{
+					id: "042CF1BE7393117A"
+					item: { count: 1, id: "create_biotech:empty_cardboard_box" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["45CE3C53A179C96E"]
+			entity_vis_size: 1.0f
+			id: "4A200ED916E9999A"
+			tasks: [{
+				id: "7EA421CBB1A04148"
+				item: { count: 1, id: "create_biotech:bio_packager" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+	]
+}

@@ -1,0 +1,474 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_terminal",
+  "internalId": "ponderer:ae2_terminal",
+  "exported": false,
+  "items": [
+    "ae2:terminal"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 终端",
+    "en_us": "Using the ME Terminal"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_crafting_terminal_crafting_terminal"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "terminal",
+      "title": {
+        "zh_cn": "从 ME 网络存取物品",
+        "en_us": "Storing and retrieving items"
+      },
+      "steps": [
+        {
+          "id": "terminal_01",
+          "type": "show_structure"
+        },
+        {
+          "id": "terminal_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "terminal_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_crafting_terminal_crafting_terminal",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "terminal_06",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "terminal_07",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "把 ME 终端装在有电的 ME 线缆上",
+            "en_us": "Attach the ME Terminal to a powered ME cable"
+          },
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "terminal_08",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "terminal_09",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "direction": "up",
+          "item": "ae2:terminal"
+        },
+        {
+          "id": "terminal_10",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "terminal_11",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "light_level": "0"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:0b,missingChannel:0b}},cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:1,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "terminal_12",
+          "type": "play_sound",
+          "pos": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "sound": "minecraft:block.metal.place",
+          "soundVolume": 0.5,
+          "source": "block"
+        },
+        {
+          "id": "terminal_13",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "terminal_14",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "light_level": "9"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}},cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:1,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "terminal_15",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "terminal_16",
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "右击亮起的终端，就能打开界面",
+            "en_us": "Right-click the lit terminal to open it"
+          },
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "terminal_17",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "terminal_18",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "terminal_19",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "terminal_20",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "gui_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:item_terminal",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "9",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}},cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:1,powered:1b,missingChannel:0b}},visual:{}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "gui_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "gui_03",
+              "type": "set_interface_slots",
+              "ghosts": [
+                {
+                  "index": 41,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:cobblestone"
+                  }
+                },
+                {
+                  "index": 42,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:oak_planks"
+                  }
+                }
+              ],
+              "replace": true
+            },
+            {
+              "id": "gui_04",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "gui_05",
+              "type": "text",
+              "duration": 50,
+              "text": {
+                "zh_cn": "上方列表显示网络里存着的物品",
+                "en_us": "The upper list shows items stored in the network"
+              },
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "gui_06",
+              "type": "idle",
+              "duration": 60
+            },
+            {
+              "id": "gui_07",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "拿起背包里的金锭，点上方的物品列表，把它存进网络",
+                "en_us": "Pick up a gold ingot from your inventory and click the item list to store it"
+              },
+              "point": [
+                -0.48,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "gui_08",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "gui_09",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.48,
+                0.69
+              ],
+              "direction": "up",
+              "item": "minecraft:gold_ingot"
+            },
+            {
+              "id": "gui_10",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "gui_11",
+              "type": "set_interface_slots",
+              "ghosts": [
+                {
+                  "index": 41,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:cobblestone"
+                  }
+                },
+                {
+                  "index": 42,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:oak_planks"
+                  }
+                },
+                {
+                  "index": 43,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:gold_ingot"
+                  }
+                }
+              ],
+              "replace": true
+            },
+            {
+              "id": "gui_12",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "gui_13",
+              "type": "text",
+              "duration": 55,
+              "text": {
+                "zh_cn": "光标空着时，左击物品图标可以取出一组",
+                "en_us": "With an empty cursor, left-click an item to take a stack"
+              },
+              "point": [
+                -0.48,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "gui_14",
+              "type": "idle",
+              "duration": 65
+            },
+            {
+              "id": "gui_15",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.48,
+                0.69
+              ],
+              "direction": "up",
+              "action": "left"
+            },
+            {
+              "id": "gui_16",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "gui_17",
+              "type": "set_interface_slots",
+              "ghosts": [
+                {
+                  "index": 41,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:cobblestone"
+                  }
+                },
+                {
+                  "index": 42,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:oak_planks"
+                  }
+                }
+              ],
+              "replace": true
+            },
+            {
+              "id": "gui_18",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "gui_19",
+              "type": "text",
+              "duration": 45,
+              "text": {
+                "zh_cn": "右击物品图标可以取出半组",
+                "en_us": "Right-click an item to take half a stack"
+              },
+              "point": [
+                -0.66,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "gui_20",
+              "type": "idle",
+              "duration": 55
+            },
+            {
+              "id": "gui_21",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.66,
+                0.69
+              ],
+              "direction": "up",
+              "action": "right"
+            },
+            {
+              "id": "gui_22",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "gui_23",
+              "type": "text",
+              "duration": 60,
+              "text": {
+                "zh_cn": "在搜索框输入物品名，就能筛选上方的列表",
+                "en_us": "Type an item name in the search box to filter the list"
+              },
+              "point": [
+                0.28,
+                0.88
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "gui_24",
+              "type": "idle",
+              "duration": 70
+            }
+          ],
+          "panelCrop": [
+            0.0,
+            0.026102827492062004,
+            1.0,
+            0.4658838081016056
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.5,
+            2.0
+          ],
+          "direction": "down"
+        }
+      ]
+    }
+  ]
+}

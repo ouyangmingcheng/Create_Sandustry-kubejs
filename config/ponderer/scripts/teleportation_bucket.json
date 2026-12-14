@@ -1,0 +1,206 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:teleportation_bucket",
+  "internalId": "ponderer:teleportation_bucket",
+  "exported": false,
+  "items": [
+    "create_biotech:teleportation_bucket"
+  ],
+  "title": {
+    "zh_cn": "传送液",
+    "en_us": "New Scene - teleportation_bucket"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [
+    "create:fluids"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "zh_cn": "传送液的生产"
+      },
+      "steps": [
+        {
+          "id": "legacy_0",
+          "type": "show_structure",
+          "structure": "ponderer:basic_l",
+          "scale": 0.5
+        },
+        {
+          "id": "legacy_2",
+          "type": "show_extra_structure",
+          "structure": "ponderer:chuansongye",
+          "rotation": 0.0,
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "id": "legacy_2_",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "legacy_3",
+          "type": "show_controls",
+          "duration": 10,
+          "point": [
+            4.0,
+            4.5,
+            3.5
+          ],
+          "direction": "left",
+          "item": "minecraft:flint_and_steel"
+        },
+        {
+          "id": "legacy_4",
+          "type": "destroy_block",
+          "blockPos": [
+            5,
+            2,
+            3
+          ],
+          "blockPos2": [
+            5,
+            4,
+            4
+          ]
+        },
+        {
+          "id": "legacy_5_",
+          "type": "idle",
+          "duration": 2
+        },
+        {
+          "id": "legacy_6",
+          "type": "set_block",
+          "block": "minecraft:nether_portal",
+          "blockProperties": {
+            "axis": "z"
+          },
+          "blockPos": [
+            5,
+            2,
+            3
+          ],
+          "blockPos2": [
+            5,
+            4,
+            4
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "id": "65cd7afe-ccc0-49b7-864e-5de6a5a3bd3f",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "legacy_5",
+          "type": "text",
+          "duration": 25,
+          "text": {
+            "zh_cn": "或者用火焰弹"
+          },
+          "point": [
+            4.0,
+            4.5,
+            3.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "cc9b1ad0-6760-41fa-bdd0-84e68c30cd20",
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "id": "legacy_8",
+          "type": "show_extra_structure",
+          "structure": "ponderer:sandstone_wall",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            6,
+            1,
+            2
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        },
+        {
+          "id": "legacy_9",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "legacy_10",
+          "type": "show_controls",
+          "duration": 10,
+          "point": [
+            4.0,
+            4.5,
+            3.5
+          ],
+          "direction": "left",
+          "item": "minecraft:fire_charge"
+        },
+        {
+          "id": "71ce94a1-c5e3-4e07-91d0-fc1ff84e250a",
+          "type": "destroy_block",
+          "blockPos": [
+            5,
+            2,
+            3
+          ],
+          "blockPos2": [
+            5,
+            4,
+            4
+          ]
+        },
+        {
+          "id": "23eab17f-6797-44ab-aa49-7fc01b986a70",
+          "type": "idle",
+          "duration": 2
+        },
+        {
+          "id": "15d8cf33-b79a-47da-8c86-4afb5752523c",
+          "type": "set_block",
+          "block": "minecraft:nether_portal",
+          "blockProperties": {
+            "axis": "z"
+          },
+          "blockPos": [
+            5,
+            2,
+            3
+          ],
+          "blockPos2": [
+            5,
+            4,
+            4
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        }
+      ]
+    }
+  ]
+}

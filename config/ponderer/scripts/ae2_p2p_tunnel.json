@@ -1,0 +1,753 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_p2p_tunnel",
+  "internalId": "ponderer:ae2_p2p_tunnel",
+  "exported": false,
+  "items": [
+    "ae2:me_p2p_tunnel",
+    "ae2:item_p2p_tunnel",
+    "ae2:fluid_p2p_tunnel",
+    "ae2:fe_p2p_tunnel",
+    "ae2:redstone_p2p_tunnel",
+    "ae2:light_p2p_tunnel"
+  ],
+  "title": {
+    "zh_cn": "配置 P2P 通道",
+    "en_us": "Configuring P2P Tunnels"
+  },
+  "structures": [
+    "ponderer:basic_l",
+    "ponderer:ae2_p2p_tunnel_carry_me",
+    "ponderer:ae2_p2p_tunnel_carry_items"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "carry_me",
+      "title": {
+        "zh_cn": "用 ME 通道传送频道",
+        "en_us": "Carry ME channels"
+      },
+      "steps": [
+        {
+          "id": "carry_me_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic_l"
+        },
+        {
+          "id": "carry_me_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "carry_me_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_p2p_tunnel_carry_me",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "carry_me_13",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "carry_me_14",
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "把两个 ME P2P 通道装在同一个承载子网上，端口分别朝向两边的线缆",
+            "en_us": "Mount both ME P2P Tunnels on the same carrier subnet, with the ports facing the two cable ends"
+          },
+          "point": [
+            2.5,
+            1.52,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "carry_me_15",
+          "type": "idle",
+          "duration": 85
+        },
+        {
+          "id": "carry_me_16",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "这里用石英纤维给§6橙色§r承载子网供电，主网频道走通道端口",
+            "en_us": "Quartz Fiber powers the §6orange§r carrier subnet The main network channels pass through the tunnel ports"
+          },
+          "point": [
+            3.5,
+            1.5,
+            2.92
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "carry_me_17",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "carry_me_18",
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "在接控制器的一端，拿内存卡潜行右击，把这里设为输入并保存频率",
+            "en_us": "At the controller end, sneak and right-click with a Memory Card to set the input and save its frequency"
+          },
+          "point": [
+            3.93,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "carry_me_19",
+          "type": "idle",
+          "duration": 85
+        },
+        {
+          "id": "carry_me_20",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.93,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:memory_card",
+          "action": "right",
+          "whileSneaking": true
+        },
+        {
+          "id": "carry_me_21",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_me_22",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:orange_smart_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:2}},visual:{},east:{id:\"ae2:me_p2p_tunnel\",visual:{powered:1b,missingChannel:0b},freq:803s,output:0b,outer:{p:0}},south:{id:\"ae2:quartz_fiber\",visual:{powered:1b,missingChannel:0b},outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_me_23",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            3.93,
+            1.5,
+            2.5
+          ],
+          "count": 7,
+          "particle": "minecraft:electric_spark",
+          "distribution": "point"
+        },
+        {
+          "id": "carry_me_24",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "carry_me_25",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "拿同一张内存卡直接右击另一端，把保存的频率写入输出端",
+            "en_us": "Right-click the other end with the same Memory Card to set the output to the saved frequency"
+          },
+          "point": [
+            2.07,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "carry_me_26",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "carry_me_27",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.07,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:memory_card",
+          "action": "right"
+        },
+        {
+          "id": "carry_me_28",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_me_29",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:orange_smart_cable\",visual:{connections:[\"east\"],powered:1b,missingChannel:0b,channelsEast:2}},visual:{},west:{id:\"ae2:me_p2p_tunnel\",visual:{powered:1b,missingChannel:0b},freq:803s,output:1b,outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_me_30",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:blue_smart_dense_cable\",visual:{connections:[\"west\",\"east\",\"up\"],powered:1b,missingChannel:0b,channelsWest:2,channelsEast:2,channelsUp:2}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_me_31",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0"
+          },
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":32L}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_me_32",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            2,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "9",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:blue_smart_cable\",visual:{connections:[\"down\"],powered:1b,missingChannel:0b,channelsDown:1}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_me_33",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            2.07,
+            1.5,
+            2.5
+          ],
+          "count": 7,
+          "particle": "minecraft:electric_spark",
+          "distribution": "point"
+        },
+        {
+          "id": "carry_me_34",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "carry_me_35",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "两端配对后，远端终端和驱动器接入主网 这里用了两个主网频道",
+            "en_us": "With the ends paired, the remote terminal and drive join the main network using two channels"
+          },
+          "point": [
+            1.5,
+            2.5,
+            2.09
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "carry_me_36",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "carry_me_37",
+          "type": "text",
+          "duration": 95,
+          "text": {
+            "zh_cn": "每个端点在承载子网上各占一个频道 单个输入能传最多 32 个主网频道，多个输出共享这 32 个",
+            "en_us": "Each end uses one carrier channel An input carries up to 32 main network channels shared among its outputs"
+          },
+          "point": [
+            2.5,
+            1.53,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "carry_me_38",
+          "type": "idle",
+          "duration": 105
+        }
+      ]
+    },
+    {
+      "id": "carry_items",
+      "title": {
+        "zh_cn": "调谐为物品通道",
+        "en_us": "Attune to item transport"
+      },
+      "steps": [
+        {
+          "id": "carry_items_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "carry_items_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "carry_items_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_p2p_tunnel_carry_items",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "carry_items_08",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "carry_items_09",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "手持箱子右击通道端口，可以把 ME 通道调谐为物品通道，两端要调成同一种",
+            "en_us": "Right-click each tunnel port with a chest to attune both ends to item transport"
+          },
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "carry_items_10",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "carry_items_11",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:chest",
+          "action": "right"
+        },
+        {
+          "id": "carry_items_12",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_13",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:orange_smart_cable\",visual:{connections:[\"west\",\"south\"],powered:1b,missingChannel:0b,channelsWest:2,channelsSouth:2}},visual:{},east:{id:\"ae2:item_p2p_tunnel\",visual:{powered:1b,missingChannel:0b},freq:0s,output:0b,outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_items_14",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_15",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.08,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:chest",
+          "action": "right"
+        },
+        {
+          "id": "carry_items_16",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_17",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:orange_smart_cable\",visual:{connections:[\"east\"],powered:1b,missingChannel:0b,channelsEast:2}},visual:{},west:{id:\"ae2:item_p2p_tunnel\",visual:{powered:1b,missingChannel:0b},freq:0s,output:0b,outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_items_18",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_19",
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "调谐后重新配对，先在漏斗这端用内存卡潜行右击，再到木桶这端直接右击",
+            "en_us": "Pair them again after attunement Sneak and right-click at the hopper, then right-click at the barrel"
+          },
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "carry_items_20",
+          "type": "idle",
+          "duration": 85
+        },
+        {
+          "id": "carry_items_21",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:memory_card",
+          "action": "right",
+          "whileSneaking": true
+        },
+        {
+          "id": "carry_items_22",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_23",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:orange_smart_cable\",visual:{connections:[\"west\",\"south\"],powered:1b,missingChannel:0b,channelsWest:2,channelsSouth:2}},visual:{},east:{id:\"ae2:item_p2p_tunnel\",visual:{powered:1b,missingChannel:0b},freq:807s,output:0b,outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_items_24",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_25",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.08,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:memory_card",
+          "action": "right"
+        },
+        {
+          "id": "carry_items_26",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_27",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:orange_smart_cable\",visual:{connections:[\"east\"],powered:1b,missingChannel:0b,channelsEast:2}},visual:{},west:{id:\"ae2:item_p2p_tunnel\",visual:{powered:1b,missingChannel:0b},freq:807s,output:1b,outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_items_28",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_29",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.98,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:oak_planks"
+        },
+        {
+          "id": "carry_items_30",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_31",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "west",
+            "enabled": "true"
+          },
+          "nbt": "{id:\"minecraft:hopper\",TransferCooldown:0,Items:[{Slot:0b,id:\"minecraft:oak_planks\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_items_32",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_33",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "west",
+            "enabled": "true"
+          },
+          "nbt": "{id:\"minecraft:hopper\",TransferCooldown:0,Items:[]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_items_34",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "up",
+            "open": "false"
+          },
+          "nbt": "{id:\"minecraft:barrel\",Items:[{Slot:0b,id:\"minecraft:oak_planks\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_items_35",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            0.5,
+            1.99,
+            2.5
+          ],
+          "count": 7,
+          "particle": "minecraft:electric_spark",
+          "distribution": "point"
+        },
+        {
+          "id": "carry_items_36",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "carry_items_37",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            0.5,
+            1.98,
+            2.5
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "carry_items_38",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_39",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "up",
+            "open": "true"
+          },
+          "nbt": "{id:\"minecraft:barrel\",Items:[{Slot:0b,id:\"minecraft:oak_planks\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "carry_items_40",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_41",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            0.5,
+            1.98,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:oak_planks"
+        },
+        {
+          "id": "carry_items_42",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "carry_items_43",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "木板进了通道另一端的木桶 承载子网不需要装存储元件",
+            "en_us": "The plank reached the barrel at the other end The carrier subnet needs no storage cell"
+          },
+          "point": [
+            0.5,
+            1.92,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "carry_items_44",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "carry_items_45",
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "通道还能调谐为红石、流体、FE 能量或光，两端类型和频率要一致",
+            "en_us": "Tunnels can also carry redstone, fluids, FE power or light Match the type and frequency at both ends"
+          },
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "carry_items_46",
+          "type": "idle",
+          "duration": 85
+        }
+      ]
+    }
+  ]
+}

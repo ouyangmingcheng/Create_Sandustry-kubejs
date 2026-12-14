@@ -1,0 +1,295 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_processing_pattern",
+  "internalId": "ponderer:ae2_processing_pattern",
+  "exported": false,
+  "items": [
+    "ae2:processing_pattern"
+  ],
+  "title": {
+    "zh_cn": "使用处理样板",
+    "en_us": "Using a Processing Pattern"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_processing_pattern_run_furnace"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "run_furnace",
+      "title": {
+        "zh_cn": "熔炉处理与成品回网",
+        "en_us": "Process the batch and return the output"
+      },
+      "steps": [
+        {
+          "id": "run_furnace_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "run_furnace_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "run_furnace_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_processing_pattern_run_furnace",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "run_furnace_13",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "run_furnace_14",
+          "type": "text",
+          "point": [
+            3.5,
+            3.55,
+            2.08
+          ],
+          "text": {
+            "zh_cn": "让供应器朝下对着熔炉顶部，装入写有原铁和铁锭的处理样板",
+            "en_us": "Face the provider down into the furnace top and install the raw iron to iron ingot pattern"
+          },
+          "duration": 65,
+          "placeNearTarget": true
+        },
+        {
+          "id": "run_furnace_15",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "run_furnace_16",
+          "type": "show_controls",
+          "point": [
+            3.5,
+            3.55,
+            2.08
+          ],
+          "direction": "up",
+          "duration": 15,
+          "item": "ae2:processing_pattern"
+        },
+        {
+          "id": "run_furnace_17",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "run_furnace_18",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            3,
+            2
+          ],
+          "nbt": "{id:\"ae2:pattern_provider\",blocking_mode:\"NO\",lock_crafting_mode:\"NONE\",pattern_access_terminal:\"YES\",priority:0,returnInv:[],sendList:[],patterns:[{\"Slot\":0,\"id\":\"ae2:processing_pattern\",\"count\":1,\"components\":{\"ae2:encoded_processing_pattern\":{\"sparseInputs\":[{\"#t\":\"ae2:i\",\"id\":\"minecraft:raw_iron\",\"#\":1}],\"sparseOutputs\":[{\"#t\":\"ae2:i\",\"id\":\"minecraft:iron_ingot\",\"#\":1}]}}}],visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "run_furnace_19",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "run_furnace_20",
+          "type": "text",
+          "point": [
+            1.5,
+            1.55,
+            2.08
+          ],
+          "text": {
+            "zh_cn": "在终端订 1 个铁锭 供应器会按订单送出 1 个原铁",
+            "en_us": "Request one iron ingot from the terminal The provider sends one raw iron for the job"
+          },
+          "duration": 60,
+          "placeNearTarget": true
+        },
+        {
+          "id": "run_furnace_21",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "run_furnace_22",
+          "type": "show_controls",
+          "point": [
+            3.5,
+            2.55,
+            2.08
+          ],
+          "direction": "up",
+          "duration": 15,
+          "item": "minecraft:raw_iron"
+        },
+        {
+          "id": "run_furnace_23",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "run_furnace_24",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{\"id\":\"ae2:item_storage_cell_1k\",\"count\":1,\"components\":{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",\"id\":\"minecraft:raw_iron\",\"#\":7}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "run_furnace_25",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            2,
+            2
+          ],
+          "nbt": "{id:\"minecraft:furnace\",Items:[{Slot:0b,id:\"minecraft:raw_iron\",count:1},{Slot:1b,id:\"minecraft:coal\",count:1}],BurnTime:1585s,CookTime:15s,CookTimeTotal:200s,RecipesUsed:{}}",
+          "reDrawBlocks": true,
+          "blockProperties": {
+            "facing": "north",
+            "lit": "true"
+          }
+        },
+        {
+          "id": "run_furnace_26",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "run_furnace_27",
+          "type": "text",
+          "point": [
+            3.5,
+            2.55,
+            2.08
+          ],
+          "text": {
+            "zh_cn": "熔炉消耗预装的煤炭 订单会等铁锭返回网络才完成",
+            "en_us": "The furnace burns its preloaded coal The job waits for the ingot to return to the network"
+          },
+          "duration": 65,
+          "placeNearTarget": true
+        },
+        {
+          "id": "run_furnace_28",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "run_furnace_29",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            2,
+            2
+          ],
+          "nbt": "{id:\"minecraft:furnace\",Items:[{Slot:1b,id:\"minecraft:coal\",count:1},{Slot:2b,id:\"minecraft:iron_ingot\",count:1}],BurnTime:1400s,CookTime:0s,CookTimeTotal:200s,RecipesUsed:{}}",
+          "reDrawBlocks": true,
+          "blockProperties": {
+            "facing": "north",
+            "lit": "true"
+          }
+        },
+        {
+          "id": "run_furnace_30",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "run_furnace_31",
+          "type": "show_controls",
+          "point": [
+            3.5,
+            1.88,
+            2.08
+          ],
+          "direction": "up",
+          "duration": 15,
+          "item": "minecraft:iron_ingot"
+        },
+        {
+          "id": "run_furnace_32",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "run_furnace_33",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            2,
+            2
+          ],
+          "nbt": "{id:\"minecraft:furnace\",Items:[{Slot:1b,id:\"minecraft:coal\",count:1}],BurnTime:1380s,CookTime:0s,CookTimeTotal:200s,RecipesUsed:{}}",
+          "reDrawBlocks": true,
+          "blockProperties": {
+            "facing": "north",
+            "lit": "true"
+          }
+        },
+        {
+          "id": "run_furnace_34",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{\"id\":\"ae2:item_storage_cell_1k\",\"count\":1,\"components\":{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",\"id\":\"minecraft:raw_iron\",\"#\":7},{\"#t\":\"ae2:i\",\"id\":\"minecraft:iron_ingot\",\"#\":1}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "run_furnace_35",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "run_furnace_36",
+          "type": "text",
+          "point": [
+            3.5,
+            1.88,
+            2.08
+          ],
+          "text": {
+            "zh_cn": "熔炉底部的输入总线收回铁锭，这一单就完成了",
+            "en_us": "The Import Bus below brings the ingot back and completes the order"
+          },
+          "duration": 60,
+          "placeNearTarget": true
+        },
+        {
+          "id": "run_furnace_37",
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ]
+}

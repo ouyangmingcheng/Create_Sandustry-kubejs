@@ -1,0 +1,1569 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_inscriber",
+  "internalId": "ponderer:ae2_inscriber",
+  "exported": false,
+  "items": [
+    "ae2:inscriber"
+  ],
+  "title": {
+    "zh_cn": "使用压印器",
+    "en_us": "Using the Inscriber"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:basic_l",
+    "ponderer:ae2_inscriber_inscriber_logic",
+    "ponderer:ae2_inscriber_inscriber_hoppers",
+    "ponderer:ae2_inscriber_inscriber_hoppers_02"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "inscriber_logic",
+      "title": {
+        "zh_cn": "制作逻辑处理器",
+        "en_us": "Making a Logic Processor"
+      },
+      "steps": [
+        {
+          "id": "inscriber_logic_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "inscriber_logic_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "inscriber_logic_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_inscriber_inscriber_logic",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "inscriber_logic_05",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "inscriber_logic_06",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "压印器可用 AE 或 FE 这里用创造能源元件供电",
+            "en_us": "The Inscriber accepts AE or FE A Creative Energy Cell powers this demo"
+          },
+          "point": [
+            3.5,
+            1.5,
+            2.13
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "inscriber_logic_07",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "inscriber_logic_08",
+          "type": "text",
+          "duration": 35,
+          "text": {
+            "zh_cn": "空手右击压印器，打开制作界面",
+            "en_us": "Right-click the Inscriber with an empty hand to open it"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.06
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "inscriber_logic_09",
+          "type": "idle",
+          "duration": 45
+        },
+        {
+          "id": "inscriber_logic_10",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.5,
+            2.06
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "inscriber_logic_11",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "inscriber_logic_12",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "inscriber_menu_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:inscriber",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:inscriber",
+                  "properties": {
+                    "facing": "north",
+                    "spin": "0",
+                    "waterlogged": "false"
+                  },
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.06
+                    ]
+                  },
+                  "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"minecraft:air\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}"
+                }
+              }
+            },
+            {
+              "id": "inscriber_menu_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "inscriber_menu_03",
+              "type": "text",
+              "duration": 35,
+              "text": {
+                "zh_cn": "把逻辑压印模板放进上槽",
+                "en_us": "Put the Logic Press in the top slot"
+              },
+              "point": [
+                -0.47,
+                0.65
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "inscriber_menu_04",
+              "type": "idle",
+              "duration": 45
+            },
+            {
+              "id": "inscriber_menu_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.47,
+                0.65
+              ],
+              "direction": "right",
+              "item": "ae2:logic_processor_press"
+            },
+            {
+              "id": "inscriber_menu_06",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 40,
+                  "item": "ae2:logic_processor_press"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_08",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_09",
+              "type": "text",
+              "duration": 40,
+              "text": {
+                "zh_cn": "把金锭放进中间槽，下槽留空",
+                "en_us": "Put a Gold Ingot in the center slot and leave the bottom slot empty"
+              },
+              "point": [
+                -0.19,
+                0.47
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "inscriber_menu_10",
+              "type": "idle",
+              "duration": 50
+            },
+            {
+              "id": "inscriber_menu_11",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.19,
+                0.47
+              ],
+              "direction": "right",
+              "item": "minecraft:gold_ingot"
+            },
+            {
+              "id": "inscriber_menu_12",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_13",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 42,
+                  "item": "minecraft:gold_ingot"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_14",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_15",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "inscriber_menu_16",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 42,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 43,
+                  "item": "ae2:printed_logic_processor"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_17",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "inscriber_menu_18",
+              "type": "text",
+              "duration": 45,
+              "text": {
+                "zh_cn": "取出右边的逻辑电路板 上槽的模板可以重复使用",
+                "en_us": "Take the Printed Logic Circuit from the right slot The press is reusable"
+              },
+              "point": [
+                0.38,
+                0.46
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "inscriber_menu_19",
+              "type": "idle",
+              "duration": 55
+            },
+            {
+              "id": "inscriber_menu_20",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.38,
+                0.46
+              ],
+              "direction": "left",
+              "action": "left"
+            },
+            {
+              "id": "inscriber_menu_21",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_22",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 43,
+                  "item": "minecraft:air"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_23",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_24",
+              "type": "text",
+              "duration": 40,
+              "text": {
+                "zh_cn": "取下逻辑模板，换上硅压印模板",
+                "en_us": "Take out the Logic Press and replace it with a Silicon Press"
+              },
+              "point": [
+                -0.47,
+                0.65
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "inscriber_menu_25",
+              "type": "idle",
+              "duration": 50
+            },
+            {
+              "id": "inscriber_menu_26",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.47,
+                0.65
+              ],
+              "direction": "right",
+              "action": "left"
+            },
+            {
+              "id": "inscriber_menu_27",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_28",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 40,
+                  "item": "minecraft:air"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_29",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_30",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.47,
+                0.65
+              ],
+              "direction": "right",
+              "item": "ae2:silicon_press"
+            },
+            {
+              "id": "inscriber_menu_31",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_32",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 40,
+                  "item": "ae2:silicon_press"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_33",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_34",
+              "type": "text",
+              "duration": 35,
+              "text": {
+                "zh_cn": "中间放硅，压印成硅板",
+                "en_us": "Put Silicon in the center to print it"
+              },
+              "point": [
+                -0.19,
+                0.47
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "inscriber_menu_35",
+              "type": "idle",
+              "duration": 45
+            },
+            {
+              "id": "inscriber_menu_36",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.19,
+                0.47
+              ],
+              "direction": "right",
+              "item": "ae2:silicon"
+            },
+            {
+              "id": "inscriber_menu_37",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_38",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 42,
+                  "item": "ae2:silicon"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_39",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_40",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "inscriber_menu_41",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 42,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 43,
+                  "item": "ae2:printed_silicon"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_42",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "inscriber_menu_43",
+              "type": "text",
+              "duration": 40,
+              "text": {
+                "zh_cn": "取出硅板，再把硅模板拿下来",
+                "en_us": "Take the Printed Silicon and remove the Silicon Press"
+              },
+              "point": [
+                0.38,
+                0.46
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "inscriber_menu_44",
+              "type": "idle",
+              "duration": 50
+            },
+            {
+              "id": "inscriber_menu_45",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.38,
+                0.46
+              ],
+              "direction": "left",
+              "action": "left"
+            },
+            {
+              "id": "inscriber_menu_46",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_47",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 43,
+                  "item": "minecraft:air"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_48",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_49",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.47,
+                0.65
+              ],
+              "direction": "right",
+              "action": "left"
+            },
+            {
+              "id": "inscriber_menu_50",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_51",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 40,
+                  "item": "minecraft:air"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_52",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_53",
+              "type": "text",
+              "duration": 35,
+              "text": {
+                "zh_cn": "组装时，上槽放逻辑电路板",
+                "en_us": "For assembly, put the Printed Logic Circuit in the top slot"
+              },
+              "point": [
+                -0.47,
+                0.65
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "inscriber_menu_54",
+              "type": "idle",
+              "duration": 45
+            },
+            {
+              "id": "inscriber_menu_55",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.47,
+                0.65
+              ],
+              "direction": "right",
+              "item": "ae2:printed_logic_processor"
+            },
+            {
+              "id": "inscriber_menu_56",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_57",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 40,
+                  "item": "ae2:printed_logic_processor"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_58",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_59",
+              "type": "text",
+              "duration": 30,
+              "text": {
+                "zh_cn": "中间槽放红石粉",
+                "en_us": "Put Redstone Dust in the center slot"
+              },
+              "point": [
+                -0.19,
+                0.47
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "inscriber_menu_60",
+              "type": "idle",
+              "duration": 40
+            },
+            {
+              "id": "inscriber_menu_61",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.19,
+                0.47
+              ],
+              "direction": "right",
+              "item": "minecraft:redstone"
+            },
+            {
+              "id": "inscriber_menu_62",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_63",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 42,
+                  "item": "minecraft:redstone"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_64",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_65",
+              "type": "text",
+              "duration": 30,
+              "text": {
+                "zh_cn": "下槽放硅板",
+                "en_us": "Put Printed Silicon in the bottom slot"
+              },
+              "point": [
+                -0.47,
+                0.29
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "inscriber_menu_66",
+              "type": "idle",
+              "duration": 40
+            },
+            {
+              "id": "inscriber_menu_67",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.47,
+                0.29
+              ],
+              "direction": "right",
+              "item": "ae2:printed_silicon"
+            },
+            {
+              "id": "inscriber_menu_68",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_69",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 41,
+                  "item": "ae2:printed_silicon"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_70",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "inscriber_menu_71",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "inscriber_menu_72",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 40,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 42,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 41,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 43,
+                  "item": "ae2:logic_processor"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_73",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "inscriber_menu_74",
+              "type": "text",
+              "duration": 40,
+              "text": {
+                "zh_cn": "右边就是组装好的逻辑处理器",
+                "en_us": "The finished Logic Processor is in the right slot"
+              },
+              "point": [
+                0.38,
+                0.46
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "inscriber_menu_75",
+              "type": "idle",
+              "duration": 50
+            },
+            {
+              "id": "inscriber_menu_76",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.38,
+                0.46
+              ],
+              "direction": "left",
+              "action": "left"
+            },
+            {
+              "id": "inscriber_menu_77",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "inscriber_menu_78",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 43,
+                  "item": "minecraft:air"
+                }
+              ]
+            },
+            {
+              "id": "inscriber_menu_79",
+              "type": "idle",
+              "duration": 15
+            }
+          ],
+          "panelCrop": [
+            0.18383507853403136,
+            0.09,
+            0.6361649214659686,
+            0.3668913857677901
+          ],
+          "panelTransform": [
+            0.0,
+            5.0,
+            0.94
+          ],
+          "panelBackground": true,
+          "panelAnimation": false,
+          "panelBlocking": false,
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "direction": "down",
+          "attachKeyFrame": true
+        },
+        {
+          "id": "inscriber_logic_13",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "inscriber_logic_14",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:logic_processor_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_15",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "inscriber_logic_16",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:logic_processor_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:gold_ingot\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_17",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "inscriber_logic_18",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:logic_processor_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:gold_ingot\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:1b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_19",
+          "type": "play_sound",
+          "pos": [
+            2.5,
+            1.5,
+            2.06
+          ],
+          "sound": "minecraft:block.piston.extend",
+          "soundVolume": 0.4,
+          "source": "block"
+        },
+        {
+          "id": "inscriber_logic_20",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "inscriber_logic_21",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:logic_processor_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"ae2:printed_logic_processor\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_22",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "inscriber_logic_23",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:logic_processor_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_24",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "inscriber_logic_25",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"minecraft:air\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_26",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "inscriber_logic_27",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:silicon_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_28",
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "id": "inscriber_logic_29",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:silicon_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"ae2:silicon\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_30",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "inscriber_logic_31",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:silicon_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"ae2:silicon\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:1b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_32",
+          "type": "play_sound",
+          "pos": [
+            2.5,
+            1.5,
+            2.06
+          ],
+          "sound": "minecraft:block.piston.extend",
+          "soundVolume": 0.4,
+          "source": "block"
+        },
+        {
+          "id": "inscriber_logic_33",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "inscriber_logic_34",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:silicon_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"ae2:printed_silicon\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_35",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "inscriber_logic_36",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:silicon_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_37",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "inscriber_logic_38",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"minecraft:air\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_39",
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "id": "inscriber_logic_40",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:printed_logic_processor\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_41",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "inscriber_logic_42",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:printed_logic_processor\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:redstone\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_43",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "inscriber_logic_44",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:printed_logic_processor\",count:1},item1:{id:\"ae2:printed_silicon\",count:1},item2:{id:\"minecraft:redstone\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_45",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "inscriber_logic_46",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:printed_logic_processor\",count:1},item1:{id:\"ae2:printed_silicon\",count:1},item2:{id:\"minecraft:redstone\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:1b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_47",
+          "type": "play_sound",
+          "pos": [
+            2.5,
+            1.5,
+            2.06
+          ],
+          "sound": "minecraft:block.piston.extend",
+          "soundVolume": 0.4,
+          "source": "block"
+        },
+        {
+          "id": "inscriber_logic_48",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "inscriber_logic_49",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"minecraft:air\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"ae2:logic_processor\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_50",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "inscriber_logic_51",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"minecraft:air\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_logic_52",
+          "type": "idle",
+          "duration": 25
+        }
+      ]
+    },
+    {
+      "id": "inscriber_hoppers",
+      "title": {
+        "zh_cn": "用漏斗进料和出料",
+        "en_us": "Feeding and extracting with hoppers"
+      },
+      "steps": [
+        {
+          "id": "inscriber_hoppers_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic_l"
+        },
+        {
+          "id": "inscriber_hoppers_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "inscriber_hoppers_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_inscriber_inscriber_hoppers",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "inscriber_hoppers_05",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "inscriber_hoppers_06",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "开启分面输入时，顶面对应上槽，底面对应下槽",
+            "en_us": "With separate sides enabled, the top and bottom faces feed their matching slots"
+          },
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "inscriber_hoppers_07",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "inscriber_hoppers_08",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "侧面可以给中间槽进料，也可以从输出槽取走成品",
+            "en_us": "The side faces feed the center slot and let automation extract the result"
+          },
+          "point": [
+            2.5,
+            2.5,
+            2.06
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "inscriber_hoppers_09",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "inscriber_hoppers_10",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "这套漏斗摆法保持分面输入关闭，逻辑模板留在上槽",
+            "en_us": "Keep separate sides off for this hopper setup, with the Logic Press in the top slot"
+          },
+          "point": [
+            2.5,
+            2.5,
+            2.06
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "inscriber_hoppers_11",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "inscriber_hoppers_12",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "上方漏斗送入金锭 关闭分面时，压印器会把它放进中间槽",
+            "en_us": "The upper hopper supplies gold With separate sides off, the machine routes it to the center slot"
+          },
+          "point": [
+            2.5,
+            3.75,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "inscriber_hoppers_13",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "inscriber_hoppers_14",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:hopper"
+        },
+        {
+          "id": "inscriber_hoppers_15",
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "id": "inscriber_hoppers_16",
+          "type": "set_block",
+          "direction": "down",
+          "block": "minecraft:hopper",
+          "blockProperties": {
+            "facing": "down",
+            "enabled": "true"
+          },
+          "blockPos": [
+            2,
+            3,
+            2
+          ],
+          "nbt": "{Items:[]}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "inscriber_hoppers_17",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "inscriber_hoppers_18",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "下方漏斗取走产物，并把它送进旁边的木桶",
+            "en_us": "The lower hopper extracts the result and sends it to the adjacent barrel"
+          },
+          "point": [
+            2.5,
+            1.6,
+            2.14
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "inscriber_hoppers_19",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "inscriber_hoppers_20",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.6,
+            2.14
+          ],
+          "direction": "up",
+          "item": "minecraft:hopper"
+        },
+        {
+          "id": "inscriber_hoppers_21",
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "id": "inscriber_hoppers_22",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_inscriber_inscriber_hoppers_02",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "inscriber_hoppers_24",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "inscriber_hoppers_25",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            3.75,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:gold_ingot"
+        },
+        {
+          "id": "inscriber_hoppers_26",
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "id": "inscriber_hoppers_27",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            3,
+            2
+          ],
+          "nbt": "{Items:[{Slot:0b,id:\"minecraft:gold_ingot\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_hoppers_28",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "inscriber_hoppers_29",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            3,
+            2
+          ],
+          "nbt": "{Items:[]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_hoppers_30",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:logic_processor_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:gold_ingot\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:1b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_hoppers_31",
+          "type": "play_sound",
+          "pos": [
+            2.5,
+            2.5,
+            2.06
+          ],
+          "sound": "minecraft:block.piston.extend",
+          "soundVolume": 0.4,
+          "source": "block"
+        },
+        {
+          "id": "inscriber_hoppers_32",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "inscriber_hoppers_33",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:logic_processor_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"ae2:printed_logic_processor\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_hoppers_34",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "inscriber_hoppers_35",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.6,
+            2.14
+          ],
+          "direction": "right",
+          "item": "ae2:printed_logic_processor"
+        },
+        {
+          "id": "inscriber_hoppers_36",
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "id": "inscriber_hoppers_37",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{id:\"ae2:inscriber\",inscriber_separate_sides:\"NO\",auto_export:\"NO\",inv:{item0:{id:\"ae2:logic_processor_press\",count:1},item1:{id:\"minecraft:air\",count:1},item2:{id:\"minecraft:air\",count:1},item3:{id:\"minecraft:air\",count:1}},visual:{smash:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_hoppers_38",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{Items:[{Slot:0b,id:\"ae2:printed_logic_processor\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_hoppers_39",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "inscriber_hoppers_40",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{Items:[]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_hoppers_41",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{Items:[{Slot:0b,id:\"ae2:printed_logic_processor\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "inscriber_hoppers_42",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.5,
+            1.5,
+            2.06
+          ],
+          "direction": "right",
+          "item": "ae2:printed_logic_processor"
+        },
+        {
+          "id": "inscriber_hoppers_43",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "inscriber_hoppers_44",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "木桶里收到了逻辑电路板 模板留在压印器里，可以继续压印",
+            "en_us": "The barrel receives the Printed Logic Circuit The press stays in the machine for the next ingot"
+          },
+          "point": [
+            1.5,
+            1.5,
+            2.06
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "inscriber_hoppers_45",
+          "type": "idle",
+          "duration": 60
+        }
+      ]
+    }
+  ]
+}

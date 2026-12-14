@@ -1,0 +1,106 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:cauldron",
+  "internalId": "ponderer:cauldron",
+  "exported": false,
+  "items": [
+    "minecraft:cauldron"
+  ],
+  "title": {
+    "zh_cn": "基于森罗酒馆龙头的无限岩浆",
+    "en_us": "New Scene - cauldron"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": "",
+      "steps": [
+        {
+          "id": "legacy_0",
+          "type": "show_structure"
+        },
+        {
+          "id": "legacy_1",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "legacy_2",
+          "type": "show_extra_structure",
+          "structure": "ponderer:lava_cauldron",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        },
+        {
+          "id": "22fc5838-dae6-461d-b40d-71b823718867",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "legacy_4",
+          "type": "show_controls",
+          "duration": 10,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right"
+        },
+        {
+          "id": "tap_lava_particles",
+          "type": "spawn_particles",
+          "duration": 5,
+          "pos": [
+            2.5,
+            2.25,
+            2.5
+          ],
+          "count": 1,
+          "particle": "kaleidoscope_tavern:lava_tap_drip",
+          "distribution": "point"
+        },
+        {
+          "id": "tap_pour_wait",
+          "type": "idle",
+          "duration": 30
+        },
+        {
+          "id": "legacy_7",
+          "type": "replace_blocks",
+          "block": "minecraft:lava_cauldron",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "spawnParticles": false
+        },
+        {
+          "id": "legacy_6",
+          "type": "idle",
+          "duration": 20
+        }
+      ]
+    }
+  ]
+}

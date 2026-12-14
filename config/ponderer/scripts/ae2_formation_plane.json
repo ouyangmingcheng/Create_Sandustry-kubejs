@@ -1,0 +1,514 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_formation_plane",
+  "internalId": "ponderer:ae2_formation_plane",
+  "exported": false,
+  "items": [
+    "ae2:formation_plane"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 成型面板",
+    "en_us": "Using the ME Formation Plane"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_formation_plane_place_blocks",
+    "ponderer:ae2_formation_plane_drop_items"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "place_blocks",
+      "title": {
+        "zh_cn": "把存入的圆石放成方块",
+        "en_us": "Place inserted cobblestone as blocks"
+      },
+      "steps": [
+        {
+          "id": "place_blocks_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "place_blocks_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "place_blocks_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_formation_plane_place_blocks",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "place_blocks_07",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "place_blocks_08",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "成型面板是网络的写入端，把存给它的材料放到面板正前方",
+            "en_us": "The Formation Plane accepts storage inserts and places material right in front of it"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "place_blocks_09",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "place_blocks_10",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "漏斗把物品送进 ME 接口，接口把物品存到这个子网唯一的存储入口",
+            "en_us": "The hopper feeds the ME Interface, which inserts items into this subnet through its only storage destination"
+          },
+          "point": [
+            1.5,
+            1.5,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "place_blocks_11",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "place_blocks_12",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "place_blocks_13",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "place_blocks_14",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "plane_filter_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:formationplane",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "0",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:2}},visual:{},north:{id:\"ae2:formation_plane\",visual:{powered:1b,missingChannel:0b},priority:0,fuzzy_mode:\"IGNORE_ALL\",place_block:\"YES\",config:[]}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "plane_filter_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "plane_filter_03",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "在第一个过滤槽放圆石样品，让面板只接收圆石",
+                "en_us": "Put a cobblestone sample in the first filter slot to accept only cobblestone"
+              },
+              "point": [
+                -0.82,
+                0.71
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "plane_filter_04",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "plane_filter_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.82,
+                0.71
+              ],
+              "direction": "up",
+              "item": "minecraft:cobblestone"
+            },
+            {
+              "id": "plane_filter_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "plane_filter_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 5,
+                  "item": "minecraft:cobblestone"
+                }
+              ]
+            },
+            {
+              "id": "plane_filter_08",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelCrop": [
+            0.08,
+            0.02,
+            0.72,
+            0.22
+          ],
+          "panelTransform": [
+            0,
+            0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "place_blocks_15",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "place_blocks_16",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:2}},visual:{},north:{id:\"ae2:formation_plane\",visual:{powered:1b,missingChannel:0b},priority:0,fuzzy_mode:\"IGNORE_ALL\",place_block:\"YES\",config:[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":0L}]}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "place_blocks_17",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "place_blocks_18",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.5,
+            2.98,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:cobblestone"
+        },
+        {
+          "id": "place_blocks_19",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "place_blocks_20",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            2,
+            2
+          ],
+          "blockProperties": {
+            "facing": "down",
+            "enabled": "true"
+          },
+          "nbt": "{id:\"minecraft:hopper\",TransferCooldown:0,Items:[{Slot:0b,id:\"minecraft:cobblestone\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "place_blocks_21",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "place_blocks_22",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            2,
+            2
+          ],
+          "blockProperties": {
+            "facing": "down",
+            "enabled": "true"
+          },
+          "nbt": "{id:\"minecraft:hopper\",TransferCooldown:0,Items:[]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "place_blocks_23",
+          "type": "set_block",
+          "block": "minecraft:cobblestone",
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": true
+        },
+        {
+          "id": "place_blocks_24",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            2.5,
+            1.5,
+            1.5
+          ],
+          "count": 7,
+          "particle": "minecraft:poof",
+          "distribution": "point"
+        },
+        {
+          "id": "place_blocks_25",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "place_blocks_26",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "放置方块模式下，圆石被放在正前方 要放下一块，先腾出这个位置",
+            "en_us": "In block placement mode, cobblestone appears in front Clear that space before placing another block"
+          },
+          "point": [
+            2.5,
+            1.5,
+            1.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "place_blocks_27",
+          "type": "idle",
+          "duration": 75
+        }
+      ]
+    },
+    {
+      "id": "drop_items",
+      "title": {
+        "zh_cn": "把存入的物品丢出来",
+        "en_us": "Release inserted items as drops"
+      },
+      "steps": [
+        {
+          "id": "drop_items_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "drop_items_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "drop_items_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_formation_plane_drop_items",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "drop_items_07",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "drop_items_08",
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "打开成型面板，点左侧工具栏第一项，把放置方块切换为丢出物品",
+            "en_us": "Open the Formation Plane and use the first button on the left toolbar to switch from placing blocks to dropping items"
+          },
+          "point": [
+            2.5,
+            1.56,
+            2.09
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "drop_items_09",
+          "type": "idle",
+          "duration": 85
+        },
+        {
+          "id": "drop_items_10",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.5,
+            2.98,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:cobblestone"
+        },
+        {
+          "id": "drop_items_11",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "drop_items_12",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            2,
+            2
+          ],
+          "blockProperties": {
+            "facing": "down",
+            "enabled": "true"
+          },
+          "nbt": "{id:\"minecraft:hopper\",TransferCooldown:0,Items:[{Slot:0b,id:\"minecraft:cobblestone\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "drop_items_13",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "drop_items_14",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            2,
+            2
+          ],
+          "blockProperties": {
+            "facing": "down",
+            "enabled": "true"
+          },
+          "nbt": "{id:\"minecraft:hopper\",TransferCooldown:0,Items:[]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "drop_items_15",
+          "type": "create_item_entity",
+          "linkId": "plane_drop",
+          "item": "minecraft:cobblestone",
+          "count": 1,
+          "pos": [
+            2.5,
+            1.25,
+            1.55
+          ],
+          "motion": [
+            0,
+            0,
+            0
+          ],
+          "nbt": "{NoGravity:1b,PickupDelay:32767s}"
+        },
+        {
+          "id": "drop_items_16",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "drop_items_17",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "物品从面板前方掉出，圆石保持掉落物形态，可用漏斗收集",
+            "en_us": "Cobblestone comes out as a dropped item that a hopper can collect"
+          },
+          "point": [
+            2.5,
+            1.25,
+            1.55
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "drop_items_18",
+          "type": "idle",
+          "duration": 80
+        }
+      ]
+    }
+  ]
+}

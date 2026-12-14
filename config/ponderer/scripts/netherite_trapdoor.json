@@ -1,0 +1,55 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:netherite_trapdoor",
+  "internalId": "ponderer:netherite_trapdoor",
+  "exported": false,
+  "items": [
+    "supplementaries:netherite_trapdoor"
+  ],
+  "title": {
+    "zh_cn": "基于下界合金活版门的无限岩浆",
+    "en_us": "New Scene - netherite_trapdoor"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": "",
+      "steps": [
+        {
+          "id": "legacy_0",
+          "type": "show_structure"
+        },
+        {
+          "id": "legacy_1",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "legacy_2",
+          "type": "show_extra_structure",
+          "structure": "ponderer:infinity_lava_trapdoor",
+          "rotation": 180.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            1
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        }
+      ]
+    }
+  ]
+}

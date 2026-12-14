@@ -1,0 +1,105 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2592c0a7aa45a5c4"
+	group: "2FC468F0CBA77171"
+	icon: {
+		id: "createsandustry:golden_kitchen_shovel"
+	}
+	id: "2592C0A7AA45A5C4"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "1DB6BC0BC570E403"
+			tasks: [{
+				id: "0B089440BBC0BAFC"
+				item: { count: 1, id: "kaleidoscope_cookery:pot" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3B17EF7C0792DD06"]
+			entity_vis_size: 1.0f
+			id: "4310EF1A3D8323F6"
+			tasks: [{
+				advancement: "jackseconomycompat:capped"
+				criterion: ""
+				id: "7536303AD53F896A"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1DB6BC0BC570E403"]
+			entity_vis_size: 1.0f
+			id: "3CF83E30BE6128ED"
+			tasks: [{
+				advancement: "jackseconomycompat:withdraw_once"
+				criterion: ""
+				id: "018BBFECA85352D8"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3CF83E30BE6128ED"]
+			entity_vis_size: 1.0f
+			id: "3B17EF7C0792DD06"
+			tasks: [{
+				advancement: "jackseconomycompat:leverage_mode"
+				criterion: ""
+				id: "4ABD3642FD2F9D69"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["06EE5DA26BDB04AB"]
+			entity_vis_size: 1.0f
+			id: "0AC1298991156D02"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:luck"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "63BF1199C37E3F3D"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0AC1298991156D02"]
+			entity_vis_size: 1.0f
+			id: "00FDA71C6B6C15E2"
+			tasks: [{
+				id: "69B078D9535979FF"
+				item: { components: { "minecraft:stored_enchantments": { levels: { "jackseconomycompat:strong_fortune": 1 } } }, count: 1, id: "minecraft:enchanted_book" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "06EE5DA26BDB04AB"
+			tasks: [{
+				id: "49F783608E4751D0"
+				item: { components: { "minecraft:potion_contents": { potion: "minecraft:luck" } }, count: 1, id: "minecraft:potion" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+	]
+}

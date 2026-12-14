@@ -1,0 +1,164 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1be5656347a7df42"
+	group: "6C3A8199AE5261EF"
+	icon: {
+		id: "csd:unknown_mechanism_a"
+	}
+	id: "1BE5656347A7DF42"
+	images: [{
+		click_action: "none:"
+		height: 1.8333333333333333d
+		id: "0C781AC7D0403002"
+		image: "ae2:block/crafting/ring_corner"
+		order: 1
+		rotation: 0.0d
+		width: 1.8333333333333333d
+		x: 8.5d
+		y: 1.5d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"267B778E98364F97"
+				"02543D721F4D5E72"
+			]
+			entity_vis_size: 1.0f
+			id: "2AFFF43031B28C37"
+			tasks: [{
+				id: "0D42E6C1F9034568"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(csd:unknown_mechanisms)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "267B778E98364F97"
+			tasks: [{
+				id: "35D00F060DB02911"
+				item: { count: 1, id: "csd:crushed_wheel" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "02543D721F4D5E72"
+			tasks: [{
+				id: "5F13FB4A346162D0"
+				item: { count: 1, id: "create_biotech:butter_cat_engine" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0FAEF0D7A1DEB2BE"]
+			entity_vis_size: 1.0f
+			id: "387962A548C32752"
+			tasks: [{
+				id: "488404169D8AAB75"
+				item: { count: 1, id: "csd:answer_mechanism" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0FAEF0D7A1DEB2BE"]
+			entity_vis_size: 1.0f
+			id: "3DCA22E77F654E2C"
+			tasks: [{
+				id: "71FFA7C314CA5E37"
+				item: { count: 1, id: "csd:error_mechanism" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3DCA22E77F654E2C"
+				"387962A548C32752"
+			]
+			entity_vis_size: 1.0f
+			id: "5E5F2F4B12C891DB"
+			tasks: [{
+				id: "46C6066DDA988EFB"
+				item: { count: 1, id: "csd:existence/nothing" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["022EFB778180F4B2"]
+			entity_vis_size: 1.0f
+			id: "56F38D6B8D248A8B"
+			tasks: [{
+				id: "59070576D9062DE8"
+				item: { count: 1, id: "csd:existence/existence" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"56F38D6B8D248A8B"
+				"5E5F2F4B12C891DB"
+			]
+			entity_vis_size: 1.0f
+			id: "29635C815737878D"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "6228A6DF8B0EBDA4"
+				item: { count: 1, id: "ae2:singularity" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5E5F2F4B12C891DB"]
+			entity_vis_size: 1.0f
+			id: "022EFB778180F4B2"
+			tasks: [{
+				id: "4193786D2A5BA7A3"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(csd:existence/fragments)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2AFFF43031B28C37"]
+			entity_vis_size: 1.0f
+			id: "0FAEF0D7A1DEB2BE"
+			tasks: [{
+				id: "4835CB4E72D09E10"
+				item: { count: 1, id: "create_biotech:schrodingers_cat" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "591B99A736DBA3CD"
+			tasks: [{
+				id: "175951C86026D57E"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+	]
+}

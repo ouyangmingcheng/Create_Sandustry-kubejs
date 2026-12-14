@@ -1,0 +1,719 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_interface",
+  "internalId": "ponderer:ae2_interface",
+  "exported": false,
+  "items": [
+    "ae2:interface",
+    "ae2:cable_interface"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 接口",
+    "en_us": "Using the ME Interface"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_interface_stock",
+    "ponderer:ae2_interface_receive"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "stock",
+      "title": {
+        "zh_cn": "给外部机器备货",
+        "en_us": "Stock supplies for an external machine"
+      },
+      "steps": [
+        {
+          "id": "stock_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "stock_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "stock_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_interface_stock",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "stock_10",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "stock_11",
+          "type": "text",
+          "text": {
+            "zh_cn": "把 ME 接口接到网络 右击打开界面，设置旁边机器需要的备货",
+            "en_us": "Connect the ME Interface to the network Right-click it to set what the nearby machine needs stocked"
+          },
+          "duration": 60,
+          "point": [
+            2.5,
+            2.49,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "stock_12",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "stock_13",
+          "type": "show_controls",
+          "point": [
+            2.5,
+            2.49,
+            2.08
+          ],
+          "duration": 15,
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "stock_14",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "stock_15",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "stock_ui_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:interface",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:interface",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.08
+                    ]
+                  },
+                  "nbt": "{id:\"ae2:interface\",fuzzy_mode:\"IGNORE_ALL\",priority:0,config:[],storage:[]}"
+                }
+              }
+            },
+            {
+              "id": "stock_ui_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "stock_ui_03",
+              "type": "text",
+              "text": {
+                "zh_cn": "在上排选一种要备货的物品 这里选橡木木板",
+                "en_us": "Pick an item to stock on the upper row Use oak planks here"
+              },
+              "duration": 55,
+              "point": [
+                -0.82,
+                0.41
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "stock_ui_04",
+              "type": "idle",
+              "duration": 65
+            },
+            {
+              "id": "stock_ui_05",
+              "type": "show_controls",
+              "point": [
+                -0.82,
+                0.41
+              ],
+              "duration": 15,
+              "direction": "up",
+              "item": "minecraft:oak_planks"
+            },
+            {
+              "id": "stock_ui_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "stock_ui_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 37,
+                  "item": "minecraft:oak_planks"
+                }
+              ]
+            },
+            {
+              "id": "stock_ui_08",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "type": "text",
+              "text": {
+                "zh_cn": "点这一格上方的数量按钮，把目标改成 16 块",
+                "en_us": "Use the amount button above this slot to set a target of sixteen"
+              },
+              "duration": 55,
+              "point": [
+                -0.82,
+                0.58
+              ],
+              "placeNearTarget": true,
+              "id": "stock_ui_09"
+            },
+            {
+              "type": "idle",
+              "duration": 65,
+              "id": "stock_ui_10"
+            },
+            {
+              "type": "show_controls",
+              "action": "left",
+              "point": [
+                -0.82,
+                0.58
+              ],
+              "duration": 15,
+              "direction": "up",
+              "id": "stock_ui_11"
+            },
+            {
+              "type": "idle",
+              "duration": 20,
+              "id": "stock_ui_12"
+            },
+            {
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 37,
+                  "item": {
+                    "id": "minecraft:oak_planks",
+                    "count": 16
+                  }
+                }
+              ],
+              "id": "stock_ui_13"
+            },
+            {
+              "type": "idle",
+              "duration": 15,
+              "id": "stock_ui_14"
+            },
+            {
+              "id": "stock_ui_15",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 46,
+                  "item": {
+                    "id": "minecraft:oak_planks",
+                    "count": 16
+                  }
+                }
+              ]
+            },
+            {
+              "id": "stock_ui_16",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "stock_ui_17",
+              "type": "text",
+              "text": {
+                "zh_cn": "下排是接口里实际存着的物品 漏斗或管道从这里取货",
+                "en_us": "The lower row is the actual buffer A hopper or pipe pulls from it"
+              },
+              "duration": 60,
+              "point": [
+                -0.82,
+                0.24
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "stock_ui_18",
+              "type": "idle",
+              "duration": 70
+            }
+          ],
+          "point": [
+            2.5,
+            2.63,
+            2.07
+          ],
+          "direction": "down",
+          "panelCrop": [
+            0.01,
+            0.04,
+            0.8,
+            0.47
+          ],
+          "panelTransform": [
+            0,
+            0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true
+        },
+        {
+          "id": "stock_16",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "stock_17",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{id:\"ae2:interface\",fuzzy_mode:\"IGNORE_ALL\",priority:0,config:[{\"#t\":\"ae2:i\",id:\"minecraft:oak_planks\",\"#\":16L}],storage:[{\"#t\":\"ae2:i\",id:\"minecraft:oak_planks\",\"#\":16L}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_18",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:oak_planks\",\"#\":48L}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_19",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "stock_20",
+          "type": "show_controls",
+          "point": [
+            2.86,
+            1.48,
+            2.5
+          ],
+          "duration": 15,
+          "direction": "up",
+          "item": "minecraft:oak_planks"
+        },
+        {
+          "id": "stock_21",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "stock_22",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{id:\"ae2:interface\",fuzzy_mode:\"IGNORE_ALL\",priority:0,config:[{\"#t\":\"ae2:i\",id:\"minecraft:oak_planks\",\"#\":16L}],storage:[{\"#t\":\"ae2:i\",id:\"minecraft:oak_planks\",\"#\":15L}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_23",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"minecraft:hopper\",TransferCooldown:0,Items:[{Slot:0b,id:\"minecraft:oak_planks\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_24",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "stock_25",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"minecraft:hopper\",TransferCooldown:0,Items:[]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_26",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{id:\"minecraft:barrel\",Items:[{Slot:0b,id:\"minecraft:oak_planks\",count:1}]}",
+          "reDrawBlocks": true,
+          "blockProperties": {
+            "facing": "up",
+            "open": "false"
+          }
+        },
+        {
+          "id": "stock_27",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "stock_28",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{id:\"ae2:interface\",fuzzy_mode:\"IGNORE_ALL\",priority:0,config:[{\"#t\":\"ae2:i\",id:\"minecraft:oak_planks\",\"#\":16L}],storage:[{\"#t\":\"ae2:i\",id:\"minecraft:oak_planks\",\"#\":16L}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_29",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:oak_planks\",\"#\":47L}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_30",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "stock_31",
+          "type": "show_controls",
+          "point": [
+            3.5,
+            1.98,
+            2.5
+          ],
+          "duration": 15,
+          "direction": "up",
+          "item": "minecraft:oak_planks"
+        },
+        {
+          "id": "stock_32",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "stock_33",
+          "type": "text",
+          "text": {
+            "zh_cn": "漏斗取走一块后，只要网络还有木板，接口就会重新补到 16 块",
+            "en_us": "After the hopper takes a plank, the interface refills to sixteen as long as the network has more"
+          },
+          "duration": 65,
+          "point": [
+            2.5,
+            2.49,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "stock_34",
+          "type": "idle",
+          "duration": 75
+        }
+      ]
+    },
+    {
+      "id": "receive",
+      "title": {
+        "zh_cn": "用线缆版接口收货",
+        "en_us": "Receive items through a cable interface"
+      },
+      "steps": [
+        {
+          "id": "receive_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "receive_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "receive_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_interface_receive",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "receive_07",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "receive_08",
+          "type": "text",
+          "text": {
+            "zh_cn": "在合成格里单独放入 ME 接口，可以在方块版和线缆版之间切换",
+            "en_us": "Place an ME Interface by itself in a crafting grid to switch between the block and cable versions"
+          },
+          "duration": 65,
+          "point": [
+            2.5,
+            1.91,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "receive_09",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "receive_10",
+          "type": "text",
+          "text": {
+            "zh_cn": "把线缆版装在贴住漏斗出口的那一面 上排备货保持空白",
+            "en_us": "Mount the cable version on the side touching the hopper outlet Leave stocking settings empty"
+          },
+          "duration": 60,
+          "point": [
+            2.5,
+            1.91,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "receive_11",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "receive_12",
+          "type": "show_controls",
+          "point": [
+            2.5,
+            1.91,
+            2.5
+          ],
+          "duration": 15,
+          "direction": "up",
+          "item": "ae2:cable_interface"
+        },
+        {
+          "id": "receive_13",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "receive_14",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],channelsWest:2,powered:1b,missingChannel:0b}},visual:{},up:{id:\"ae2:cable_interface\",visual:{powered:1b,missingChannel:0b},fuzzy_mode:\"IGNORE_ALL\",priority:0,config:[],storage:[]}}",
+          "reDrawBlocks": true,
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "id": "receive_15",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "receive_16",
+          "type": "show_controls",
+          "point": [
+            2.5,
+            2.88,
+            2.5
+          ],
+          "duration": 15,
+          "direction": "up",
+          "item": "minecraft:copper_ingot"
+        },
+        {
+          "id": "receive_17",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "receive_18",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{id:\"minecraft:hopper\",TransferCooldown:0,Items:[{Slot:0b,id:\"minecraft:copper_ingot\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "receive_19",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "receive_20",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{id:\"minecraft:hopper\",TransferCooldown:0,Items:[]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "receive_21",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],channelsWest:2,powered:1b,missingChannel:0b}},visual:{},up:{id:\"ae2:cable_interface\",visual:{powered:1b,missingChannel:0b},fuzzy_mode:\"IGNORE_ALL\",priority:0,config:[],storage:[{\"#t\":\"ae2:i\",id:\"minecraft:copper_ingot\",\"#\":1L}]}}",
+          "reDrawBlocks": true,
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "id": "receive_22",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "receive_23",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],channelsWest:2,powered:1b,missingChannel:0b}},visual:{},up:{id:\"ae2:cable_interface\",visual:{powered:1b,missingChannel:0b},fuzzy_mode:\"IGNORE_ALL\",priority:0,config:[],storage:[]}}",
+          "reDrawBlocks": true,
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "id": "receive_24",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:copper_ingot\",\"#\":1L}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "receive_25",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "receive_26",
+          "type": "show_controls",
+          "point": [
+            1.5,
+            1.52,
+            2.08
+          ],
+          "duration": 15,
+          "direction": "up",
+          "item": "minecraft:copper_ingot"
+        },
+        {
+          "id": "receive_27",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "receive_28",
+          "type": "text",
+          "text": {
+            "zh_cn": "漏斗送进去的铜锭先经过接口，再存入 ME 网络",
+            "en_us": "The copper ingot enters through the interface, then moves into ME storage"
+          },
+          "duration": 55,
+          "point": [
+            2.5,
+            1.91,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "receive_29",
+          "type": "idle",
+          "duration": 65
+        }
+      ]
+    }
+  ]
+}

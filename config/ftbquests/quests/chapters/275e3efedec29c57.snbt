@@ -1,0 +1,83 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "275e3efedec29c57"
+	group: "66A41F5A854CCE0C"
+	icon: {
+		id: "laowu:cat_roly_poly"
+	}
+	id: "275E3EFEDEC29C57"
+	images: [ ]
+	order_index: 2
+	quest_links: [{
+		id: "3864B812C655D5B1"
+		linked_quest: "679BFBA6EB06B927"
+		x: -5.5d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["679BFBA6EB06B927"]
+			entity_vis_size: 1.0f
+			id: "25E101CE8C950DD7"
+			tasks: [{
+				id: "6FA4366EA6045EDA"
+				item: { count: 1, id: "laowu:wish_adoption_box" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["25E101CE8C950DD7"]
+			entity_vis_size: 1.0f
+			id: "469578481D7244FC"
+			optional: true
+			tasks: [{
+				id: "5F2D213AD3C1A944"
+				item: { count: 1, id: "laowu:cat_filter" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["25E101CE8C950DD7"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "laowu:basic_breeding_box"
+			}
+			id: "6A869854F53624F7"
+			optional: true
+			tasks: [
+				{
+					id: "3BC9350A0A788441"
+					item: { count: 1, id: "laowu:basic_breeding_box" }
+					type: "item"
+				}
+				{
+					id: "176D0C845ECF46D4"
+					item: { count: 1, id: "laowu:breeding_cat_food" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["25E101CE8C950DD7"]
+			entity_vis_size: 1.0f
+			id: "102CFF0CA54AD785"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "7F605002004DC321"
+				item: { count: 1, id: "laowu:cat_roly_poly" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+}

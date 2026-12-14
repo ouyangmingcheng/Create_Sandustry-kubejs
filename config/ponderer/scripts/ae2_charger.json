@@ -1,0 +1,514 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_charger",
+  "internalId": "ponderer:ae2_charger",
+  "exported": false,
+  "items": [
+    "ae2:charger"
+  ],
+  "title": {
+    "zh_cn": "使用充能器",
+    "en_us": "Using the Charger"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_charger_wired_charge"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "hand_charge",
+      "title": {
+        "zh_cn": "用木质曲柄充能",
+        "en_us": "Charging by hand"
+      },
+      "steps": [
+        {
+          "id": "hand_charge_01",
+          "type": "show_structure"
+        },
+        {
+          "id": "hand_charge_02",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "hand_charge_03",
+          "type": "set_block",
+          "block": "ae2:charger",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0"
+          },
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "direction": "down",
+          "entranceDuration": 15
+        },
+        {
+          "id": "hand_charge_04",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "hand_charge_05",
+          "type": "text",
+          "text": {
+            "zh_cn": "手持赛特斯石英水晶，右击充能器",
+            "en_us": "Right-click the Charger with Certus Quartz"
+          },
+          "duration": 35,
+          "point": [
+            2.5,
+            1.55,
+            2.16
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "hand_charge_06",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "hand_charge_07",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.55,
+            2.16
+          ],
+          "direction": "left",
+          "item": "ae2:certus_quartz_crystal",
+          "action": "right"
+        },
+        {
+          "id": "hand_charge_08",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "hand_charge_09",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{inv:{item0:{id:\"ae2:certus_quartz_crystal\",count:1}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "hand_charge_10",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "hand_charge_11",
+          "type": "text",
+          "text": {
+            "zh_cn": "把木质曲柄装在上面",
+            "en_us": "Attach a Wooden Crank to the top"
+          },
+          "duration": 30,
+          "point": [
+            2.5,
+            2,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "hand_charge_12",
+          "type": "idle",
+          "duration": 45
+        },
+        {
+          "id": "hand_charge_13",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            2,
+            2.5
+          ],
+          "direction": "down",
+          "item": "ae2:crank"
+        },
+        {
+          "id": "hand_charge_14",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "hand_charge_15",
+          "type": "set_block",
+          "block": "ae2:crank",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "blockProperties": {
+            "facing": "up"
+          },
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "direction": "down",
+          "entranceDuration": 15
+        },
+        {
+          "id": "hand_charge_16",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "hand_charge_17",
+          "type": "text",
+          "text": {
+            "zh_cn": "反复右击曲柄，直到水晶充能",
+            "en_us": "Right-click the crank repeatedly until the crystal charges"
+          },
+          "duration": 40,
+          "point": [
+            2.5,
+            2.55,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "hand_charge_18",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "hand_charge_19",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            2.55,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right"
+        },
+        {
+          "id": "hand_charge_first_turn",
+          "type": "rotate_section",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "linkId": "charger_crank",
+          "rotY": -360,
+          "duration": 20
+        },
+        {
+          "id": "hand_charge_20",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "hand_charge_21",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            2.55,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right"
+        },
+        {
+          "id": "hand_charge_second_turn",
+          "type": "rotate_section",
+          "linkId": "charger_crank",
+          "rotY": -360,
+          "duration": 20
+        },
+        {
+          "id": "hand_charge_22",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "hand_charge_23",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{inv:{item0:{id:\"ae2:charged_certus_quartz_crystal\",count:1}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "hand_charge_24",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "hand_charge_25",
+          "type": "text",
+          "text": {
+            "zh_cn": "空手右击，即可取出充能水晶",
+            "en_us": "Right-click with an empty hand to take the charged crystal"
+          },
+          "duration": 40,
+          "point": [
+            2.5,
+            1.55,
+            2.16
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "hand_charge_26",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "hand_charge_27",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.55,
+            2.16
+          ],
+          "direction": "left",
+          "action": "right"
+        },
+        {
+          "id": "hand_charge_28",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "hand_charge_29",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{inv:{item0:{id:\"minecraft:air\",count:1}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "hand_charge_30",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "hand_charge_31",
+          "type": "show_controls",
+          "duration": 10,
+          "point": [
+            2.5,
+            1.55,
+            2.16
+          ],
+          "direction": "left",
+          "item": "ae2:charged_certus_quartz_crystal"
+        },
+        {
+          "id": "hand_charge_32",
+          "type": "idle",
+          "duration": 25
+        }
+      ]
+    },
+    {
+      "id": "wired_charge",
+      "title": {
+        "zh_cn": "用线缆供电",
+        "en_us": "Powering with cables"
+      },
+      "steps": [
+        {
+          "id": "wired_charge_01",
+          "type": "show_structure"
+        },
+        {
+          "id": "wired_charge_02",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "wired_charge_03",
+          "type": "set_block",
+          "block": "ae2:charger",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0"
+          },
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "direction": "down",
+          "entranceDuration": 15
+        },
+        {
+          "id": "wired_charge_04",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "wired_charge_05",
+          "type": "text",
+          "text": {
+            "zh_cn": "充能器的顶面和底面都能接线供电",
+            "en_us": "The Charger can take power from the top or bottom"
+          },
+          "duration": 45,
+          "point": [
+            2.5,
+            2,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "wired_charge_06",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "wired_charge_07",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_charger_wired_charge",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            2,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "wired_charge_10",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "wired_charge_11",
+          "type": "text",
+          "text": {
+            "zh_cn": "接上 ME 供电后，放入水晶就会自动充能",
+            "en_us": "With ME power connected, inserted crystals charge automatically"
+          },
+          "duration": 45,
+          "point": [
+            2.5,
+            1.55,
+            2.16
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "wired_charge_12",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "wired_charge_13",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.55,
+            2.16
+          ],
+          "direction": "left",
+          "item": "ae2:certus_quartz_crystal",
+          "action": "right"
+        },
+        {
+          "id": "wired_charge_14",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "wired_charge_15",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{inv:{item0:{id:\"ae2:certus_quartz_crystal\",count:1}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "wired_charge_16",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "wired_charge_17",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{inv:{item0:{id:\"ae2:charged_certus_quartz_crystal\",count:1}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "wired_charge_18",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "wired_charge_19",
+          "type": "text",
+          "text": {
+            "zh_cn": "同样也可以用 FE 能量线供电",
+            "en_us": "You can also use an FE power cable on either face"
+          },
+          "duration": 40,
+          "point": [
+            2.5,
+            2.1,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "wired_charge_20",
+          "type": "idle",
+          "duration": 50
+        }
+      ]
+    }
+  ]
+}

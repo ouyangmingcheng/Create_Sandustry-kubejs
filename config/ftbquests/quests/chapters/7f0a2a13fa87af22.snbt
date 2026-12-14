@@ -1,0 +1,223 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7f0a2a13fa87af22"
+	group: "3DDD51472462188C"
+	icon: {
+		components: {
+			"kaleidoscope_tavern:brew_level": 6
+		}
+		id: "kaleidoscope_tavern:wine"
+	}
+	id: "7F0A2A13FA87AF22"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_world_liquor:maotai"
+			}
+			id: "5B2EA8DCC90779AE"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "5C804BD2861C0251"
+				item: { count: 1, id: "kaleidoscope_world_liquor:maotai" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.25d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_world_liquor:kwas_chlebowy"
+			}
+			id: "71C8ABFAB74775FA"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "6B7C90D43B96CB3D"
+				item: { count: 1, id: "kaleidoscope_world_liquor:kwas_chlebowy" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6EF5438A54482B40"
+				"0E1F396D0E590C00"
+				"71C8ABFAB74775FA"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_world_liquor:long_island_iced_tea"
+			}
+			id: "260A37CF9E1F1B96"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "35D00AE90EC4FAA5"
+				item: { count: 1, id: "kaleidoscope_world_liquor:long_island_iced_tea" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5B2EA8DCC90779AE"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_world_liquor:highball"
+			}
+			id: "4CB7157D17FDB862"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "3B9DA12E4A15A4B1"
+				item: { count: 1, id: "kaleidoscope_world_liquor:highball" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.25d
+			y: -5.25d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_world_liquor:cola"
+			}
+			id: "0E1F396D0E590C00"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "5557947F52547F25"
+				item: { count: 1, id: "kaleidoscope_world_liquor:cola" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6EF5438A54482B40"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_world_liquor:cool_tea"
+			}
+			id: "4464B3AC7C380516"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "118E77640E5FBA39"
+				item: { count: 1, id: "kaleidoscope_world_liquor:cool_tea" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_world_liquor:sour_plum"
+			}
+			id: "7E8B034A425CB03E"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "18E596A68B96018C"
+				item: { count: 1, id: "kaleidoscope_world_liquor:sour_plum" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "smc:ice_tea"
+			}
+			id: "6EF5438A54482B40"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "0929B598402FCF8D"
+				item: { count: 1, id: "smc:ice_tea" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3100302D2AD59E65"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_twilight:magic_crispy_corner"
+			}
+			id: "1CC5BACAAF0F1188"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "29A390E9A4A8A27F"
+				item: { count: 1, id: "kaleidoscope_twilight:magic_crispy_corner" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -0.75d
+			y: -3.75d
+		}
+		{
+			dependencies: ["260A37CF9E1F1B96"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_world_liquor:long_island_iced_tea"
+			}
+			id: "6D34C082E2F1A905"
+			optional: true
+			size: 1.5d
+			tasks: [{
+				icon: {
+					id: "kaleidoscope_world_liquor:long_island_iced_tea"
+				}
+				id: "735F089ED4CB16A2"
+				type: "custom"
+			}]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["51E0D31AC139EE1A"]
+			entity_vis_size: 1.0f
+			id: "3100302D2AD59E65"
+			size: 1.5d
+			tasks: [{
+				id: "3096CC5825177BAC"
+				item: { count: 1, id: "minecraft:cookie" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: -3.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "51E0D31AC139EE1A"
+			size: 1.5d
+			tasks: [{
+				id: "58C2AC10B24515D3"
+				item: { count: 1, id: "minecraft:cocoa_beans" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: -3.75d
+		}
+	]
+}

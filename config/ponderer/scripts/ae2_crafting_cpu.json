@@ -1,0 +1,945 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_crafting_cpu",
+  "internalId": "ponderer:ae2_crafting_cpu",
+  "exported": false,
+  "items": [
+    "ae2:1k_crafting_storage",
+    "ae2:4k_crafting_storage",
+    "ae2:16k_crafting_storage",
+    "ae2:64k_crafting_storage",
+    "ae2:256k_crafting_storage",
+    "ae2:crafting_unit",
+    "ae2:crafting_accelerator",
+    "ae2:crafting_monitor"
+  ],
+  "title": {
+    "zh_cn": "组建合成 CPU 并发起订单",
+    "en_us": "Build a Crafting CPU and request a job"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_crafting_cpu_first_order",
+    "ponderer:ae2_crafting_cpu_larger_cpu"
+  ],
+  "tags": [],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "first_order",
+      "title": {
+        "zh_cn": "用一个合成存储器跑完首单",
+        "en_us": "Run the first job with one Crafting Storage block"
+      },
+      "steps": [
+        {
+          "id": "first_order_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "first_order_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "first_order_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_crafting_cpu_first_order",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "first_order_09",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "first_order_10",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "给网络接上一块 1k 合成存储器 一块就能组成最小的合成 CPU",
+            "en_us": "Connect one 1k Crafting Storage block It forms the smallest working CPU by itself"
+          },
+          "point": [
+            2.5,
+            1.55,
+            3.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "first_order_11",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "first_order_12",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.55,
+            3.08
+          ],
+          "direction": "up",
+          "item": "ae2:1k_crafting_storage"
+        },
+        {
+          "id": "first_order_13",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "first_order_14",
+          "type": "set_block",
+          "direction": "down",
+          "block": "ae2:1k_crafting_storage",
+          "blockProperties": {
+            "formed": "false",
+            "powered": "false"
+          },
+          "blockPos": [
+            2,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:crafting_storage\",core:0b,crafting_scheduling_mode:\"ANY\",inventory:[],visual:{}}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "first_order_15",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "first_order_16",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "formed": "true",
+            "powered": "true"
+          },
+          "blockPos": [
+            2,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:crafting_storage\",core:1b,crafting_scheduling_mode:\"ANY\",inventory:[],visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "first_order_17",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "light_level": "9",
+            "waterlogged": "false"
+          },
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\",\"south\"],channelsWest:4,channelsEast:4,channelsSouth:4,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "first_order_18",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\",\"south\"],channelsWest:4,channelsEast:4,channelsSouth:4,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "first_order_19",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "first_order_20",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "网络里有木板，供应器里有木棍样板 右击终端下第一笔订单",
+            "en_us": "With planks stored and the stick pattern installed, open the terminal to place the first order"
+          },
+          "point": [
+            1.5,
+            1.55,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "first_order_21",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "first_order_22",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.5,
+            1.55,
+            2.08
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "first_order_23",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "first_order_24",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "request_list_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:item_terminal",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "9",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\",\"south\"],channelsWest:4,channelsEast:4,channelsSouth:4,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"CRAFTABLE\"}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                },
+                "interaction": "view"
+              }
+            },
+            {
+              "id": "request_list_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "request_list_03",
+              "type": "set_interface_slots",
+              "ghosts": [
+                {
+                  "index": 41,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:stick"
+                  }
+                }
+              ],
+              "replace": true
+            },
+            {
+              "id": "request_list_04",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "request_list_05",
+              "type": "text",
+              "duration": 60,
+              "text": {
+                "zh_cn": "把终端切到可合成视图，点击木棍条目发起请求",
+                "en_us": "Switch the terminal to Craftable view and click the stick entry to request a craft"
+              },
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "request_list_06",
+              "type": "idle",
+              "duration": 70
+            },
+            {
+              "id": "request_list_07",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "direction": "up",
+              "action": "left"
+            },
+            {
+              "id": "request_list_08",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelCrop": [
+            0.0,
+            0.03,
+            0.97,
+            0.31
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            1.5,
+            1.64,
+            2.08
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "first_order_25",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "first_order_26",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "request_amount_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:craftamount",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "9",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\",\"south\"],channelsWest:4,channelsEast:4,channelsSouth:4,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                },
+                "interaction": "view"
+              }
+            },
+            {
+              "id": "request_amount_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "request_amount_03",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": {
+                    "id": "ae2:wrapped_generic_stack",
+                    "count": 1,
+                    "components": {
+                      "ae2:wrapped_stack": {
+                        "#t": "ae2:i",
+                        "id": "minecraft:stick",
+                        "#": 1
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "request_amount_04",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "request_amount_05",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "在这里填需要的数量 这次请求 1 根，配方会做出一整组 4 根",
+                "en_us": "Enter the requested amount One stick still takes a full recipe batch of four"
+              },
+              "point": [
+                -0.08,
+                -0.14
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "request_amount_06",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "request_amount_07",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "点下一步，在确认页核对材料和 CPU，再点开始",
+                "en_us": "Click Next, review the ingredients and CPU, then click Start on the confirmation screen"
+              },
+              "point": [
+                0.58,
+                -0.14
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "request_amount_08",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "request_amount_09",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.58,
+                -0.14
+              ],
+              "direction": "up",
+              "action": "left"
+            },
+            {
+              "id": "request_amount_10",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            1.5,
+            1.64,
+            2.08
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "first_order_27",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "first_order_28",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "确认后，CPU 会预留两块木板并安排这一次合成",
+            "en_us": "After confirmation, the CPU reserves two planks and schedules the craft"
+          },
+          "point": [
+            2.5,
+            1.55,
+            3.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "first_order_29",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "first_order_30",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{\"id\":\"ae2:item_storage_cell_1k\",\"count\":1,\"components\":{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",\"id\":\"minecraft:oak_planks\",\"#\":6}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "first_order_31",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.55,
+            2.08
+          ],
+          "direction": "up",
+          "item": "minecraft:oak_planks"
+        },
+        {
+          "id": "first_order_32",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "first_order_33",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            4,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:molecular_assembler\",inv:{\"item0\":{\"id\":\"minecraft:oak_planks\",\"count\":1},\"item3\":{\"id\":\"minecraft:oak_planks\",\"count\":1}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "first_order_34",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            4.5,
+            2.0,
+            2.47
+          ],
+          "count": 7,
+          "particle": "minecraft:electric_spark",
+          "distribution": "point"
+        },
+        {
+          "id": "first_order_35",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "first_order_36",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            4,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:molecular_assembler\",inv:{},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "first_order_37",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.72,
+            2.08
+          ],
+          "direction": "up",
+          "item": "minecraft:stick"
+        },
+        {
+          "id": "first_order_38",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "first_order_39",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{\"id\":\"ae2:item_storage_cell_1k\",\"count\":1,\"components\":{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",\"id\":\"minecraft:oak_planks\",\"#\":6},{\"#t\":\"ae2:i\",\"id\":\"minecraft:stick\",\"#\":4}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "first_order_40",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "first_order_41",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "request_result_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:item_terminal",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "9",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\",\"south\"],channelsWest:4,channelsEast:4,channelsSouth:4,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"STORED\"}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                },
+                "interaction": "view"
+              }
+            },
+            {
+              "id": "request_result_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "request_result_03",
+              "type": "set_interface_slots",
+              "ghosts": [
+                {
+                  "index": 41,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:oak_planks"
+                  }
+                },
+                {
+                  "index": 42,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:stick"
+                  }
+                }
+              ],
+              "replace": true
+            },
+            {
+              "id": "request_result_04",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "request_result_05",
+              "type": "text",
+              "duration": 50,
+              "text": {
+                "zh_cn": "切回已存物品视图，就能看到回到网络里的 4 根木棍",
+                "en_us": "Switch to Stored view to see the four sticks that returned to the network"
+              },
+              "point": [
+                -0.66,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "request_result_06",
+              "type": "idle",
+              "duration": 60
+            }
+          ],
+          "panelCrop": [
+            0.0,
+            0.03,
+            0.97,
+            0.31
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            1.5,
+            1.64,
+            2.08
+          ],
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "id": "larger_cpu",
+      "title": {
+        "zh_cn": "扩建合成 CPU",
+        "en_us": "Expand a Crafting CPU"
+      },
+      "steps": [
+        {
+          "id": "larger_cpu_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "larger_cpu_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "larger_cpu_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_crafting_cpu_larger_cpu",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "larger_cpu_07",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "larger_cpu_08",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "合成 CPU 要组成实心长方体 用合成单元补齐这一角",
+            "en_us": "A crafting CPU must be a solid rectangular cuboid Fill the missing corner with a Crafting Unit"
+          },
+          "point": [
+            2.5,
+            1.55,
+            3.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "larger_cpu_09",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "larger_cpu_10",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.55,
+            3.5
+          ],
+          "direction": "up",
+          "item": "ae2:crafting_unit"
+        },
+        {
+          "id": "larger_cpu_11",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "larger_cpu_12",
+          "type": "set_block",
+          "direction": "down",
+          "block": "ae2:crafting_unit",
+          "blockProperties": {
+            "formed": "false",
+            "powered": "false"
+          },
+          "blockPos": [
+            2,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:crafting_unit\",core:0b,visual:{}}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "larger_cpu_13",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "larger_cpu_14",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "formed": "true",
+            "powered": "true"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:crafting_storage\",core:1b,crafting_scheduling_mode:\"ANY\",inventory:[],visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "larger_cpu_15",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "formed": "true",
+            "powered": "true"
+          },
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:crafting_unit\",core:0b,visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "larger_cpu_16",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "formed": "true",
+            "powered": "true"
+          },
+          "blockPos": [
+            2,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:crafting_unit\",core:0b,visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "larger_cpu_17",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "formed": "true",
+            "powered": "true",
+            "facing": "north",
+            "spin": "0"
+          },
+          "blockPos": [
+            3,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:crafting_monitor\",core:0b,paintedColor:16b,visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "larger_cpu_18",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "larger_cpu_19",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "更大的合成存储器可以容纳更大的订单",
+            "en_us": "Larger Crafting Storage blocks let the CPU hold larger jobs"
+          },
+          "point": [
+            2.5,
+            1.55,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "larger_cpu_20",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "larger_cpu_21",
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "并行处理单元让 CPU 更快向机器派发批次",
+            "en_us": "A Crafting Co-Processing Unit lets the CPU dispatch batches faster"
+          },
+          "point": [
+            3.5,
+            1.55,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "larger_cpu_22",
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "id": "larger_cpu_23",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "合成监控器显示当前任务 一套 CPU 同时只跑一单",
+            "en_us": "The Crafting Monitor shows the current job Each CPU runs one job at a time"
+          },
+          "point": [
+            3.5,
+            1.55,
+            3.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "larger_cpu_24",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "larger_cpu_25",
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "要同时跑两笔订单，就另外搭一套独立的 CPU",
+            "en_us": "Build a second separate CPU to run another job at the same time"
+          },
+          "point": [
+            2.5,
+            1.7,
+            3.12
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "larger_cpu_26",
+          "type": "idle",
+          "duration": 65
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_toggle_bus",
+  "internalId": "ponderer:ae2_toggle_bus",
+  "exported": false,
+  "items": [
+    "ae2:toggle_bus",
+    "ae2:inverted_toggle_bus"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 触发总线",
+    "en_us": "Using ME Toggle Buses"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_toggle_bus_switch_network",
+    "ponderer:ae2_toggle_bus_stock_switch"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "switch_network",
+      "title": {
+        "zh_cn": "用红石接通或断开线路",
+        "en_us": "Switch a network connection with redstone"
+      },
+      "steps": [
+        {
+          "id": "switch_network_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "switch_network_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "switch_network_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_toggle_bus_switch_network",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            1
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "switch_network_08",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "switch_network_09",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "把 ME 触发总线夹在两段线缆之间，用拉杆控制它接通哪一侧",
+            "en_us": "Put the ME Toggle Bus between two cables and control the connection with a lever"
+          },
+          "point": [
+            1.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "switch_network_10",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "switch_network_11",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "拉杆关闭时线路断开，右边的终端和驱动器都离线",
+            "en_us": "With the lever off the terminal and drive on the right are offline"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.09
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "switch_network_12",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "switch_network_13",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.5,
+            1.14,
+            1.5
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "switch_network_14",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "switch_network_15",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            1
+          ],
+          "blockProperties": {
+            "face": "floor",
+            "facing": "south",
+            "powered": "true"
+          },
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_16",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:0,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:1}},visual:{},east:{id:\"ae2:toggle_bus\",visual:{powered:1b,missingChannel:0b,on:1b},outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_17",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "9",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],powered:1b,missingChannel:0b,channelsWest:1,channelsEast:1}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_18",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0"
+          },
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":32L}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_19",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "switch_network_20",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "拉杆打开后，总线接通，右边的设备恢复供电和频道",
+            "en_us": "Turn the lever on to reconnect power and channels to the devices on the right"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.09
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "switch_network_21",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "switch_network_22",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.92,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:inverted_toggle_bus"
+        },
+        {
+          "id": "switch_network_23",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "switch_network_24",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:0,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:1}},visual:{},east:{id:\"ae2:inverted_toggle_bus\",visual:{powered:1b,missingChannel:0b,on:0b},outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_25",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],powered:0b,missingChannel:0b,channelsWest:0,channelsEast:0}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:0b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_26",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0"
+          },
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":32L}]}}},visual:{online:0b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_27",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "switch_network_28",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "换成 ME 反相触发总线后，有红石信号时线路断开",
+            "en_us": "The ME Inverted Toggle Bus disconnects the cable while receiving redstone"
+          },
+          "point": [
+            1.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "switch_network_29",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "switch_network_30",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.5,
+            1.14,
+            1.5
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "switch_network_31",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "switch_network_32",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            1
+          ],
+          "blockProperties": {
+            "face": "floor",
+            "facing": "south",
+            "powered": "false"
+          },
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_33",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:1,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:1}},visual:{},east:{id:\"ae2:inverted_toggle_bus\",visual:{powered:1b,missingChannel:0b,on:1b},outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_34",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "9",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],powered:1b,missingChannel:0b,channelsWest:1,channelsEast:1}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_35",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0"
+          },
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":32L}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "switch_network_36",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "switch_network_37",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "信号消失时，反相触发总线接通线路",
+            "en_us": "The inverted bus reconnects the cable when the signal goes away"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.09
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "switch_network_38",
+          "type": "idle",
+          "duration": 60
+        }
+      ]
+    },
+    {
+      "id": "stock_switch",
+      "title": {
+        "zh_cn": "按库存启停支路",
+        "en_us": "Switch a branch based on stock"
+      },
+      "steps": [
+        {
+          "id": "stock_switch_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "stock_switch_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "stock_switch_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_toggle_bus_stock_switch",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            1
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "stock_switch_12",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "stock_switch_13",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "把标准发信器设为圆石少于 64 时输出，再用红石粉把信号引到触发总线",
+            "en_us": "Set the emitter to signal below 64 cobblestone and run dust to the Toggle Bus"
+          },
+          "point": [
+            1.5,
+            1.5,
+            2.1
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "stock_switch_14",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "stock_switch_15",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "库存只有 63 个，红石信号让右边的支路上线",
+            "en_us": "At 63 cobblestone the redstone signal turns on the branch to the right"
+          },
+          "point": [
+            3.5,
+            1.5,
+            2.1
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "stock_switch_16",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "stock_switch_17",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            0.5,
+            1.5,
+            1.08
+          ],
+          "direction": "up",
+          "item": "minecraft:cobblestone"
+        },
+        {
+          "id": "stock_switch_18",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "stock_switch_19",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0"
+          },
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":64L}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_switch_20",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\",\"south\"],powered:1b,missingChannel:0b,channelsWest:1,channelsEast:1,channelsSouth:1}},visual:{},north:{id:\"ae2:level_emitter\",visual:{powered:1b,missingChannel:0b,on:0b},config:[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":0L}],craft_via_redstone:\"NO\",fuzzy_mode:\"IGNORE_ALL\",redstone_emitter:\"LOW_SIGNAL\",lastReportedValue:64L,reportingValue:64L,prevState:0b}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_switch_21",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            1
+          ],
+          "blockProperties": {
+            "north": "none",
+            "south": "side",
+            "east": "side",
+            "west": "none",
+            "power": "0"
+          },
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_switch_22",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "blockProperties": {
+            "north": "none",
+            "south": "side",
+            "east": "none",
+            "west": "side",
+            "power": "0"
+          },
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_switch_23",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:1,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:1}},visual:{},east:{id:\"ae2:toggle_bus\",visual:{powered:1b,missingChannel:0b,on:0b},outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_switch_24",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],powered:0b,missingChannel:0b,channelsWest:0}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:0b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "stock_switch_25",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "stock_switch_26",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "库存达到 64，发信器关掉红石信号，右边的支路随之下线",
+            "en_us": "At 64 cobblestone the signal stops and the branch to the right goes offline"
+          },
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "stock_switch_27",
+          "type": "idle",
+          "duration": 75
+        }
+      ]
+    }
+  ]
+}

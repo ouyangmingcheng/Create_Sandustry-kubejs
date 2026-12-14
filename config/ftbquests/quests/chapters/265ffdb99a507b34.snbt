@@ -1,0 +1,192 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "265ffdb99a507b34"
+	group: "487AB19CBDD8E633"
+	icon: {
+		id: "create:fluid_tank"
+	}
+	id: "265FFDB99A507B34"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"60031C5C201F27E4"
+				"45C766F512EA21B3"
+			]
+			dependency_requirement: "one_completed"
+			entity_vis_size: 1.0f
+			id: "0D173A79EC509FDF"
+			rewards: [{
+				count: 64
+				id: "3AA7B69F7925ED87"
+				item: {
+					count: 1
+					id: "create:fluid_pipe"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2539EA24F37561A6"
+				item: { count: 1, id: "create:fluid_pipe" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D173A79EC509FDF"]
+			entity_vis_size: 1.0f
+			id: "7AA6F49CDAC12B2C"
+			rewards: [{
+				count: 32
+				id: "36146C107555D8BE"
+				item: {
+					count: 1
+					id: "create:fluid_tank"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "55672F5C9D373525"
+				item: { count: 1, id: "create:fluid_tank" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D173A79EC509FDF"]
+			entity_vis_size: 1.0f
+			id: "698C6DE54714B3DD"
+			rewards: [{
+				count: 16
+				id: "5F20B7BC6CB78165"
+				item: {
+					count: 1
+					id: "create:mechanical_pump"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4A2186D0CB2F1153"
+				item: { count: 1, id: "create:mechanical_pump" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:bucket"
+			}
+			id: "60031C5C201F27E4"
+			size: 1.5d
+			tasks: [{
+				id: "0498A5A1010C325B"
+				type: "checkmark"
+			}]
+			x: -11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"550C3144A6A7B373"
+				"7AA6F49CDAC12B2C"
+			]
+			entity_vis_size: 1.0f
+			id: "44A78F0704AF4860"
+			rewards: [{
+				count: 32
+				id: "15D18E8F9F9F6E0D"
+				item: {
+					count: 1
+					id: "fluidlogistics:multi_fluid_tank"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "525E53FE4A064B3D"
+				item: { count: 1, id: "fluidlogistics:multi_fluid_tank" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D173A79EC509FDF"]
+			entity_vis_size: 1.0f
+			id: "550C3144A6A7B373"
+			tasks: [{
+				id: "0F0B927FEEBEF0A2"
+				item: { count: 1, id: "create:smart_fluid_pipe" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0D173A79EC509FDF"]
+			entity_vis_size: 1.0f
+			id: "560D71D953FF4A1C"
+			tasks: [{
+				id: "0026C75D5B9F7947"
+				item: { count: 1, id: "fluidlogistics:redstone_fluid_valve" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0D173A79EC509FDF"]
+			entity_vis_size: 1.0f
+			id: "34231291A79841CE"
+			tasks: [{
+				id: "2305974DBEC116E0"
+				item: { count: 1, id: "create:hose_pulley" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0D173A79EC509FDF"]
+			entity_vis_size: 1.0f
+			id: "25966B6086B45110"
+			tasks: [{
+				id: "389011F4FFCE53E2"
+				item: { count: 1, id: "fluidlogistics:fluid_packager" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["698C6DE54714B3DD"]
+			entity_vis_size: 1.0f
+			id: "329C3EC4462DB147"
+			tasks: [{
+				id: "451370BE27C90263"
+				item: { count: 1, id: "fluidlogistics:fluid_pump" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["698C6DE54714B3DD"]
+			entity_vis_size: 1.0f
+			id: "548CDC62864FA63C"
+			tasks: [{
+				id: "2B344AD6E808CDF8"
+				item: { count: 1, id: "createaddition:electric_pump" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+	]
+}

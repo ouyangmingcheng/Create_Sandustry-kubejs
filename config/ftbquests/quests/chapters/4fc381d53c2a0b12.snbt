@@ -1,0 +1,144 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4fc381d53c2a0b12"
+	group: "66A41F5A854CCE0C"
+	icon: {
+		id: "createsandustry:cat_litter"
+	}
+	id: "4FC381D53C2A0B12"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"5E430ED820FD09B8"
+				"597B9B1974E186FA"
+				"506C90895AC297AE"
+			]
+			dependency_requirement: "one_started"
+			entity_vis_size: 1.0f
+			id: "0A59B810F658507C"
+			tasks: [{
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					id: "createsandustry:cat_litter"
+				}
+				id: "60C7C97CBC457D56"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "createsandustry:cat_litter"
+				type: "observation"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 1b
+				entity: "minecraft:cat"
+				idle_mode: "USE_GLOBAL"
+				nbt: "{variant:\"minecraft:red\"}"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 1.0f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
+			icon_scale: 2.0d
+			id: "5E430ED820FD09B8"
+			tasks: [{
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					components: {
+						"ftbquests:icon": "ftblibrary:textures/faces/minecraft/cat.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "503FA49F242C4545"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:cat"
+				type: "observation"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0A59B810F658507C"]
+			entity_vis_size: 1.0f
+			id: "0E7B8550A4BA78EC"
+			shape: "placard_square"
+			tags: ["create"]
+			tasks: [{
+				id: "777377DDD03548FC"
+				item: { count: 1, id: "createsandustry:mysterious_lump" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "597B9B1974E186FA"
+			tasks: [{
+				id: "2A4A2FF07C23272E"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(create:seats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "506C90895AC297AE"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:desert_village"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "66D37C63C9A1C5E8"
+				structure: "minecraft:village_desert"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+	]
+}

@@ -1,0 +1,287 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_quartz_fiber",
+  "internalId": "ponderer:ae2_quartz_fiber",
+  "exported": false,
+  "items": [
+    "ae2:quartz_fiber"
+  ],
+  "title": {
+    "zh_cn": "石英纤维与子网",
+    "en_us": "Quartz Fiber and subnets"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_quartz_fiber_isolated_power"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "isolated_power",
+      "title": {
+        "zh_cn": "给独立子网供电",
+        "en_us": "Power a separate subnet"
+      },
+      "steps": [
+        {
+          "id": "isolated_power_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "isolated_power_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "isolated_power_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_quartz_fiber_isolated_power",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "isolated_power_07",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "isolated_power_08",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "§9蓝色§r线缆接着电源和驱动器，旁边的§c红色§r线缆上有一个未上线的终端",
+            "en_us": "The §9blue§r cable connects a power source and drive The §cred§r cable has an unpowered terminal"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "isolated_power_09",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "isolated_power_10",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.92,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:quartz_fiber"
+        },
+        {
+          "id": "isolated_power_11",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "isolated_power_12",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:blue_smart_cable\",visual:{connections:[\"west\",\"south\"],powered:1b,missingChannel:0b,channelsWest:1,channelsSouth:1}},visual:{},east:{id:\"ae2:quartz_fiber\",visual:{powered:1b,missingChannel:0b},outer:{p:0}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "isolated_power_13",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "9",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:red_smart_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:1}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "isolated_power_14",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "isolated_power_15",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "把石英纤维装在两段线缆之间，§9蓝色§r网络就能给§c红色§r子网供电",
+            "en_us": "Install Quartz Fiber between the cables so the §9blue§r network can power the §cred§r subnet"
+          },
+          "point": [
+            1.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "isolated_power_16",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "isolated_power_17",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "isolated_power_18",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "isolated_power_19",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "empty_subnet_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:item_terminal",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "9",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:red_smart_cable\",visual:{connections:[\"west\"],powered:1b,missingChannel:0b,channelsWest:1}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "empty_subnet_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "empty_subnet_03",
+              "type": "set_interface_slots",
+              "ghosts": [],
+              "replace": true
+            },
+            {
+              "id": "empty_subnet_04",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "empty_subnet_05",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "§c红色§r子网的终端上线了，仍然看不到§9蓝色§r网络驱动器里的圆石",
+                "en_us": "The terminal is online, and the cobblestone in the §9blue§r network remains separate"
+              },
+              "point": [
+                -0.47,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "empty_subnet_06",
+              "type": "idle",
+              "duration": 75
+            }
+          ],
+          "panelCrop": [
+            0,
+            0.03,
+            0.94,
+            0.33
+          ],
+          "panelTransform": [
+            0,
+            0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.5,
+            2.1
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "isolated_power_20",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "isolated_power_21",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "石英纤维只传电力，§c红色§r子网的设备使用子网自己的频道和存储",
+            "en_us": "Quartz Fiber carries power only The §cred§r subnet uses its own channels and storage"
+          },
+          "point": [
+            1.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "isolated_power_22",
+          "type": "idle",
+          "duration": 80
+        }
+      ]
+    }
+  ]
+}

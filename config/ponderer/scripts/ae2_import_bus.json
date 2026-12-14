@@ -1,0 +1,293 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_import_bus",
+  "internalId": "ponderer:ae2_import_bus",
+  "exported": false,
+  "items": [
+    "ae2:import_bus"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 输入总线",
+    "en_us": "Using the ME Import Bus"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_import_bus_import_items"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "import_items",
+      "title": {
+        "zh_cn": "从容器输入物品",
+        "en_us": "Importing from a container"
+      },
+      "steps": [
+        {
+          "id": "import_items_01",
+          "type": "show_structure"
+        },
+        {
+          "id": "import_items_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "import_items_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_import_bus_import_items",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "import_items_08",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "import_items_09",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "给 ME 网络供电，并在驱动器里装入存储元件",
+            "en_us": "Power the ME network and insert a storage cell into the drive"
+          },
+          "point": [
+            0.5,
+            1.47,
+            2.15
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "import_items_10",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "import_items_11",
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "把输入总线装在贴着木桶的那一面",
+            "en_us": "Attach the Import Bus to the side touching the barrel"
+          },
+          "point": [
+            2.83,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "import_items_12",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "import_items_13",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.83,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:import_bus"
+        },
+        {
+          "id": "import_items_14",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "import_items_15",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,east:{id:\"ae2:import_bus\",fuzzy_mode:\"IGNORE_ALL\",redstone_controlled:\"IGNORE\",visual:{powered:1b,missingChannel:0b}},cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],channelsWest:2,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "import_items_16",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "import_items_17",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "输入总线会把木桶里的物品送进 ME 存储",
+            "en_us": "The Import Bus sends items from the barrel into ME storage"
+          },
+          "point": [
+            2.83,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "import_items_18",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "import_items_19",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.52,
+            2.14
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "import_items_open_barrel",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "open": "true"
+          },
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{Items:[{Slot:0b,id:\"minecraft:cobblestone\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "import_items_barrel_open_sound",
+          "type": "play_sound",
+          "pos": [
+            3.5,
+            1.52,
+            2.14
+          ],
+          "sound": "minecraft:block.barrel.open",
+          "soundVolume": 0.65,
+          "source": "block"
+        },
+        {
+          "id": "import_items_open_pause",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "import_items_close_barrel",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "open": "false"
+          },
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{Items:[{Slot:0b,id:\"minecraft:cobblestone\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "import_items_barrel_close_sound",
+          "type": "play_sound",
+          "pos": [
+            3.5,
+            1.52,
+            2.14
+          ],
+          "sound": "minecraft:block.barrel.close",
+          "soundVolume": 0.65,
+          "source": "block"
+        },
+        {
+          "id": "import_items_20",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "import_items_extract_cobblestone",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{Items:[]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "import_items_21",
+          "type": "show_controls",
+          "duration": 10,
+          "point": [
+            2.83,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:cobblestone"
+        },
+        {
+          "id": "import_items_22",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "import_items_23",
+          "type": "show_controls",
+          "duration": 10,
+          "point": [
+            0.5,
+            1.47,
+            2.15
+          ],
+          "direction": "up",
+          "item": "minecraft:cobblestone"
+        },
+        {
+          "id": "import_items_24",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "import_items_25",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "import_items_26",
+          "type": "idle",
+          "duration": 20
+        }
+      ]
+    }
+  ]
+}

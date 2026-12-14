@@ -1,0 +1,241 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_pattern_access_terminal",
+  "internalId": "ponderer:ae2_pattern_access_terminal",
+  "exported": false,
+  "items": [
+    "ae2:pattern_access_terminal"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 样板管理终端",
+    "en_us": "Using the ME Pattern Access Terminal"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_pattern_access_terminal_find_provider"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "find_provider",
+      "title": {
+        "zh_cn": "集中查找和管理样板",
+        "en_us": "Find and manage patterns centrally"
+      },
+      "steps": [
+        {
+          "id": "find_provider_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "find_provider_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "find_provider_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_pattern_access_terminal_find_provider",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "find_provider_09",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "find_provider_10",
+          "type": "text",
+          "point": [
+            2.5,
+            1.55,
+            2.08
+          ],
+          "text": {
+            "zh_cn": "样板管理终端能访问同一网络的多个供应器 右击打开",
+            "en_us": "The Pattern Access Terminal can access multiple providers on the same network Right-click to open it"
+          },
+          "duration": 65,
+          "placeNearTarget": true
+        },
+        {
+          "id": "find_provider_11",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "find_provider_12",
+          "type": "show_controls",
+          "point": [
+            2.5,
+            1.55,
+            2.08
+          ],
+          "direction": "up",
+          "duration": 15,
+          "action": "right"
+        },
+        {
+          "id": "find_provider_13",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "find_provider_14",
+          "type": "interface_panel",
+          "point": [
+            2.5,
+            1.65,
+            2.09
+          ],
+          "direction": "down",
+          "panelCrop": [
+            0.02,
+            0,
+            0.96,
+            0.13
+          ],
+          "panelTransform": [
+            0,
+            0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "steps": [
+            {
+              "id": "find_provider_ui_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:patternaccessterminal",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "9",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\",\"south\"],channelsWest:3,channelsEast:3,channelsSouth:3,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:pattern_access_terminal\",visual:{powered:1b,missingChannel:0b},show_pattern_providers:\"VISIBLE\",spin:0b}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                },
+                "interaction": "view"
+              }
+            },
+            {
+              "id": "find_provider_ui_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "find_provider_ui_03",
+              "type": "text",
+              "point": [
+                0.4,
+                0.87
+              ],
+              "text": {
+                "zh_cn": "在搜索框输入样板产物，比如木棍，就能找到装着相应样板的供应器",
+                "en_us": "Search for a pattern output such as sticks to find its provider"
+              },
+              "duration": 65,
+              "placeNearTarget": true
+            },
+            {
+              "id": "find_provider_ui_04",
+              "type": "idle",
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "id": "find_provider_15",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "find_provider_16",
+          "type": "show_controls",
+          "point": [
+            1.5,
+            1.55,
+            2.08
+          ],
+          "direction": "up",
+          "duration": 15,
+          "item": "ae2:crafting_pattern"
+        },
+        {
+          "id": "find_provider_17",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "find_provider_18",
+          "type": "text",
+          "point": [
+            2.5,
+            1.55,
+            2.08
+          ],
+          "text": {
+            "zh_cn": "找到对应的供应器后，可以在它那一行直接放入或取出样板",
+            "en_us": "Once you find a provider, you can insert or take out patterns on its row"
+          },
+          "duration": 60,
+          "placeNearTarget": true
+        },
+        {
+          "id": "find_provider_19",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "find_provider_20",
+          "type": "text",
+          "point": [
+            3.5,
+            1.55,
+            2.08
+          ],
+          "text": {
+            "zh_cn": "某个供应器没显示时，检查它的样板管理终端可见设置",
+            "en_us": "If a provider is missing, check its Pattern Access Terminal visibility setting"
+          },
+          "duration": 60,
+          "placeNearTarget": true
+        },
+        {
+          "id": "find_provider_21",
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ]
+}

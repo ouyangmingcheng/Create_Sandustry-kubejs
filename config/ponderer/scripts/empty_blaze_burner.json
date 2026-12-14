@@ -1,0 +1,298 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:empty_blaze_burner",
+  "internalId": "ponderer:empty_blaze_burner",
+  "exported": false,
+  "items": [
+    "create:empty_blaze_burner"
+  ],
+  "title": {
+    "zh_cn": "其他用法",
+    "en_us": "New Scene - empty_blaze_burner"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "zh_cn": "倍速鼓风机组"
+      },
+      "steps": [
+        {
+          "id": "legacy_0",
+          "type": "show_structure"
+        },
+        {
+          "id": "legacy_1",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "legacy_2",
+          "type": "show_extra_structure",
+          "structure": "ponderer:fan_group",
+          "rotation": 270.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        },
+        {
+          "id": "legacy_3",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "legacy_4",
+          "type": "create_item_entity",
+          "pos": [
+            1.5,
+            2.0,
+            2.5
+          ],
+          "motion": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "count": 16,
+          "item": "minecraft:raw_iron"
+        },
+        {
+          "id": "9858d335-0d71-49ee-997f-91777a4c3d1c",
+          "type": "spawn_particles",
+          "duration": 5,
+          "pos": [
+            1.5,
+            2.0,
+            2.5
+          ],
+          "motion": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "count": 1,
+          "particle": "minecraft:large_smoke",
+          "distribution": "box",
+          "spread": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "legacy_5",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "legacy_6_",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            1.5,
+            2.0,
+            2.5
+          ],
+          "motion": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "count": 1,
+          "particle": "minecraft:large_smoke",
+          "distribution": "box",
+          "spread": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "legacy_6",
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "同时被两台鼓风机加工"
+          },
+          "point": [
+            1.5,
+            2.0,
+            2.5
+          ],
+          "color": "green",
+          "placeNearTarget": true
+        },
+        {
+          "id": "legacy_9",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "7de52b82-1d95-4ed8-9519-3a691ff82ce0",
+          "type": "spawn_particles",
+          "duration": 5,
+          "pos": [
+            1.5,
+            2.0,
+            2.5
+          ],
+          "motion": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "count": 1,
+          "particle": "minecraft:large_smoke",
+          "distribution": "box",
+          "spread": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "26042416-0d90-4a44-9268-10a0f5e8101f",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "fd7efe5d-b7c0-4c76-9564-912ae85eb2b9",
+          "type": "spawn_particles",
+          "duration": 5,
+          "pos": [
+            1.5,
+            2.0,
+            2.5
+          ],
+          "motion": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "count": 1,
+          "particle": "minecraft:large_smoke",
+          "distribution": "box",
+          "spread": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "87e26eea-ec87-4f54-96ad-0c955976ee5f",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "ef968310-a3ad-448e-808d-9ea207d2ee19",
+          "type": "spawn_particles",
+          "duration": 5,
+          "pos": [
+            1.5,
+            2.0,
+            2.5
+          ],
+          "motion": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "count": 1,
+          "particle": "minecraft:large_smoke",
+          "distribution": "box",
+          "spread": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "37d267d4-947a-449c-ab6e-a7ba3aafbe28",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "39672619-57e1-4fa0-9e5c-beea5117844d",
+          "type": "spawn_particles",
+          "duration": 5,
+          "pos": [
+            1.5,
+            2.0,
+            2.5
+          ],
+          "motion": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "count": 1,
+          "particle": "minecraft:large_smoke",
+          "distribution": "box",
+          "spread": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "legacy_17",
+          "type": "clear_item_entities",
+          "item": "minecraft:raw_iron",
+          "fullScene": true
+        },
+        {
+          "id": "7cc2ac13-3c5d-4c0f-a3eb-d9557774ff4f",
+          "type": "create_item_entity",
+          "pos": [
+            1.5,
+            1.9,
+            2.5
+          ],
+          "motion": [
+            0.0,
+            -0.1,
+            0.0
+          ],
+          "count": 16,
+          "item": "minecraft:iron_ingot"
+        },
+        {
+          "id": "legacy_19",
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "id": "legacy_20",
+          "type": "text",
+          "duration": 20,
+          "text": {
+            "zh_cn": "实现倍速"
+          },
+          "point": [
+            1.5,
+            2.0,
+            2.5
+          ],
+          "color": "white",
+          "placeNearTarget": true
+        }
+      ]
+    }
+  ]
+}

@@ -9,7 +9,4 @@
 !/data/
 !/server_scripts/
 !/startup_scripts/
-!/output/
-/output/*
-!/output/existence/
-!/output/unknown_mechanism/
+/output/

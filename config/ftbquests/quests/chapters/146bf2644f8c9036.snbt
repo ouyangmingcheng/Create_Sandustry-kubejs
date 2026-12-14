@@ -1,0 +1,46 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "146bf2644f8c9036"
+	group: "2FC468F0CBA77171"
+	id: "146BF2644F8C9036"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["09C922FB85D1D56E"]
+			entity_vis_size: 1.0f
+			id: "1BC56B62EE04A47C"
+			tasks: [{
+				id: "6A4A0D8D3B4B5BB0"
+				item: { components: { "createdieselgenerators:mold_type": "csd:icon" }, count: 1, id: "createdieselgenerators:mold" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "09C922FB85D1D56E"
+			tasks: [{
+				id: "6C6954563F797F1D"
+				item: { count: 1, id: "jackseconomy:ten_dollar_bill" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0866D8F752FBD398"
+			tasks: [{
+				id: "4574889897B7C02A"
+				item: { count: 1, id: "csd:cursed_coin" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.5d
+		}
+	]
+}

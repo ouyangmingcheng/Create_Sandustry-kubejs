@@ -1,0 +1,180 @@
+{
+  "id": "ponderer:breeding_chest",
+  "items": [
+    "poopsky:breeding_chest"
+  ],
+  "title": {
+    "zh_cn": "蝇反应堆",
+    "en_us": "New Scene - breeding_chest"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "zh_cn": "如何加快效率"
+      },
+      "steps": [
+        {
+          "type": "show_structure"
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "show_extra_structure",
+          "structure": "ponderer:fly_stack",
+          "rotation": 180.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            1
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 20,
+          "entranceInterval": 1,
+          "replaceAir": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "单个繁育箱效率极低"
+          },
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "在附近周围放置粪便块可以加快效率"
+          },
+          "point": [
+            1.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "type": "replace_blocks",
+          "block": "poopsky:maggots_block",
+          "blockPos": [
+            1,
+            1,
+            1
+          ],
+          "blockPos2": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "蛆块能进一步增加效率"
+          },
+          "point": [
+            1.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "type": "show_extra_structure",
+          "structure": "ponderer:poop_block_mid",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "poopsky:poop_block",
+          "blockPos": [
+            1,
+            3,
+            1
+          ],
+          "blockPos2": [
+            3,
+            3,
+            3
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "建造“蝇反应堆”以提升效率！"
+          },
+          "point": [
+            1.0,
+            2.5,
+            2.5
+          ],
+          "color": "output",
+          "placeNearTarget": true
+        }
+      ]
+    }
+  ]
+}

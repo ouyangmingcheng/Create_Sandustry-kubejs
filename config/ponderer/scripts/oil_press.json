@@ -1,0 +1,875 @@
+{
+  "id": "ponderer:oil_press",
+  "items": [
+    "kaleidoscope_grilling:oil_press"
+  ],
+  "title": {
+    "en_us": "New Scene - oil_press",
+    "zh_cn": "榨油器"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [
+    "kaleidoscope_cookery:kitchen_blocks"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "zh_cn": "使用方法"
+      },
+      "steps": [
+        {
+          "type": "show_structure"
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "kaleidoscope_grilling:big_vat",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{Tank:{}}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": true,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "create:belt",
+          "blockProperties": {
+            "casing": "false",
+            "waterlogged": "false",
+            "part": "start",
+            "facing": "south",
+            "slope": "horizontal"
+          },
+          "blockPos": [
+            2,
+            0,
+            2
+          ],
+          "nbt": "{Casing:\"NONE\",Controller:[I;20,0,-7],Covered:0b,Index:0,Inventory:{Items:[],PositiveOrder:1b},IsController:1b,Length:3,ScrollValue:32,Speed:32.0f}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 0
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "create:belt",
+          "blockProperties": {
+            "casing": "false",
+            "waterlogged": "false",
+            "part": "middle",
+            "facing": "south",
+            "slope": "horizontal"
+          },
+          "blockPos": [
+            2,
+            0,
+            3
+          ],
+          "nbt": "{Casing:\"NONE\",Controller:[I;20,0,-7],Covered:0b,Index:1,IsController:0b,Length:3,ScrollValue:32,Speed:32.0f}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 0
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "create:belt",
+          "blockProperties": {
+            "casing": "false",
+            "waterlogged": "false",
+            "part": "end",
+            "facing": "south",
+            "slope": "horizontal"
+          },
+          "blockPos": [
+            2,
+            0,
+            4
+          ],
+          "nbt": "{Casing:\"NONE\",Controller:[I;20,0,-7],Covered:0b,Index:0,Inventory:{Items:[],PositiveOrder:1b},IsController:1b,Length:3,ScrollValue:32,Speed:32.0f}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 0
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "kaleidoscope_grilling:oil_press",
+          "blockProperties": {
+            "cake_count": "0",
+            "facing": "south",
+            "press_stage": "0"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:0,CompletionDelay:0,Progress:0,Residue:0,WaitingForContainer:0b}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "在榨油器附近放置大缸（半径4格）"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "type": "destroy_block",
+          "blockPos": [
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "create:fluid_tank",
+          "blockProperties": {
+            "shape": "window",
+            "top": "false",
+            "bottom": "true"
+          },
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,SimVents:0,Supply:0.0f,Update:1b,Whistles:0},Height:2,LastKnownPos:[I;-4,0,-7],Luminosity:0,Owner:[I;1308012694,1115375632,-1078765919,-867126108],Size:1,TankContent:{},Window:1b}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 0
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "create:fluid_tank",
+          "blockProperties": {
+            "shape": "window",
+            "top": "true",
+            "bottom": "false"
+          },
+          "blockPos": [
+            0,
+            2,
+            2
+          ],
+          "nbt": "{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,SimVents:0,Supply:0.0f,Update:0b,Whistles:0},Controller:[I;-4,0,-7],LastKnownPos:[I;-4,1,-7],Luminosity:0,Owner:[I;1308012694,1115375632,-1078765919,-867126108]}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 0
+        },
+        {
+          "type": "text",
+          "duration": 20,
+          "text": {
+            "zh_cn": "或者流体储罐"
+          },
+          "point": [
+            0.0,
+            2.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "type": "text",
+          "duration": 20,
+          "text": {
+            "zh_cn": "放入油饼"
+          },
+          "point": [
+            2.0,
+            2.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 30
+        },
+        {
+          "type": "show_controls",
+          "duration": 3,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "kaleidoscope_grilling:oil_cake"
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "1",
+            "facing": "south",
+            "press_stage": "0"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:1,CompletionDelay:0,Progress:0,Residue:0,WaitingForContainer:0b}"
+        },
+        {
+          "type": "show_controls",
+          "duration": 3,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "kaleidoscope_grilling:oil_cake"
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "2",
+            "facing": "south",
+            "press_stage": "0"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:1,CompletionDelay:0,Progress:0,Residue:0,WaitingForContainer:0b}"
+        },
+        {
+          "type": "show_controls",
+          "duration": 3,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "kaleidoscope_grilling:oil_cake"
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "3",
+            "facing": "south",
+            "press_stage": "0"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:1,CompletionDelay:0,Progress:0,Residue:0,WaitingForContainer:0b}"
+        },
+        {
+          "type": "show_controls",
+          "duration": 3,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "kaleidoscope_grilling:oil_cake"
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "4",
+            "facing": "south",
+            "press_stage": "0"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:1,CompletionDelay:0,Progress:0,Residue:0,WaitingForContainer:0b}"
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 10,
+          "text": {
+            "zh_cn": "开砸！"
+          },
+          "point": [
+            2.0,
+            2.5,
+            2.5
+          ],
+          "color": "red",
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "show_controls",
+          "duration": 3,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "minecraft:cobblestone"
+        },
+        {
+          "type": "idle",
+          "duration": 12
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "4",
+            "facing": "south",
+            "press_stage": "1"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:4,CompletionDelay:0,Progress:1,Residue:0,WaitingForContainer:0b}"
+        },
+        {
+          "type": "show_controls",
+          "duration": 3,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "minecraft:anvil"
+        },
+        {
+          "type": "idle",
+          "duration": 12
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "4",
+            "facing": "south",
+            "press_stage": "2"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:4,CompletionDelay:0,Progress:6,Residue:0,WaitingForContainer:0b}"
+        },
+        {
+          "type": "show_controls",
+          "duration": 3,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "minecraft:anvil"
+        },
+        {
+          "type": "idle",
+          "duration": 12
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "4",
+            "facing": "south",
+            "press_stage": "3"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:4,CompletionDelay:0,Progress:10,Residue:0,WaitingForContainer:0b}"
+        },
+        {
+          "type": "show_controls",
+          "duration": 3,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "minecraft:anvil"
+        },
+        {
+          "type": "idle",
+          "duration": 12
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "4",
+            "facing": "south",
+            "press_stage": "4"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:4,CompletionDelay:0,Progress:14,Residue:0,WaitingForContainer:0b}"
+        },
+        {
+          "type": "show_controls",
+          "duration": 3,
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "minecraft:anvil"
+        },
+        {
+          "type": "idle",
+          "duration": 12
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "0",
+            "facing": "south",
+            "press_stage": "0"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:0,CompletionDelay:0,Progress:0,Residue:0,WaitingForContainer:0b}"
+        },
+        {
+          "type": "idle",
+          "duration": 2
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "casing": "false",
+            "waterlogged": "false",
+            "part": "start",
+            "facing": "south",
+            "slope": "horizontal"
+          },
+          "blockPos": [
+            2,
+            0,
+            2
+          ],
+          "nbt": "{Casing:\"NONE\",Controller:[I;20,0,-7],Covered:0b,Index:0,Inventory:{Items:[{Angle:117,InDirection:1,InSegment:0,Item:{count:4,id:\"kaleidoscope_grilling:oil_residue\"},Offset:-0.058333334f,Pos:0.4375f,PrevOffset:-0.058333334f,PrevPos:0.4375f}],PositiveOrder:1b},IsController:1b,Length:3,ScrollValue:0,Speed:32.0f}"
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "油渣会自动进入下方（空一格）传送带上"
+          },
+          "point": [
+            2.5,
+            1.0,
+            2.5
+          ],
+          "color": "output",
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "榨出的油会因神秘的量子纠缠存入储罐"
+          },
+          "point": [
+            0.0,
+            2.5,
+            2.5
+          ],
+          "color": "output",
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 60,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "create:mechanical_press",
+          "blockProperties": {
+            "facing": "east"
+          },
+          "blockPos": [
+            2,
+            4,
+            2
+          ],
+          "nbt": "{ConnectedToExtraKinetics:0b,Finished:1b,Mode:0,NeedsUpdate:0b,Network:{AddedStress:8.0f,Capacity:1179648.0f,Id:-3298534911998L,Size:2,Stress:576.0f},Owner:[I;1308012694,1115375632,-1078765919,-867126108],Running:0b,Source:[I;-13,2,-7],Speed:-72.0f,Ticks:246,TracksCreated:0}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "结合机械动力实现自动化"
+          },
+          "point": [
+            2.0,
+            4.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "shape": "window",
+            "top": "false",
+            "bottom": "true"
+          },
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,SimVents:0,Supply:0.0f,Update:1b,Whistles:0},Height:2,LastKnownPos:[I;-4,0,-7],Luminosity:3,Owner:[I;1308012694,1115375632,-1078765919,-867126108],Size:1,TankContent:{Fluid:{amount:8000,id:\"kaleidoscope_grilling:canola_oil\"}},Window:1b}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "create:belt",
+          "blockProperties": {
+            "casing": "false",
+            "waterlogged": "false",
+            "part": "end",
+            "facing": "west",
+            "slope": "horizontal"
+          },
+          "blockPos": [
+            0,
+            1,
+            1
+          ],
+          "nbt": "{Casing:\"NONE\",Controller:[I;-4,0,-6],Covered:0b,Index:1,IsController:0b,Length:2,ScrollValue:-32,Speed:0.0f}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 0
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "create:belt",
+          "blockProperties": {
+            "casing": "false",
+            "waterlogged": "false",
+            "part": "start",
+            "facing": "west",
+            "slope": "horizontal"
+          },
+          "blockPos": [
+            1,
+            1,
+            1
+          ],
+          "nbt": "{Casing:\"NONE\",Controller:[I;-4,0,-6],Covered:0b,Index:0,Inventory:{Items:[],PositiveOrder:0b},IsController:1b,Length:2,ScrollValue:-32,Speed:0.0f}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 0
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "create:depot",
+          "blockProperties": {
+            "waterlogged": "false"
+          },
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "nbt": "{OutputBuffer:{Items:[],Size:8}}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        },
+        {
+          "type": "set_block",
+          "direction": "down",
+          "block": "create:brass_belt_funnel",
+          "blockProperties": {
+            "waterlogged": "false",
+            "powered": "false",
+            "shape": "pulling",
+            "cb_attachment_surface": "down",
+            "facing": "north"
+          },
+          "blockPos": [
+            2,
+            2,
+            1
+          ],
+          "nbt": "{Filter:{},FilterAmount:64,TransferCooldown:0,UpTo:1b}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "smartDisplay": false,
+          "entranceAnimation": "down",
+          "entranceDuration": 20,
+          "entranceInterval": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "casing": "false",
+            "waterlogged": "false",
+            "part": "start",
+            "facing": "east",
+            "slope": "horizontal"
+          },
+          "blockPos": [
+            0,
+            1,
+            1
+          ],
+          "nbt": "{Casing:\"NONE\",Controller:[I;-4,0,-6],Covered:0b,Index:1,Inventory:{Items:[{Angle:110,InDirection:1,InSegment:0,Item:{count:4,id:\"kaleidoscope_grilling:oil_cake\"},Offset:-0.06481481f,Pos:0.5625f,PrevOffset:-0.06481481f,PrevPos:0.5625f}],PositiveOrder:0b},IsController:1b,Length:2,ScrollValue:0,Speed:-32.0f}"
+        },
+        {
+          "type": "idle",
+          "duration": 19
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "casing": "false",
+            "waterlogged": "false",
+            "part": "start",
+            "facing": "east",
+            "slope": "horizontal"
+          },
+          "blockPos": [
+            0,
+            1,
+            1
+          ],
+          "nbt": "{Casing:\"NONE\",Controller:[I;-4,0,-6],Covered:0b,Index:1,Inventory:{Items:[],PositiveOrder:0b},IsController:1b,Length:2,ScrollValue:0,Speed:-32.0f}"
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "waterlogged": "false"
+          },
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "nbt": "{HeldItem:{Angle:342,InDirection:2,InSegment:0,Item:{count:4,id:\"kaleidoscope_grilling:oil_cake\"},Offset:0.1425926f,Pos:0.49812075f,PrevOffset:0.1425926f,PrevPos:0.49812075f},OutputBuffer:{Items:[],Size:8}}"
+        },
+        {
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "type": "destroy_block",
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "destroyParticles": false
+        },
+        {
+          "type": "set_block",
+          "block": "create:depot",
+          "blockProperties": {
+            "waterlogged": "false"
+          },
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "nbt": "{OutputBuffer:{Items:[],Size:8}}",
+          "spawnParticles": false,
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "4",
+            "facing": "south",
+            "press_stage": "0"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:4,CompletionDelay:0,Progress:0,Residue:0,WaitingForContainer:0b}"
+        },
+        {
+          "type": "idle",
+          "duration": 2
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "east"
+          },
+          "blockPos": [
+            2,
+            4,
+            2
+          ],
+          "nbt": "{ConnectedToExtraKinetics:0b,Finished:1b,Mode:0,NeedsUpdate:0b,Network:{AddedStress:8.0f,Capacity:1179648.0f,Id:-3298534911998L,Size:2,Stress:576.0f},Owner:[I;1308012694,1115375632,-1078765919,-867126108],Running:1b,Source:[I;-13,2,-7],Speed:-72.0f,Ticks:9,TracksCreated:0}"
+        },
+        {
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "cake_count": "4",
+            "facing": "south",
+            "press_stage": "4"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "nbt": "{Cakes:4,CompletionDelay:4,Progress:16,Residue:0,WaitingForContainer:0b}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1214 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_controller",
+  "internalId": "ponderer:ae2_controller",
+  "exported": false,
+  "items": [
+    "ae2:controller"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 控制器",
+    "en_us": "Using the ME Controller"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:basic_l",
+    "ponderer:basic_xl",
+    "ponderer:ae2_controller_controller_power",
+    "ponderer:ae2_controller_controller_channels",
+    "ponderer:ae2_controller_controller_multiblock",
+    "ponderer:ae2_controller_controller_multiblock_02",
+    "ponderer:ae2_controller_controller_multiblock_03"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {
+    "ponderer:ae_components": {
+      "internalId": "ponderer:ae_components",
+      "title": {
+        "zh_cn": "AE原件",
+        "en_us": "AE Components"
+      },
+      "description": {
+        "zh_cn": "应用能源 2 的设备、线缆与存储元件的使用思索。",
+        "en_us": "Ponder tutorials for Applied Energistics 2 devices, cables, and storage cells."
+      },
+      "icon": "ae2:controller"
+    }
+  },
+  "editable": true,
+  "scenes": [
+    {
+      "id": "controller_power",
+      "title": {
+        "zh_cn": "给控制器供电",
+        "en_us": "Powering the controller"
+      },
+      "steps": [
+        {
+          "id": "controller_power_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "controller_power_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "controller_power_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_controller_controller_power",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "controller_power_05",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "controller_power_06",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "先把控制器接入 ME 网络 没供电时，它是暗的",
+            "en_us": "Connect the controller to the ME network Without power, it stays dark"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.05
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_power_07",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "controller_power_08",
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "把煤放进旁边的谐振仓，给网络供电",
+            "en_us": "Put coal in the adjacent Vibration Chamber to power the network"
+          },
+          "point": [
+            1.5,
+            1.5,
+            2.05
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_power_09",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "controller_power_10",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.5,
+            1.5,
+            2.05
+          ],
+          "direction": "up",
+          "item": "minecraft:coal"
+        },
+        {
+          "id": "controller_power_11",
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "id": "controller_power_12",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "active": "true"
+          },
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{burnTime:1600.0d,maxBurnTime:1600.0d,burnSpeed:25}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_power_13",
+          "type": "play_sound",
+          "pos": [
+            1.5,
+            1.5,
+            2.05
+          ],
+          "sound": "minecraft:item.firecharge.use",
+          "soundVolume": 0.45,
+          "source": "block"
+        },
+        {
+          "id": "controller_power_14",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "controller_power_15",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "block"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_power_16",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "controller_power_17",
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "控制器亮起并循环变色，说明网络已上线",
+            "en_us": "The controller lights up and cycles colors when the network is online"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.05
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_power_18",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "controller_power_19",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "每块控制器消耗 6 AE/t，也可以直接接收 FE",
+            "en_us": "Each controller block uses 6 AE/t and can also accept FE directly"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.05
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_power_20",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "controller_power_21",
+          "type": "text",
+          "duration": 35,
+          "text": {
+            "zh_cn": "空手右击控制器，打开网络详情",
+            "en_us": "Right-click the controller with an empty hand to open network details"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.05
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_power_22",
+          "type": "idle",
+          "duration": 45
+        },
+        {
+          "id": "controller_power_23",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.5,
+            2.05
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "controller_power_24",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "controller_power_25",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "controller_status_open",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:controller_networkstatus",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:controller",
+                  "properties": {
+                    "state": "online",
+                    "type": "block"
+                  },
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.05
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "controller_status_read_start",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "controller_status_rates",
+              "type": "text",
+              "duration": 45,
+              "text": {
+                "zh_cn": "这里能查看整个网络的耗电和能量输入速率",
+                "en_us": "Here you can check the energy usage and input rates for the whole network"
+              },
+              "point": [
+                -0.43,
+                -0.76
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "controller_status_rates_wait",
+              "type": "idle",
+              "duration": 55
+            }
+          ],
+          "panelCrop": [
+            0.07427083333333338,
+            0.6482681564245809,
+            0.9127083333333333,
+            0.21765363128491633
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.85
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.5,
+            2.05
+          ],
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "id": "controller_channels",
+      "title": {
+        "zh_cn": "每面 32 频道",
+        "en_us": "32 channels per face"
+      },
+      "steps": [
+        {
+          "id": "controller_channels_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic_l",
+          "scale": 0.75
+        },
+        {
+          "id": "controller_channels_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "controller_channels_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_controller_controller_channels",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "controller_channels_18",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "controller_channels_19",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "没有控制器时，整个网络最多给 8 台设备分配频道",
+            "en_us": "Without a controller, only eight devices can use channels across the whole network"
+          },
+          "point": [
+            1.5,
+            1.5,
+            3.06
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_channels_20",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "controller_channels_21",
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "控制器每个外露面最多给出 32 个频道",
+            "en_us": "Each exposed controller face can provide up to 32 channels"
+          },
+          "point": [
+            1.5,
+            2.0,
+            3.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_channels_22",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "controller_channels_23",
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "但这段普通智能线缆最多通过 8 个频道",
+            "en_us": "This regular smart cable can carry only eight channels"
+          },
+          "point": [
+            2.5,
+            1.5,
+            3.25
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_channels_24",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "controller_channels_25",
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "九台驱动器共用这条线，其中一台拿不到频道",
+            "en_us": "Nine drives share this cable, so one cannot get a channel"
+          },
+          "point": [
+            5.5,
+            2.5,
+            3.06
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_channels_26",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "controller_channels_27",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "换成致密智能线缆，干线就能通过最多 32 个频道",
+            "en_us": "Use dense smart cable so the trunk can carry up to 32 channels"
+          },
+          "point": [
+            2.5,
+            1.5,
+            3.25
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_channels_28",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "controller_channels_29",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.5,
+            3.25
+          ],
+          "direction": "up",
+          "item": "ae2:fluix_smart_dense_cable"
+        },
+        {
+          "id": "controller_channels_30",
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "id": "controller_channels_31",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_smart_dense_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:9,channelsEast:9,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_channels_32",
+          "type": "play_sound",
+          "pos": [
+            2.5,
+            1.5,
+            3.25
+          ],
+          "sound": "minecraft:block.metal.place",
+          "soundVolume": 0.55,
+          "source": "block"
+        },
+        {
+          "id": "controller_channels_33",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_smart_dense_cable\",visual:{connections:[\"west\",\"north\",\"south\",\"up\",\"east\"],channelsWest:9,channelsNorth:1,channelsSouth:1,channelsUp:1,channelsEast:6,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_channels_34",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            4,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_smart_dense_cable\",visual:{connections:[\"west\",\"north\",\"south\",\"up\",\"east\"],channelsWest:6,channelsNorth:1,channelsSouth:1,channelsUp:1,channelsEast:3,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_channels_35",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            5,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_smart_dense_cable\",visual:{connections:[\"west\",\"north\",\"south\",\"up\"],channelsWest:3,channelsNorth:1,channelsSouth:1,channelsUp:1,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_channels_36",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            5,
+            2,
+            3
+          ],
+          "nbt": "{visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_channels_37",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "controller_channels_38",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "线缆显示已用频道，九台驱动器现在都能上线",
+            "en_us": "The cable shows the channels in use All nine drives can now come online"
+          },
+          "point": [
+            2.5,
+            1.5,
+            3.25
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_channels_39",
+          "type": "idle",
+          "duration": 55
+        }
+      ]
+    },
+    {
+      "id": "controller_multiblock",
+      "title": {
+        "zh_cn": "多方块与红灯排查",
+        "en_us": "Building a multiblock and fixing conflicts"
+      },
+      "steps": [
+        {
+          "id": "controller_multiblock_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic_xl",
+          "scale": 0.68
+        },
+        {
+          "id": "controller_multiblock_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "controller_multiblock_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_controller_controller_multiblock",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            3,
+            1,
+            4
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "controller_multiblock_07",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "controller_multiblock_08",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "同一网络只能有一组控制器 用线缆连两组，都会亮红灯",
+            "en_us": "A network can have only one controller assembly Two linked by cable turn red"
+          },
+          "point": [
+            4.5,
+            1.55,
+            4.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_multiblock_09",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "controller_multiblock_10",
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "把中间也换成控制器，让三块直接相邻",
+            "en_us": "Replace the middle cable with a controller so all three blocks touch"
+          },
+          "point": [
+            4.5,
+            1.55,
+            4.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_multiblock_11",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "controller_multiblock_12",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            4.5,
+            1.55,
+            4.5
+          ],
+          "direction": "up",
+          "item": "ae2:controller"
+        },
+        {
+          "id": "controller_multiblock_13",
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "id": "controller_multiblock_14",
+          "type": "set_block",
+          "direction": "down",
+          "block": "ae2:controller",
+          "blockProperties": {
+            "state": "online",
+            "type": "column_x"
+          },
+          "blockPos": [
+            4,
+            1,
+            4
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "controller_multiblock_15",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "block"
+          },
+          "blockPos": [
+            3,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_16",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "block"
+          },
+          "blockPos": [
+            5,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_17",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "controller_multiblock_18",
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "直接接起来是一组多方块，现在能正常上线",
+            "en_us": "Blocks touching directly form one multiblock It can now come online"
+          },
+          "point": [
+            4.5,
+            2.0,
+            4.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_multiblock_19",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "controller_multiblock_20",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_controller_controller_multiblock_02",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            4,
+            1,
+            3
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "controller_multiblock_22",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "conflicted",
+            "type": "block"
+          },
+          "blockPos": [
+            3,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_23",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "conflicted",
+            "type": "inside_b"
+          },
+          "blockPos": [
+            4,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_24",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "conflicted",
+            "type": "block"
+          },
+          "blockPos": [
+            5,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_25",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "controller_multiblock_26",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "同一块不能在两个轴上都前后夹着控制器 这种十字会冲突",
+            "en_us": "A block cannot have controller neighbors on both sides of two axes This cross conflicts"
+          },
+          "point": [
+            4.5,
+            2.0,
+            4.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_multiblock_27",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "controller_multiblock_28",
+          "type": "destroy_block",
+          "blockPos": [
+            4,
+            1,
+            5
+          ],
+          "destroyParticles": true
+        },
+        {
+          "id": "controller_multiblock_29",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "block"
+          },
+          "blockPos": [
+            4,
+            1,
+            3
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_30",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "block"
+          },
+          "blockPos": [
+            3,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_31",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "column_x"
+          },
+          "blockPos": [
+            4,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_32",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "block"
+          },
+          "blockPos": [
+            5,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_33",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "controller_multiblock_34",
+          "type": "text",
+          "duration": 40,
+          "text": {
+            "zh_cn": "拆掉一个对侧块，留下的 T 形可以工作",
+            "en_us": "Remove one of the opposite blocks and the remaining T shape works"
+          },
+          "point": [
+            4.5,
+            2.0,
+            4.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_multiblock_35",
+          "type": "idle",
+          "duration": 50
+        },
+        {
+          "id": "controller_multiblock_36",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_controller_controller_multiblock_03",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            4
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "controller_multiblock_40",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "column_x"
+          },
+          "blockPos": [
+            3,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_41",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "column_x"
+          },
+          "blockPos": [
+            5,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_42",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "controller_multiblock_43",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "整组控制器必须放进 7×7×7 的范围 这里正好长 7 格",
+            "en_us": "The entire assembly must fit inside 7×7×7 This row is exactly seven blocks long"
+          },
+          "point": [
+            7.45,
+            2.0,
+            4.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_multiblock_44",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "controller_multiblock_45",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            8.5,
+            1.55,
+            4.5
+          ],
+          "direction": "up",
+          "item": "ae2:controller"
+        },
+        {
+          "id": "controller_multiblock_46",
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "id": "controller_multiblock_47",
+          "type": "set_block",
+          "direction": "down",
+          "block": "ae2:controller",
+          "blockProperties": {
+            "state": "conflicted",
+            "type": "block"
+          },
+          "blockPos": [
+            8,
+            1,
+            4
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "controller_multiblock_48",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "conflicted",
+            "type": "column_x"
+          },
+          "blockPos": [
+            2,
+            1,
+            4
+          ],
+          "blockPos2": [
+            7,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_49",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "conflicted",
+            "type": "block"
+          },
+          "blockPos": [
+            1,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_50",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "conflicted",
+            "type": "block"
+          },
+          "blockPos": [
+            4,
+            1,
+            3
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_51",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "controller_multiblock_52",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "再加到第 8 格就会冲突 缩回 7 格即可恢复",
+            "en_us": "An eighth block makes the assembly conflict Shorten it to seven to restore it"
+          },
+          "point": [
+            8.5,
+            2.0,
+            4.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "controller_multiblock_53",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "controller_multiblock_54",
+          "type": "destroy_block",
+          "blockPos": [
+            8,
+            1,
+            4
+          ],
+          "destroyParticles": true
+        },
+        {
+          "id": "controller_multiblock_55",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "column_x"
+          },
+          "blockPos": [
+            2,
+            1,
+            4
+          ],
+          "blockPos2": [
+            6,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_56",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "block"
+          },
+          "blockPos": [
+            7,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_57",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "block"
+          },
+          "blockPos": [
+            1,
+            1,
+            4
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_58",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "state": "online",
+            "type": "block"
+          },
+          "blockPos": [
+            4,
+            1,
+            3
+          ],
+          "nbt": "{}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "controller_multiblock_59",
+          "type": "idle",
+          "duration": 25
+        }
+      ]
+    }
+  ]
+}

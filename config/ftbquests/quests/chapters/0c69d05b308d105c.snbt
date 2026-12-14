@@ -1,0 +1,207 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0c69d05b308d105c"
+	group: "6C3A8199AE5261EF"
+	icon: {
+		id: "create:creative_blaze_cake"
+	}
+	id: "0C69D05B308D105C"
+	images: [
+		{
+			height: 2.333333333333333d
+			id: "12608D3E3473A2EA"
+			image: "create:block/bogey/belt_scroll"
+			rotation: 90.0d
+			width: 1.1666666666666665d
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			height: 2.333333333333333d
+			id: "75E2E7D36C4D66C7"
+			image: "create:block/bogey/belt_scroll"
+			rotation: 90.0d
+			width: 1.1666666666666665d
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			height: 2.333333333333333d
+			id: "67BD880A2C41C143"
+			image: "create:block/bogey/belt_scroll"
+			rotation: 0.0d
+			width: 1.1666666666666665d
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			height: 2.333333333333333d
+			id: "57403C461B3A1261"
+			image: "create:block/bogey/belt_scroll"
+			rotation: 0.0d
+			width: 1.1666666666666665d
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.2d
+			id: "4A19B2BAFF690510"
+			image: "create:block/brass_casing"
+			order: -1
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.2d
+			id: "3E6953C0740F492D"
+			image: "create:block/brass_casing"
+			order: -1
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.2d
+			id: "0AB361041AB867CC"
+			image: "create:block/brass_casing"
+			order: -1
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.2d
+			id: "0E753ECC3B3F967A"
+			image: "create:block/brass_casing"
+			order: -1
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.2777777777777828d
+			id: "5BD9B20632C0CE53"
+			image: "createcraftedbeginning:amethyst_sound_suppressor_ripple"
+			order: 1
+			rotation: 0.0d
+			width: 1.2777777777777828d
+			x: -0.5d
+			y: 0.0d
+		}
+	]
+	order_index: 1
+	quest_links: [{
+		id: "26607D76B82A0CF5"
+		linked_quest: "0140E9181BCB2D2E"
+		x: -7.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "5B5BDE5BD5373F49"
+			shape: "none"
+			tasks: [{
+				id: "3541EDCDF9D25D59"
+				item: { count: 1, id: "csd:smouldering_flame" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "32E09747C95F20DE"
+			shape: "none"
+			tasks: [{
+				id: "20452CC6552A81E4"
+				item: { count: 1, id: "csd:kindled_flame" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1879334A1C506F31"
+			shape: "none"
+			tasks: [{
+				id: "0CCC2C13C7F00AA1"
+				item: { count: 1, id: "csd:seething_flame" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7C900BDA3F95FDAD"
+			shape: "none"
+			tasks: [{
+				id: "2D0CF652EA69815B"
+				item: { count: 1, id: "csd:fading_flame" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5B5BDE5BD5373F49"
+				"7C900BDA3F95FDAD"
+				"1879334A1C506F31"
+				"32E09747C95F20DE"
+				"041257F9977AA9B3"
+			]
+			entity_vis_size: 1.0f
+			id: "658471ED35DD7F16"
+			shape: "none"
+			tasks: [{
+				id: "534F4F0B178F6721"
+				item: { count: 1, id: "csd:eternal_flour" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["658471ED35DD7F16"]
+			entity_vis_size: 1.0f
+			id: "5773E40953C755A9"
+			shape: "placard_square"
+			size: 1.5d
+			tags: ["create"]
+			tasks: [{
+				id: "2EA4C10C16626308"
+				item: { count: 1, id: "create:creative_blaze_cake" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0140E9181BCB2D2E"]
+			entity_vis_size: 1.0f
+			id: "041257F9977AA9B3"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "020180524FD2060F"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+	]
+}

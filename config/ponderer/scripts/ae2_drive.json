@@ -1,0 +1,623 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_drive",
+  "internalId": "ponderer:ae2_drive",
+  "exported": false,
+  "items": [
+    "ae2:drive",
+    "ae2:item_storage_cell_1k",
+    "ae2:item_storage_cell_4k",
+    "ae2:item_storage_cell_16k",
+    "ae2:item_storage_cell_64k",
+    "ae2:item_storage_cell_256k"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 驱动器与物品存储元件",
+    "en_us": "Using the ME Drive and Item Storage Cells"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_drive_install_cell",
+    "ponderer:ae2_drive_capacity"
+  ],
+  "tags": [],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "install_cell",
+      "title": {
+        "zh_cn": "装入元件并存取物品",
+        "en_us": "Install a cell and use the terminal"
+      },
+      "steps": [
+        {
+          "id": "install_cell_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "install_cell_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "install_cell_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_drive_install_cell",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "install_cell_08",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "install_cell_09",
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "右击 ME 驱动器打开界面，给已经通电的网络装上存储元件",
+            "en_us": "Right-click the ME Drive to install storage in the powered network"
+          },
+          "point": [
+            1.5,
+            1.66,
+            2.02
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "install_cell_10",
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "id": "install_cell_11",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.5,
+            1.66,
+            2.02
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "install_cell_12",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "install_cell_13",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "drive_gui_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:drive",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:drive",
+                  "properties": {
+                    "facing": "north",
+                    "spin": "0"
+                  },
+                  "nbt": "{id:\"ae2:drive\",inv:{},visual:{online:1b}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.65,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "drive_gui_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "drive_gui_03",
+              "type": "text",
+              "duration": 70,
+              "text": {
+                "zh_cn": "上半部分的十个槽都可以装存储元件 先装一块 1k 物品存储元件",
+                "en_us": "All ten upper slots accept storage cells Start with one 1k Item Storage Cell"
+              },
+              "point": [
+                -0.1,
+                0.78
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "drive_gui_04",
+              "type": "idle",
+              "duration": 80
+            },
+            {
+              "id": "drive_gui_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.1,
+                0.78
+              ],
+              "direction": "up",
+              "item": "ae2:item_storage_cell_1k"
+            },
+            {
+              "id": "drive_gui_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "drive_gui_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": "ae2:item_storage_cell_1k"
+                }
+              ]
+            },
+            {
+              "id": "drive_gui_08",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelCrop": [
+            0.08914512434554975,
+            0.03,
+            0.8996547774869111,
+            0.4994174757281553
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            1.5,
+            1.6,
+            2.0
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "install_cell_14",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "install_cell_15",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "install_cell_16",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "install_cell_17",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "右击 ME 终端，就能使用刚装进驱动器的元件",
+            "en_us": "Right-click the ME Terminal to use the storage cell you just installed"
+          },
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "install_cell_18",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "install_cell_19",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "install_cell_20",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "install_cell_21",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "terminal_gui_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:item_terminal",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "waterlogged": "false",
+                    "light_level": "9"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:2,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "terminal_gui_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "terminal_gui_03",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "从背包拿起圆石，点终端上方的物品列表，就能存进网络",
+                "en_us": "Pick up cobblestone from your inventory and click the terminal list to store it"
+              },
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "terminal_gui_04",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "terminal_gui_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "direction": "up",
+              "item": "minecraft:cobblestone"
+            },
+            {
+              "id": "terminal_gui_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "terminal_gui_07",
+              "type": "set_interface_slots",
+              "ghosts": [
+                {
+                  "index": 41,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:cobblestone"
+                  }
+                }
+              ],
+              "replace": true
+            },
+            {
+              "id": "terminal_gui_08",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "terminal_gui_09",
+              "type": "text",
+              "duration": 60,
+              "text": {
+                "zh_cn": "光标为空时，左击列表中的圆石，就能把它取出来",
+                "en_us": "With an empty cursor, left-click the cobblestone in the list to take it out"
+              },
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "terminal_gui_10",
+              "type": "idle",
+              "duration": 70
+            },
+            {
+              "id": "terminal_gui_11",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "direction": "up",
+              "action": "left"
+            },
+            {
+              "id": "terminal_gui_12",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "terminal_gui_13",
+              "type": "set_interface_slots",
+              "ghosts": [],
+              "replace": true
+            },
+            {
+              "id": "terminal_gui_14",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelCrop": [
+            0.0,
+            0.03,
+            1.0,
+            0.33
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.5,
+            2.0
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "install_cell_22",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "install_cell_23",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "物品保存在驱动器里的存储元件中 接在同一网络的终端都能访问它",
+            "en_us": "The items live in the drive’s storage cell Terminals on the same network can access them"
+          },
+          "point": [
+            1.5,
+            1.66,
+            2.02
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "install_cell_24",
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    },
+    {
+      "id": "capacity",
+      "title": {
+        "zh_cn": "读懂存储元件的指示灯",
+        "en_us": "Read the storage cell LEDs"
+      },
+      "steps": [
+        {
+          "id": "capacity_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "capacity_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "capacity_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_drive_capacity",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "capacity_08",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "capacity_09",
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "§a绿灯§r是空盘 存入物品后，指示灯会变成§9蓝色§r",
+            "en_us": "§aGreen§r means the cell is empty Its light turns §9blue§r when it holds items"
+          },
+          "point": [
+            1.32,
+            1.78,
+            2.01
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "capacity_10",
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "id": "capacity_11",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":1L}]}},item1:{id:\"ae2:item_storage_cell_4k\",count:1}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"},cell1:{id:\"ae2:item_storage_cell_4k\",state:\"empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "capacity_12",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "capacity_13",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "1k 和 4k 都最多存 63 种物品 4k 的字节更多，能存更多数量",
+            "en_us": "Both the 1k and 4k cells hold up to 63 types The 4k cell has more bytes, so it can hold more items"
+          },
+          "point": [
+            1.68,
+            1.78,
+            2.01
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "capacity_14",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "capacity_15",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:oak_sapling\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:redstone_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:mud\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:podzol\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:raw_iron_block\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:acacia_planks\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:birch_sapling\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:ancient_debris\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:lapis_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:polished_andesite\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:dark_oak_sapling\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:gold_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:deepslate_copper_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:nether_quartz_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:copper_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:andesite\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:oak_planks\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:sand\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:diamond_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:dirt\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:jungle_sapling\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:spruce_sapling\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:red_sand\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:warped_planks\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:jungle_planks\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:coarse_dirt\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:warped_nylium\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:coal_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:deepslate_diamond_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:mangrove_planks\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:deepslate_emerald_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:tuff\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:acacia_sapling\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:gravel\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:rooted_dirt\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:deepslate\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:stone\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:emerald_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:cobbled_deepslate\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:deepslate_iron_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:grass_block\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:calcite\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:bedrock\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:granite\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:deepslate_gold_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:deepslate_lapis_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:deepslate_coal_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:crimson_planks\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:diorite\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:polished_diorite\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:nether_gold_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:polished_granite\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:birch_planks\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:polished_deepslate\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:iron_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:spruce_planks\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:mangrove_propagule\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:deepslate_redstone_ore\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:crimson_nylium\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:dripstone_block\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:dark_oak_planks\",\"#\":1L},{\"#t\":\"ae2:i\",id:\"minecraft:coal_block\",\"#\":1L}]}},item1:{id:\"ae2:item_storage_cell_4k\",count:1}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"types_full\"},cell1:{id:\"ae2:item_storage_cell_4k\",state:\"empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "capacity_16",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "capacity_17",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "§6橙灯§r表示种类占满了 还有字节时，可以继续存已经有的东西",
+            "en_us": "§6Orange§r means all type slots are used Existing types can still be added while bytes remain"
+          },
+          "point": [
+            1.32,
+            1.78,
+            2.01
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "capacity_18",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "capacity_19",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":8128L}]}},item1:{id:\"ae2:item_storage_cell_4k\",count:1}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"full\"},cell1:{id:\"ae2:item_storage_cell_4k\",state:\"empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "capacity_20",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "capacity_21",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "§c红灯§r表示字节用完了 可以给驱动器再装一块盘，扩大存储",
+            "en_us": "§cRed§r means the bytes are full Add another cell to the drive to expand storage"
+          },
+          "point": [
+            1.32,
+            1.78,
+            2.01
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "capacity_22",
+          "type": "idle",
+          "duration": 75
+        }
+      ]
+    }
+  ]
+}

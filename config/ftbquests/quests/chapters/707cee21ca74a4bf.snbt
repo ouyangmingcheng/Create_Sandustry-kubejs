@@ -1,0 +1,378 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "707cee21ca74a4bf"
+	group: "5CCE5E3F311FA5B8"
+	icon: {
+		id: "poopsky:golden_poop"
+	}
+	id: "707CEE21CA74A4BF"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "0E458E5A8CCB6B5F"
+			tasks: [{
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					id: "minecraft:carved_pumpkin"
+				}
+				id: "3366C3E5F07B0A1F"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:carved_pumpkin"
+				type: "observation"
+			}]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0E458E5A8CCB6B5F"]
+			entity_vis_size: 1.0f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 1b
+				entity: "minecraft:blaze"
+				idle_mode: "USE_GLOBAL"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 1.0f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
+			id: "37192AC324A873A3"
+			tasks: [{
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					id: "minecraft:blaze_spawn_egg"
+				}
+				id: "6B171D86421F7D65"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:blaze"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0E458E5A8CCB6B5F"
+				"316E2897CDCA17EA"
+			]
+			entity_vis_size: 1.0f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 1b
+				entity: "minecraft:villager"
+				idle_mode: "USE_GLOBAL"
+				nbt: "{Age:-24000}"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 1.0f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
+			id: "6CBB8B147DDF06AB"
+			tasks: [{
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					components: {
+						"easy_villagers:villager": { }
+					}
+					id: "easy_villagers:villager"
+				}
+				id: "78DF3D560520B9CA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "'minecraft:villager'"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E458E5A8CCB6B5F"]
+			entity_vis_size: 1.0f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 1b
+				entity: "poopsky:fly"
+				idle_mode: "USE_GLOBAL"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 1.0f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
+			icon: {
+				components: {
+					"poopsky:fly_type": "normal"
+				}
+				id: "poopsky:fly"
+			}
+			id: "69BD66CE732CE56C"
+			tasks: [{
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					components: {
+						"poopsky:fly_type": "normal"
+					}
+					id: "poopsky:fly"
+				}
+				id: "79138B7BD83B294A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "poopsky:fly"
+				type: "observation"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["69BD66CE732CE56C"]
+			entity_vis_size: 1.0f
+			id: "223E7F218820E17B"
+			tasks: [{
+				id: "767448DDD7871292"
+				item: { count: 1, id: "poopsky:fly_barrel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			entity_vis_size: 1.0f
+			id: "30DB2484E7A75086"
+			tasks: [{
+				id: "189A0F2EB6AF17CB"
+				item: { count: 1, id: "poopsky:breeding_chest" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "461E93521864C5F7"
+			tasks: [{
+				id: "752F8A9D0057B93B"
+				item: { components: { "poopsky:fly_type": "green" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			entity_vis_size: 1.0f
+			id: "6ABAE7FCAA4279B4"
+			tasks: [{
+				id: "440EA489DB4F444E"
+				item: { components: { "poopsky:fly_type": "white" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "0351BEFBF656377D"
+			tasks: [{
+				id: "3151E2B36B3F381A"
+				item: { components: { "poopsky:fly_type": "red" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "05FEB33986EEED4B"
+			tasks: [{
+				id: "6792C7B132252BC6"
+				item: { components: { "poopsky:fly_type": "blue" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			entity_vis_size: 1.0f
+			id: "2278D1EADDDB9B67"
+			tasks: [{
+				id: "73B42CF556A386D5"
+				item: { components: { "poopsky:fly_type": "black" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["30DB2484E7A75086"]
+			entity_vis_size: 1.0f
+			id: "79D8343BCE7057A3"
+			tasks: [{
+				id: "1806C08444D1F233"
+				item: { components: { "poopsky:fly_type": "yellow" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["30DB2484E7A75086"]
+			entity_vis_size: 1.0f
+			id: "040916879410DCB9"
+			tasks: [{
+				id: "2351DD8D47E7B1FF"
+				item: { components: { "poopsky:fly_type": "orange" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["30DB2484E7A75086"]
+			entity_vis_size: 1.0f
+			id: "2D6F1923C18F4C40"
+			tasks: [{
+				id: "1E6721DF490047DF"
+				item: { components: { "poopsky:fly_type": "cyan" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["30DB2484E7A75086"]
+			entity_vis_size: 1.0f
+			id: "29CA66C6659E65F8"
+			tasks: [{
+				id: "703AC4C7EE6E1080"
+				item: { components: { "poopsky:fly_type": "purple" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"79D8343BCE7057A3"
+				"2D6F1923C18F4C40"
+				"040916879410DCB9"
+				"29CA66C6659E65F8"
+				"0351BEFBF656377D"
+				"05FEB33986EEED4B"
+				"461E93521864C5F7"
+			]
+			entity_vis_size: 1.0f
+			id: "7DD48BB123FD0B2D"
+			tasks: [{
+				id: "084F5D9F6F67DFDA"
+				item: { components: { "poopsky:toilet_type": "rainbow" }, count: 1, id: "poopsky:hard_toilet" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7DD48BB123FD0B2D"]
+			entity_vis_size: 1.0f
+			id: "279694D911C8DD44"
+			tasks: [{
+				id: "7AF0A9B73F300D6C"
+				item: { count: 1, id: "poopsky:golden_poop" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+	]
+}

@@ -1,0 +1,808 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_spatial_io",
+  "internalId": "ponderer:ae2_spatial_io",
+  "exported": false,
+  "items": [
+    "ae2:spatial_io_port",
+    "ae2:spatial_pylon",
+    "ae2:spatial_storage_cell_2",
+    "ae2:spatial_storage_cell_16",
+    "ae2:spatial_storage_cell_128"
+  ],
+  "title": {
+    "zh_cn": "使用空间存储",
+    "en_us": "Using Spatial Storage"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_spatial_io_swap_space"
+  ],
+  "tags": [],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "swap_space",
+      "title": {
+        "zh_cn": "收起一格空间再放回来",
+        "en_us": "Store a volume and bring it back"
+      },
+      "steps": [
+        {
+          "id": "swap_space_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "swap_space_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "swap_space_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_spatial_io_swap_space",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            0
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15,
+          "replaceAir": false
+        },
+        {
+          "id": "swap_space_15",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "swap_space_16",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "这里沿三个方向摆放空间塔，每段至少两格，全部接入同一 ME 网络",
+            "en_us": "In this layout, build a pylon line along each axis, at least two blocks long, and connect all three to one ME network"
+          },
+          "point": [
+            2.5,
+            2.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "swap_space_17",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "swap_space_18",
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "空间塔的外框向内缩一格就是交换范围，这个最小布局只包含中间这一格",
+            "en_us": "Inset the pylon bounding box by one block to get the swap volume This minimum layout encloses one block"
+          },
+          "point": [
+            1.5,
+            2.5,
+            1.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "swap_space_19",
+          "type": "idle",
+          "duration": 85
+        },
+        {
+          "id": "swap_space_20",
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "把空间 IO 端口接入同一个网络，预先储备足够 AE，端口会在触发时一次用掉所需能量",
+            "en_us": "Connect the Spatial IO Port to the same network and store enough AE for the energy cost of one pulse"
+          },
+          "point": [
+            3.5,
+            1.5,
+            1.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "swap_space_21",
+          "type": "idle",
+          "duration": 85
+        },
+        {
+          "id": "swap_space_22",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.5,
+            1.08
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "swap_space_23",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "swap_space_24",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "put_spatial_cell_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:spatialioport",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:spatial_io_port",
+                  "properties": {
+                    "facing": "north",
+                    "spin": "0",
+                    "powered": "true"
+                  },
+                  "nbt": "{id:\"ae2:spatial_io_port\",inv:{item0:{},item1:{}},lastRedstoneState:1,visual:{}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "put_spatial_cell_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "put_spatial_cell_03",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "把空的 2³ 空间存储元件放进左边的输入槽",
+                "en_us": "Put an empty 2³ Spatial Storage Cell in the input slot on the left"
+              },
+              "point": [
+                -0.32,
+                0.44
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "put_spatial_cell_04",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "put_spatial_cell_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.32,
+                0.44
+              ],
+              "direction": "up",
+              "item": "ae2:spatial_storage_cell_2"
+            },
+            {
+              "id": "put_spatial_cell_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "put_spatial_cell_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": "ae2:spatial_storage_cell_2"
+                }
+              ]
+            },
+            {
+              "id": "put_spatial_cell_08",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelCrop": [
+            0.09,
+            0.21345058626465654,
+            0.83,
+            0.12639865996649927
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            3.5,
+            1.5,
+            1.08
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "swap_space_25",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "swap_space_26",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0",
+            "powered": "true"
+          },
+          "blockPos": [
+            3,
+            1,
+            1
+          ],
+          "nbt": "{id:\"ae2:spatial_io_port\",inv:{item0:{id:\"ae2:spatial_storage_cell_2\",count:1},item1:{}},lastRedstoneState:1,visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "swap_space_27",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "swap_space_28",
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "按下按钮，给空间 IO 端口一个红石脉冲",
+            "en_us": "Press the button to send one redstone pulse to the Spatial IO Port"
+          },
+          "point": [
+            3.5,
+            2.12,
+            1.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "swap_space_29",
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "id": "swap_space_30",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            2.12,
+            1.5
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "swap_space_31",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "swap_space_32",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "face": "floor",
+            "facing": "south",
+            "powered": "true"
+          },
+          "blockPos": [
+            3,
+            2,
+            1
+          ],
+          "reDrawBlocks": true
+        },
+        {
+          "id": "swap_space_33",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0",
+            "powered": "true"
+          },
+          "blockPos": [
+            3,
+            1,
+            1
+          ],
+          "nbt": "{id:\"ae2:spatial_io_port\",inv:{item0:{},item1:{id:\"ae2:spatial_storage_cell_2\",count:1,components:{\"ae2:spatial_plot_info\":{id:1,size:[I;1,1,1]}}}},lastRedstoneState:0,visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "swap_space_34",
+          "type": "destroy_block",
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "destroyParticles": false
+        },
+        {
+          "id": "swap_space_35",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            1.5,
+            2.5,
+            1.5
+          ],
+          "count": 7,
+          "particle": "minecraft:portal",
+          "distribution": "point"
+        },
+        {
+          "id": "swap_space_36",
+          "type": "idle",
+          "duration": 30
+        },
+        {
+          "id": "swap_space_37",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "face": "floor",
+            "facing": "south",
+            "powered": "false"
+          },
+          "blockPos": [
+            3,
+            2,
+            1
+          ],
+          "reDrawBlocks": true
+        },
+        {
+          "id": "swap_space_38",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0",
+            "powered": "true"
+          },
+          "blockPos": [
+            3,
+            1,
+            1
+          ],
+          "nbt": "{id:\"ae2:spatial_io_port\",inv:{item0:{},item1:{id:\"ae2:spatial_storage_cell_2\",count:1,components:{\"ae2:spatial_plot_info\":{id:1,size:[I;1,1,1]}}}},lastRedstoneState:1,visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "swap_space_39",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "swap_space_40",
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "所在位置变成空气，金块移入空间存储维度，元件进入右边的输出槽",
+            "en_us": "The gold block moves to the spatial storage dimension, leaving air The cell goes to the output slot"
+          },
+          "point": [
+            1.5,
+            2.5,
+            1.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "swap_space_41",
+          "type": "idle",
+          "duration": 85
+        },
+        {
+          "id": "swap_space_42",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.5,
+            1.08
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "swap_space_43",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "swap_space_44",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "return_spatial_cell_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:spatialioport",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:spatial_io_port",
+                  "properties": {
+                    "facing": "north",
+                    "spin": "0",
+                    "powered": "true"
+                  },
+                  "nbt": "{id:\"ae2:spatial_io_port\",inv:{item0:{},item1:{id:\"ae2:spatial_storage_cell_2\",count:1,components:{\"ae2:spatial_plot_info\":{id:1,size:[I;1,1,1]}}}},lastRedstoneState:1,visual:{}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "return_spatial_cell_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "return_spatial_cell_03",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 1,
+                  "item": {
+                    "id": "ae2:spatial_storage_cell_2",
+                    "count": 1,
+                    "components": {
+                      "ae2:spatial_plot_info": {
+                        "id": 1,
+                        "size": [
+                          1,
+                          1,
+                          1
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "return_spatial_cell_04",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "return_spatial_cell_05",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "从右边取出这个元件，放回左边的输入槽",
+                "en_us": "Take the cell out of the output slot and put it back in the input slot"
+              },
+              "point": [
+                0.38,
+                0.44
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "return_spatial_cell_06",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "return_spatial_cell_07",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.38,
+                0.44
+              ],
+              "direction": "up",
+              "action": "left"
+            },
+            {
+              "id": "return_spatial_cell_08",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "return_spatial_cell_09",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 1,
+                  "item": null
+                }
+              ]
+            },
+            {
+              "id": "return_spatial_cell_10",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "return_spatial_cell_11",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.32,
+                0.44
+              ],
+              "direction": "up",
+              "item": "ae2:spatial_storage_cell_2"
+            },
+            {
+              "id": "return_spatial_cell_12",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "return_spatial_cell_13",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": {
+                    "id": "ae2:spatial_storage_cell_2",
+                    "count": 1,
+                    "components": {
+                      "ae2:spatial_plot_info": {
+                        "id": 1,
+                        "size": [
+                          1,
+                          1,
+                          1
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "return_spatial_cell_14",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelCrop": [
+            0.09,
+            0.19,
+            0.83,
+            0.18
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            3.5,
+            1.5,
+            1.08
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "swap_space_45",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "swap_space_46",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0",
+            "powered": "true"
+          },
+          "blockPos": [
+            3,
+            1,
+            1
+          ],
+          "nbt": "{id:\"ae2:spatial_io_port\",inv:{item0:{id:\"ae2:spatial_storage_cell_2\",count:1,components:{\"ae2:spatial_plot_info\":{id:1,size:[I;1,1,1]}}},item1:{}},lastRedstoneState:1,visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "swap_space_47",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "swap_space_48",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            2.12,
+            1.5
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "swap_space_49",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "swap_space_50",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "face": "floor",
+            "facing": "south",
+            "powered": "true"
+          },
+          "blockPos": [
+            3,
+            2,
+            1
+          ],
+          "reDrawBlocks": true
+        },
+        {
+          "id": "swap_space_51",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0",
+            "powered": "true"
+          },
+          "blockPos": [
+            3,
+            1,
+            1
+          ],
+          "nbt": "{id:\"ae2:spatial_io_port\",inv:{item0:{},item1:{id:\"ae2:spatial_storage_cell_2\",count:1,components:{\"ae2:spatial_plot_info\":{id:1,size:[I;1,1,1]}}}},lastRedstoneState:0,visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "swap_space_52",
+          "type": "set_block",
+          "block": "minecraft:gold_block",
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": true
+        },
+        {
+          "id": "swap_space_53",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            1.5,
+            2.5,
+            1.5
+          ],
+          "count": 7,
+          "particle": "minecraft:portal",
+          "distribution": "point"
+        },
+        {
+          "id": "swap_space_54",
+          "type": "idle",
+          "duration": 30
+        },
+        {
+          "id": "swap_space_55",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "face": "floor",
+            "facing": "south",
+            "powered": "false"
+          },
+          "blockPos": [
+            3,
+            2,
+            1
+          ],
+          "reDrawBlocks": true
+        },
+        {
+          "id": "swap_space_56",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "north",
+            "spin": "0",
+            "powered": "true"
+          },
+          "blockPos": [
+            3,
+            1,
+            1
+          ],
+          "nbt": "{id:\"ae2:spatial_io_port\",inv:{item0:{},item1:{id:\"ae2:spatial_storage_cell_2\",count:1,components:{\"ae2:spatial_plot_info\":{id:1,size:[I;1,1,1]}}}},lastRedstoneState:1,visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "swap_space_57",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "swap_space_58",
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "再按一次，金块回到原位 每次脉冲都会交换空间两边的内容",
+            "en_us": "On the next pulse the gold block returns Every operation swaps the contents of the two volumes"
+          },
+          "point": [
+            1.5,
+            2.5,
+            1.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "swap_space_59",
+          "type": "idle",
+          "duration": 85
+        },
+        {
+          "id": "swap_space_60",
+          "type": "text",
+          "duration": 95,
+          "text": {
+            "zh_cn": "元件首次使用后会固定长宽高，之后要在尺寸完全相同的空间使用，范围内的实体也会被一起带走",
+            "en_us": "A cell keeps its exact dimensions after first use Later swaps need the same dimensions and carry entities in the volume too"
+          },
+          "point": [
+            3.5,
+            1.5,
+            1.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "swap_space_61",
+          "type": "idle",
+          "duration": 105
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,892 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "35fb1c9ad4a42e2d"
+	group: "4243E9FACDE3B91E"
+	icon: {
+		id: "create:sand_paper"
+	}
+	id: "35FB1C9AD4A42E2D"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "486D698E7183B6E8"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "54CBAF9594406561"
+					stage: "奇特的淘金"
+					team_reward: true
+					type: "gamestage"
+				}
+				{
+					id: "563FA24F3E360194"
+					item: {
+						count: 1
+						id: "minecraft:wooden_shovel"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "2BF444C7F9EFCFFE"
+				item: { count: 1, id: "minecraft:sand" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["756E1240987253E5"]
+			entity_vis_size: 1.0f
+			id: "4D8E527FE8057AA4"
+			rewards: [
+				{
+					id: "7F05980B6B958E0C"
+					item: {
+						count: 1
+						id: "minecraft:wooden_shovel"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					id: "130B9D58345E37E1"
+					stage: "钱钱！"
+					team_reward: true
+					type: "gamestage"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				count: 10L
+				id: "66248EA037735372"
+				item: { count: 1, id: "minecraft:gold_nugget" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["486D698E7183B6E8"]
+			entity_vis_size: 1.0f
+			id: "756E1240987253E5"
+			rewards: [
+				{
+					count: 4
+					id: "0B220E6CA6986E7D"
+					item: {
+						count: 1
+						id: "minecraft:gold_nugget"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					id: "2B35CC7C2D45C655"
+					stage: "解锁更多砂纸"
+					type: "gamestage"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				count: 2L
+				id: "16E15242F81EA0D1"
+				item: { count: 1, id: "create:sand_paper" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "28546979B1BC9FC8"
+			rewards: [
+				{
+					id: "724250785E98FBE9"
+					item: {
+						count: 1
+						id: "jackseconomy:basic_wallet"
+					}
+					type: "item"
+				}
+				{
+					id: "27042E1270FF808C"
+					item: {
+						count: 1
+						id: "jackseconomy:admin_shop"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				biome: "minecraft:desert"
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:block/chiseled_sandstone"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1DF756E320B6EB15"
+				type: "biome"
+			}]
+			x: -5.25d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5C55B2B51697F18A"
+			invisible: true
+			rewards: [{
+				id: "2ADDE5489ED57C14"
+				item: {
+					count: 1
+					id: "jackseconomy:nickel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "2C6D2008E1235F52"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 1
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "21B9F46F6A150834"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "6BC286209B8BB555"
+				ignore_reward_blocking: true
+				stage: "发现可疑的沙子"
+				team_reward: true
+				type: "gamestage"
+			}]
+			size: 1.6875d
+			tags: ["create"]
+			tasks: [{
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					id: "minecraft:suspicious_sand"
+				}
+				id: "557843475FA3C12C"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:suspicious_sand"
+				type: "observation"
+			}]
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["41EC33DF367F8CB6"]
+			entity_vis_size: 1.0f
+			id: "1ABD9D082B507AE1"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "72A1298F63DDA0AD"
+					ignore_reward_blocking: true
+					stage: "序章"
+					team_reward: true
+					type: "gamestage"
+				}
+				{
+					id: "66D72E6547BA7BFB"
+					item: {
+						components: {
+							"minecraft:custom_data": {
+								Amount0: 8000
+								Fluid0: "minecraft:lava"
+							}
+						}
+						count: 1
+						id: "create_sa:small_fueling_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "39D27AE96366B8E1"
+					item: {
+						components: {
+							"minecraft:custom_data": {
+								Amount0: 16000
+								Fluid0: "minecraft:lava"
+							}
+						}
+						count: 1
+						id: "create_sa:andesite_jetpack_chestplate"
+					}
+					type: "item"
+				}
+			]
+			shape: "placard_square"
+			size: 2.0d
+			tags: ["create"]
+			tasks: [{
+				icon: {
+					id: "minecraft:sand"
+				}
+				id: "6BFEC13F238BB45A"
+				stat: "createsandustry:sand_mined"
+				type: "stat"
+				value: 1000
+			}]
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D8E527FE8057AA4"]
+			entity_vis_size: 1.0f
+			id: "3A07DFF379A7B647"
+			rewards: [{
+				auto: "invisible"
+				id: "2773544A9DA436B3"
+				ignore_reward_blocking: true
+				stage: "取钱"
+				team_reward: true
+				type: "gamestage"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "4036F2F31CFECB54"
+				item: { count: 1, id: "jackseconomy:penny" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3A07DFF379A7B647"]
+			entity_vis_size: 1.0f
+			id: "73727DCE28028D7E"
+			size: 1.5d
+			tasks: [{
+				id: "2279E98FE7449C3F"
+				item: { components: { "minecraft:enchantments": { levels: { "minecraft:fortune": 1 } }, "minecraft:repair_cost": 1 }, count: 1, id: "minecraft:stone_shovel" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["73727DCE28028D7E"]
+			entity_vis_size: 1.0f
+			id: "541AC680BDDB2923"
+			rewards: [{
+				auto: "invisible"
+				id: "66AF3A1F446C6AF6"
+				ignore_reward_blocking: true
+				stage: "沙团"
+				team_reward: true
+				type: "gamestage"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "17AE36D0C7785FEF"
+				item: { count: 1, id: "createsandustry:sand_ball" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["541AC680BDDB2923"]
+			entity_vis_size: 1.0f
+			id: "1182849BC35785D9"
+			invisible: true
+			size: 1.5d
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "createsandustry:textures/gui/sprites/hud/heart/sand_full.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1D0443A116855A7E"
+				recipe_focus: { components: { "minecraft:potion_contents": { potion: "minecraft:water" } }, count: 1, id: "minecraft:potion" }
+				type: "custom"
+			}]
+			x: 8.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["541AC680BDDB2923"]
+			entity_vis_size: 1.0f
+			id: "1ABBF3009E12BD20"
+			size: 1.5d
+			tasks: [{
+				id: "79BBD30C93BD5532"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"1ABBF3009E12BD20"
+				"541AC680BDDB2923"
+			]
+			entity_vis_size: 1.0f
+			id: "41EC33DF367F8CB6"
+			size: 1.5d
+			tasks: [{
+				id: "2EEDD44967FE18E9"
+				item: { count: 1, id: "csd:golden_sandpaper" }
+				type: "item"
+			}]
+			x: 12.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "094C694CBA553E2E"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "7FE79757177922A1"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:seeds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "2B5F0DFC8BED26FE"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "0B92CA1CD82E1C1A"
+					ignore_reward_blocking: true
+					stage: "垂钓纹样陶片"
+					team_reward: true
+					type: "gamestage"
+				}
+				{
+					id: "7CBA0963C2D3C048"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:luck_of_the_sea": 3
+									"minecraft:lure": 3
+								}
+							}
+						}
+						count: 1
+						id: "minecraft:fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "2771CCDB395AE68C"
+				item: { count: 1, id: "minecraft:angler_pottery_sherd" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "3F8C6D2405842CCF"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "1C3B15B95D528790"
+					ignore_reward_blocking: true
+					stage: "弓箭纹样陶片"
+					team_reward: true
+					type: "gamestage"
+				}
+				{
+					id: "59D1FEC302C5BDB9"
+					item: {
+						count: 1
+						id: "minecraft:bow"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "462E01E725D124E6"
+				item: { count: 1, id: "minecraft:archer_pottery_sherd" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "455567D3AAC59A9A"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "02C43C06CD369580"
+					ignore_reward_blocking: true
+					stage: "举臂纹样陶片"
+					team_reward: true
+					type: "gamestage"
+				}
+				{
+					id: "764E09368F5BDE47"
+					item: {
+						count: 1
+						id: "horrrs_pvz:sun"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "29C756590F4B6916"
+				item: { count: 1, id: "minecraft:arms_up_pottery_sherd" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "61DC3781569F006D"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "3D6446DEACA0AD61"
+				item: { count: 1, id: "minecraft:blade_pottery_sherd" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "70E7E2AC979102BB"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "2406F96D9A2754AB"
+					ignore_reward_blocking: true
+					stage: "佳酿纹样陶片"
+					team_reward: true
+					type: "gamestage"
+				}
+				{
+					id: "6F420E281C3143DC"
+					item: {
+						count: 1
+						id: "kaleidoscope_tavern:barrel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "5BD34E0DC94F8B95"
+				item: { count: 1, id: "minecraft:brewer_pottery_sherd" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "54EA5C8AA5608D3F"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "39B1B09121C4BEE2"
+				item: { count: 1, id: "minecraft:burn_pottery_sherd" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "4F30575B6CF75A17"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "5F3BE4E9678B4349"
+				item: { count: 1, id: "minecraft:danger_pottery_sherd" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "23572A5B66110279"
+			invisible: true
+			rewards: [{
+				id: "20A1B623F0DBD46B"
+				item: {
+					count: 1
+					id: "minecraft:heart_of_the_sea"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "654BED31CEFCE111"
+				item: { count: 1, id: "minecraft:explorer_pottery_sherd" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "58D0789AD0EB0852"
+			invisible: true
+			rewards: [{
+				id: "6E542EADDD09B450"
+				item: {
+					components: {
+						"touhou_little_maid:recipe_id": "spawn_box"
+					}
+					count: 1
+					id: "touhou_little_maid:entity_placeholder"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0A7184CE9C4218A6"
+				item: { count: 1, id: "minecraft:friend_pottery_sherd" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "29599A6451ABFBAE"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "43EE3C92E52262ED"
+				item: { count: 1, id: "minecraft:heart_pottery_sherd" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "10B7229270723BB0"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "17D1E3A744C5889C"
+				item: { count: 1, id: "minecraft:heartbreak_pottery_sherd" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "24FD9960C5EBACF1"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "0CF8D597ED750891"
+				item: { count: 1, id: "minecraft:howl_pottery_sherd" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "00A5E178FA1B42BE"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "46F892FB91B2E651"
+				item: { count: 1, id: "minecraft:miner_pottery_sherd" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "136E0349E58B83F0"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "78F9918E912699EB"
+				item: { count: 1, id: "minecraft:mourner_pottery_sherd" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "66E5284BC578E1F7"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "2BA2057C83CDBB6A"
+				item: { count: 1, id: "minecraft:plenty_pottery_sherd" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "4A55C656F7ED6B67"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "556E7D27BE38A1C2"
+				item: { count: 1, id: "minecraft:prize_pottery_sherd" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "4F834B1A3661AEB9"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "1CBE18F134F13CBA"
+				item: { count: 1, id: "minecraft:sheaf_pottery_sherd" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "4FE470866C4A27D1"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "792856E88DB65404"
+				item: { count: 1, id: "minecraft:shelter_pottery_sherd" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "2A223E6279DE1EC2"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "6787A9823325FA66"
+				item: { count: 1, id: "minecraft:skull_pottery_sherd" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "1B938F97D3217F46"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "5E4BE71E40B2EB77"
+				item: { count: 1, id: "minecraft:snort_pottery_sherd" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "0126F1EBEC9ABED7"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "528B01B90C327B67"
+				item: { count: 1, id: "minecraft:flower_pot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "3A29109257450493"
+			invisible: true
+			rewards: [
+				{
+					id: "5D78002BB70EE957"
+					item: {
+						count: 1
+						id: "create:mechanical_mixer"
+					}
+					type: "item"
+				}
+				{
+					id: "0CD2F6B312100716"
+					item: {
+						count: 1
+						id: "create:basin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "27E6C3B0F7D66A21"
+				item: { count: 1, id: "minecraft:dead_bush" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "59C09BF89E4943AF"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "2FAFC06530C2FE53"
+				item: { count: 1, id: "minecraft:wayfinder_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "4DC2247A9A8C4A61"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "7A6A77DFD706BDAA"
+				item: { count: 1, id: "minecraft:raiser_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "318AD2090E94C47E"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "600BADF9DB50A16C"
+				item: { count: 1, id: "minecraft:shaper_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "73E3A0AC9C818225"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "335AFF481ED9DB59"
+				item: { count: 1, id: "minecraft:host_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "46A9584F4920F4F0"
+			invisible: true
+			tasks: [{
+				consume_items: false
+				id: "7D440D660B1776ED"
+				item: { count: 1, id: "minecraft:sniffer_egg" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["21B9F46F6A150834"]
+			entity_vis_size: 1.0f
+			id: "321A525AFD761FCC"
+			tasks: [{
+				id: "3FE35321140EECB8"
+				item: { count: 1, id: "minecraft:scrape_pottery_sherd" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+	]
+}

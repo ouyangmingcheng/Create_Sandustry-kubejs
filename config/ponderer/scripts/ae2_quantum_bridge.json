@@ -1,0 +1,636 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_quantum_bridge",
+  "internalId": "ponderer:ae2_quantum_bridge",
+  "exported": false,
+  "items": [
+    "ae2:quantum_ring",
+    "ae2:quantum_link",
+    "ae2:quantum_entangled_singularity"
+  ],
+  "title": {
+    "zh_cn": "搭建量子网络桥",
+    "en_us": "Building a Quantum Network Bridge"
+  },
+  "structures": [
+    "ponderer:basic_xl",
+    "ponderer:ae2_quantum_bridge_link_networks"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "link_networks",
+      "title": {
+        "zh_cn": "让远端终端接入同一个 ME 网络",
+        "en_us": "Join a remote terminal to the same network"
+      },
+      "steps": [
+        {
+          "id": "link_networks_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic_xl"
+        },
+        {
+          "id": "link_networks_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "link_networks_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_quantum_bridge_link_networks",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "link_networks_26",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "link_networks_27",
+          "type": "text",
+          "duration": 80,
+          "text": {
+            "zh_cn": "在两端各搭一个 3×3 的量子桥，外圈用 8 个 ME 量子环，中间放 ME 量子链接仓",
+            "en_us": "Build a 3 by 3 bridge at each end Use eight ME Quantum Rings and a Quantum Link Chamber in the centre"
+          },
+          "point": [
+            2.5,
+            2.5,
+            2.12
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "link_networks_28",
+          "type": "idle",
+          "duration": 90
+        },
+        {
+          "id": "link_networks_29",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "ME 线缆接到外圈四条边的中点，本例左边接驱动器，右边接终端",
+            "en_us": "Connect ME cables to the middle of any side The drive is on the left and the terminal on the right"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.91
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "link_networks_30",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "link_networks_31",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            2.5,
+            2.12
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "link_networks_32",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "link_networks_33",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "first_singularity_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:qnb",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:quantum_link",
+                  "properties": {
+                    "formed": "true",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:quantum_ring\",inv:{item0:{}},visual:{}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "first_singularity_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "first_singularity_03",
+              "type": "text",
+              "duration": 70,
+              "text": {
+                "zh_cn": "打开左边的量子链接仓，把配对奇点中的一颗放进槽里",
+                "en_us": "Open the left Quantum Link Chamber and insert one singularity from a matched pair"
+              },
+              "point": [
+                0,
+                0.46
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "first_singularity_04",
+              "type": "idle",
+              "duration": 80
+            },
+            {
+              "id": "first_singularity_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0,
+                0.46
+              ],
+              "direction": "up",
+              "item": "ae2:quantum_entangled_singularity"
+            },
+            {
+              "id": "first_singularity_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "first_singularity_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": {
+                    "id": "ae2:quantum_entangled_singularity",
+                    "count": 1,
+                    "components": {
+                      "ae2:entangled_singularity_id": 168472969113100
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "first_singularity_08",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelCrop": [
+            0.23,
+            0.17,
+            0.54,
+            0.23
+          ],
+          "panelTransform": [
+            0,
+            0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            2.5,
+            2.12
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "link_networks_34",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "link_networks_35",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "blockProperties": {
+            "formed": "true",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:quantum_ring\",inv:{item0:{id:\"ae2:quantum_entangled_singularity\",count:1,components:{\"ae2:entangled_singularity_id\":168472969113100L}}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "link_networks_36",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            2.5,
+            2.5,
+            2.12
+          ],
+          "count": 7,
+          "particle": "minecraft:electric_spark",
+          "distribution": "point"
+        },
+        {
+          "id": "link_networks_37",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "link_networks_38",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            6.5,
+            2.5,
+            2.12
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "link_networks_39",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "link_networks_40",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "second_singularity_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:qnb",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:quantum_link",
+                  "properties": {
+                    "formed": "true",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:quantum_ring\",inv:{item0:{}},visual:{}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "second_singularity_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "second_singularity_03",
+              "type": "text",
+              "duration": 70,
+              "text": {
+                "zh_cn": "再把同一对奇点的另一颗放到远端链接仓，配对编号要相同",
+                "en_us": "Put the other singularity from the pair in the remote chamber The pair IDs must match"
+              },
+              "point": [
+                0,
+                0.46
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "second_singularity_04",
+              "type": "idle",
+              "duration": 80
+            },
+            {
+              "id": "second_singularity_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0,
+                0.46
+              ],
+              "direction": "up",
+              "item": "ae2:quantum_entangled_singularity"
+            },
+            {
+              "id": "second_singularity_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "second_singularity_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": {
+                    "id": "ae2:quantum_entangled_singularity",
+                    "count": 1,
+                    "components": {
+                      "ae2:entangled_singularity_id": 168472969113100
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "second_singularity_08",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelCrop": [
+            0.23,
+            0.17,
+            0.54,
+            0.23
+          ],
+          "panelTransform": [
+            0,
+            0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            6.5,
+            2.5,
+            2.12
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "link_networks_41",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "link_networks_42",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            6,
+            2,
+            2
+          ],
+          "blockProperties": {
+            "formed": "true",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:quantum_ring\",inv:{item0:{id:\"ae2:quantum_entangled_singularity\",count:1,components:{\"ae2:entangled_singularity_id\":168472969113100L}}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "link_networks_43",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            6.5,
+            2.5,
+            2.12
+          ],
+          "count": 7,
+          "particle": "minecraft:electric_spark",
+          "distribution": "point"
+        },
+        {
+          "id": "link_networks_44",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "link_networks_45",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            8,
+            1,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:blue_smart_cable\",visual:{connections:[\"up\"],powered:1b,missingChannel:0b,channelsUp:0}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "link_networks_46",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            8,
+            2,
+            2
+          ],
+          "blockProperties": {
+            "light_level": "9",
+            "waterlogged": "false"
+          },
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:blue_smart_cable\",visual:{connections:[\"west\",\"down\"],powered:1b,missingChannel:0b,channelsWest:1,channelsDown:1}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "link_networks_47",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "link_networks_48",
+          "type": "text",
+          "duration": 85,
+          "text": {
+            "zh_cn": "配对后，右边的远端终端上线，量子桥合计可传 32 个频道",
+            "en_us": "Once paired, the remote terminal comes online The bridge carries up to 32 channels total"
+          },
+          "point": [
+            8.5,
+            2.5,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "link_networks_49",
+          "type": "idle",
+          "duration": 95
+        },
+        {
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            8.5,
+            2.5,
+            2.08
+          ],
+          "direction": "up",
+          "action": "right",
+          "id": "link_networks_50"
+        },
+        {
+          "type": "idle",
+          "duration": 20,
+          "id": "link_networks_51"
+        },
+        {
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "remote_inventory_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:item_terminal",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "9",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:blue_smart_cable\",visual:{connections:[\"west\",\"down\"],powered:1b,missingChannel:0b,channelsWest:1,channelsDown:1}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "remote_inventory_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "remote_inventory_03",
+              "type": "set_interface_slots",
+              "ghosts": [
+                {
+                  "index": 41,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:cobblestone"
+                  }
+                }
+              ],
+              "replace": true
+            },
+            {
+              "id": "remote_inventory_04",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "remote_inventory_05",
+              "type": "text",
+              "duration": 60,
+              "text": {
+                "zh_cn": "打开远端终端，就能看到另一端驱动器里的圆石",
+                "en_us": "Open the remote terminal to see the cobblestone from the drive at the other end"
+              },
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "remote_inventory_06",
+              "type": "idle",
+              "duration": 70
+            }
+          ],
+          "panelCrop": [
+            0,
+            0.03,
+            0.94,
+            0.33
+          ],
+          "panelTransform": [
+            0,
+            0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            8.5,
+            2.5,
+            2.08
+          ],
+          "direction": "down",
+          "id": "link_networks_52"
+        },
+        {
+          "type": "idle",
+          "duration": 20,
+          "id": "link_networks_53"
+        },
+        {
+          "id": "link_networks_54",
+          "type": "text",
+          "duration": 85,
+          "text": {
+            "zh_cn": "两端可以在不同维度，连接期间都要保持区块加载，并为量子桥提供足够的 AE 能量",
+            "en_us": "The ends can be in different dimensions Keep both chunks loaded and supply enough AE power for the bridge"
+          },
+          "point": [
+            6.5,
+            2.5,
+            2.12
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "link_networks_55",
+          "type": "idle",
+          "duration": 95
+        }
+      ]
+    }
+  ]
+}

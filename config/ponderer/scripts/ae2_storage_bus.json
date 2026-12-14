@@ -1,0 +1,724 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_storage_bus",
+  "internalId": "ponderer:ae2_storage_bus",
+  "exported": false,
+  "items": [
+    "ae2:storage_bus"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 存储总线",
+    "en_us": "Using the ME Storage Bus"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_storage_bus_mount",
+    "ponderer:ae2_storage_bus_filter"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "mount",
+      "title": {
+        "zh_cn": "让终端直接访问木桶",
+        "en_us": "Access a barrel directly from the terminal"
+      },
+      "steps": [
+        {
+          "id": "mount_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "mount_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "mount_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_storage_bus_mount",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "mount_07",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "mount_08",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "把存储总线装到线缆贴木桶的一面 木桶会成为 ME 网络的存储",
+            "en_us": "Attach the Storage Bus to the cable face touching the barrel The barrel becomes part of ME storage"
+          },
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "mount_09",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "mount_10",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:storage_bus"
+        },
+        {
+          "id": "mount_11",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "mount_12",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],channelsWest:2,powered:1b,missingChannel:0b}},visual:{},east:{id:\"ae2:storage_bus\",visual:{powered:1b,missingChannel:0b},access:\"READ_WRITE\",filter_on_extract:\"YES\",fuzzy_mode:\"IGNORE_ALL\",priority:0,storage_filter:\"EXTRACTABLE_ONLY\",config:[]}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "mount_13",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "mount_14",
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "右击终端，可以像使用存储元件一样存取木桶里的东西",
+            "en_us": "Right-click the terminal to access the barrel just as you would a storage cell"
+          },
+          "point": [
+            1.5,
+            1.52,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "mount_15",
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "id": "mount_16",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.5,
+            1.52,
+            2.08
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "mount_17",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "mount_18",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "barrel_terminal_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:item_terminal",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  },
+                  "properties": {
+                    "light_level": "9",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"south\",\"east\"],channelsSouth:2,channelsEast:2,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\"}}"
+                }
+              }
+            },
+            {
+              "id": "barrel_terminal_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "barrel_terminal_03",
+              "type": "set_interface_slots",
+              "ghosts": [
+                {
+                  "index": 41,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:oak_planks"
+                  }
+                }
+              ],
+              "replace": true
+            },
+            {
+              "id": "barrel_terminal_04",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "barrel_terminal_05",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "木桶里的橡木木板现在能在终端上看到 左击就能从木桶取出",
+                "en_us": "The oak planks in the barrel are now visible here Left-click to take them from the barrel"
+              },
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "barrel_terminal_06",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "barrel_terminal_07",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "direction": "up",
+              "action": "left"
+            },
+            {
+              "id": "barrel_terminal_08",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "barrel_terminal_09",
+              "type": "set_interface_slots",
+              "ghosts": [],
+              "replace": true
+            },
+            {
+              "id": "barrel_terminal_10",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "barrel_terminal_11",
+              "type": "text",
+              "duration": 55,
+              "text": {
+                "zh_cn": "再从终端存一块圆石 这个网络会把它存进木桶",
+                "en_us": "Deposit cobblestone here This network will store it in the barrel"
+              },
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "barrel_terminal_12",
+              "type": "idle",
+              "duration": 65
+            },
+            {
+              "id": "barrel_terminal_13",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.85,
+                0.69
+              ],
+              "direction": "up",
+              "item": "minecraft:cobblestone"
+            },
+            {
+              "id": "barrel_terminal_14",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "barrel_terminal_15",
+              "type": "set_interface_slots",
+              "ghosts": [
+                {
+                  "index": 41,
+                  "ingredient": {
+                    "kind": "item",
+                    "id": "minecraft:cobblestone"
+                  }
+                }
+              ],
+              "replace": true
+            },
+            {
+              "id": "barrel_terminal_16",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelCrop": [
+            0.0,
+            0.03,
+            0.94,
+            0.33
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            1.5,
+            1.53,
+            2.1
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "mount_19",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "mount_20",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "up",
+            "open": "false"
+          },
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{id:\"minecraft:barrel\",Items:[{Slot:0b,id:\"minecraft:cobblestone\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "mount_21",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.98,
+            2.5
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "mount_22",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "mount_23",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "up",
+            "open": "true"
+          },
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{id:\"minecraft:barrel\",Items:[{Slot:0b,id:\"minecraft:cobblestone\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "mount_24",
+          "type": "play_sound",
+          "pos": [
+            3.5,
+            1.98,
+            2.5
+          ],
+          "sound": "minecraft:block.barrel.open",
+          "soundVolume": 0.55,
+          "source": "block"
+        },
+        {
+          "id": "mount_25",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "mount_26",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.98,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:cobblestone"
+        },
+        {
+          "id": "mount_27",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "mount_28",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "up",
+            "open": "false"
+          },
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{id:\"minecraft:barrel\",Items:[{Slot:0b,id:\"minecraft:cobblestone\",count:1}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "mount_29",
+          "type": "play_sound",
+          "pos": [
+            3.5,
+            1.98,
+            2.5
+          ],
+          "sound": "minecraft:block.barrel.close",
+          "soundVolume": 0.55,
+          "source": "block"
+        },
+        {
+          "id": "mount_30",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "mount_31",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "圆石仍存在木桶里 同一个容器既能就地打开，也能从终端访问",
+            "en_us": "The cobblestone lives in the barrel You can open it directly or access it from the terminal"
+          },
+          "point": [
+            3.5,
+            1.98,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "mount_32",
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    },
+    {
+      "id": "filter",
+      "title": {
+        "zh_cn": "给木桶设置存储过滤",
+        "en_us": "Filter what goes into the barrel"
+      },
+      "steps": [
+        {
+          "id": "filter_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "filter_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "filter_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_storage_bus_filter",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "filter_07",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "filter_08",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "右击存储总线，可以给这个木桶设置过滤",
+            "en_us": "Right-click the Storage Bus to filter what goes into this barrel"
+          },
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "filter_09",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "filter_10",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.92,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "filter_11",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "filter_12",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "barrel_bus_filter_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:storagebus",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "hit": {
+                    "face": "east",
+                    "point": [
+                      0.92,
+                      0.5,
+                      0.5
+                    ]
+                  },
+                  "properties": {
+                    "light_level": "0",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],channelsWest:2,powered:1b,missingChannel:0b}},visual:{},east:{id:\"ae2:storage_bus\",visual:{powered:1b,missingChannel:0b},access:\"READ_WRITE\",filter_on_extract:\"YES\",fuzzy_mode:\"IGNORE_ALL\",priority:0,storage_filter:\"EXTRACTABLE_ONLY\",config:[]}}"
+                }
+              }
+            },
+            {
+              "id": "barrel_bus_filter_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "barrel_bus_filter_03",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "在过滤槽放圆石样品，限定这个存储总线要接收的物品",
+                "en_us": "Set cobblestone as a filter sample to limit what this Storage Bus accepts"
+              },
+              "point": [
+                -0.82,
+                0.71
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "barrel_bus_filter_04",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "barrel_bus_filter_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.82,
+                0.71
+              ],
+              "direction": "up",
+              "item": "minecraft:cobblestone"
+            },
+            {
+              "id": "barrel_bus_filter_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "barrel_bus_filter_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 5,
+                  "item": "minecraft:cobblestone"
+                }
+              ]
+            },
+            {
+              "id": "barrel_bus_filter_08",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "barrel_bus_filter_09",
+              "type": "text",
+              "duration": 50,
+              "text": {
+                "zh_cn": "过滤槽保存的是规则，圆石样品本身不会被消耗",
+                "en_us": "The slot stores a filter rule The sample is kept"
+              },
+              "point": [
+                -0.82,
+                0.71
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "barrel_bus_filter_10",
+              "type": "idle",
+              "duration": 60
+            }
+          ],
+          "panelCrop": [
+            0.09859538612565445,
+            0.02,
+            0.6789373363874346,
+            0.22
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.7,
+            2.2
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "filter_13",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "filter_14",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "light_level": "0",
+            "waterlogged": "false"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\"],channelsWest:2,powered:1b,missingChannel:0b}},visual:{},east:{id:\"ae2:storage_bus\",visual:{powered:1b,missingChannel:0b},access:\"READ_WRITE\",filter_on_extract:\"YES\",fuzzy_mode:\"IGNORE_ALL\",priority:0,storage_filter:\"EXTRACTABLE_ONLY\",config:[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":0L}]}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "filter_15",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "filter_16",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "这只木桶现在只接收圆石 要存其他物品，可以为网络接入另一处存储",
+            "en_us": "This barrel now accepts cobblestone Add another storage device to hold other items"
+          },
+          "point": [
+            3.5,
+            1.98,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "filter_17",
+          "type": "idle",
+          "duration": 75
+        }
+      ]
+    }
+  ]
+}

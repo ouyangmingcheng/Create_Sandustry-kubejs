@@ -1,0 +1,757 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:wish_adoption_box",
+  "internalId": "ponderer:wish_adoption_box",
+  "exported": false,
+  "items": [
+    "laowu:wish_adoption_box"
+  ],
+  "title": {
+    "zh_cn": "使用心愿领养箱",
+    "en_us": "Using the Wish Adoption Box"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "read_offer",
+      "title": {
+        "zh_cn": "看懂交易与刷新",
+        "en_us": "Read and refresh an offer"
+      },
+      "steps": [
+        {
+          "id": "read_base",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "read_base_pause",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "read_place_box",
+          "type": "set_block",
+          "direction": "down",
+          "block": "laowu:wish_adoption_box",
+          "blockProperties": {
+            "facing": "north"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "read_box_pause",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "read_open_box",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.55,
+            2.06
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "read_open_box_hold",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "read_offer_panel",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "show_first_offer",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "laowu:wish_adoption_box",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "laowu:wish_adoption_box",
+                  "properties": {
+                    "facing": "north"
+                  },
+                  "nbt": "{id:\"laowu:wish_adoption_box\",CsdWishAdoptionLesson:1b,Locked:0b,Offer:{Version:2,Maximum:0b,Reward:\"laowu:cat_taunt_bell\",Conditions:[{Stat:\"health\",Min:-1,Max:70},{Stat:\"speed\",Min:30,Max:-1}]}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.55,
+                      0.06
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "first_offer_open",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "read_preview",
+              "type": "text",
+              "duration": 55,
+              "text": {
+                "zh_cn": "右上角是本次交易的奖励预览 这次可以换到铃铛",
+                "en_us": "The upper-right preview shows this offer’s reward, a Bell"
+              },
+              "point": [
+                0.41,
+                0.63
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "read_preview_read",
+              "type": "idle",
+              "duration": 65
+            },
+            {
+              "id": "read_now",
+              "type": "text",
+              "duration": 60,
+              "text": {
+                "zh_cn": "NOW 检查猫饼的当前基础属性 套装和饰品的加成不算",
+                "en_us": "NOW checks base stats before outfit and accessory bonuses"
+              },
+              "point": [
+                -0.4,
+                0.92
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "read_now_read",
+              "type": "idle",
+              "duration": 70
+            },
+            {
+              "id": "read_ranges",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "这次要求生命不超过 70、速度至少 30 两项都要满足",
+                "en_us": "This offer needs Health of at most 70 and Speed of at least 30"
+              },
+              "point": [
+                -0.35,
+                0.61
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "read_ranges_read",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "offer_first_pancake",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.6,
+                0.29
+              ],
+              "direction": "up",
+              "item": "laowu:cat_pancake"
+            },
+            {
+              "id": "offer_first_pancake_hold",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "place_first_pancake",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": {
+                    "id": "laowu:cat_pancake",
+                    "count": 1,
+                    "components": {
+                      "minecraft:custom_data": {
+                        "LaoWuCatVariant": "minecraft:red",
+                        "LaoWuCatTexture": "minecraft:textures/entity/cat/red.png",
+                        "LaoWuCatAttributes": {
+                          "Version": 3,
+                          "Current": {
+                            "attack": 41,
+                            "health": 46,
+                            "speed": 38,
+                            "stamina": 31,
+                            "intelligence": 42,
+                            "luck": 28
+                          },
+                          "Potential": {
+                            "attack": 72,
+                            "health": 75,
+                            "speed": 50,
+                            "stamina": 58,
+                            "intelligence": 62,
+                            "luck": 45
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "first_pancake_visible",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "explain_reroll",
+              "type": "text",
+              "duration": 75,
+              "text": {
+                "zh_cn": "用左侧格子提交猫饼 未锁定时，交易成功就会刷新条件和奖励",
+                "en_us": "Use a left slot to offer a pancake An unlocked offer rerolls after a successful trade"
+              },
+              "point": [
+                0.6,
+                0.39
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "explain_reroll_read",
+              "type": "idle",
+              "duration": 85
+            }
+          ],
+          "panelCrop": [
+            0.08,
+            0.0,
+            0.84,
+            0.58
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.92
+          ],
+          "panelBackground": false,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.55,
+            2.06
+          ],
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "id": "trade_for_golden_kimi",
+      "title": {
+        "zh_cn": "锁定交易并兑换",
+        "en_us": "Lock an offer and trade"
+      },
+      "steps": [
+        {
+          "id": "trade_base",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "trade_base_pause",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "trade_place_box",
+          "type": "set_block",
+          "direction": "down",
+          "block": "laowu:wish_adoption_box",
+          "blockProperties": {
+            "facing": "north"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "trade_box_pause",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "trade_open_box",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.55,
+            2.06
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "trade_open_box_hold",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "trade_offer_panel",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "show_golden_kimi_offer",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "laowu:wish_adoption_box",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "laowu:wish_adoption_box",
+                  "properties": {
+                    "facing": "north"
+                  },
+                  "nbt": "{id:\"laowu:wish_adoption_box\",CsdWishAdoptionLesson:1b,Locked:0b,Offer:{Version:2,Maximum:1b,Reward:\"laowu:cat_roly_poly\",Conditions:[{Stat:\"attack\",Min:65,Max:80},{Stat:\"health\",Min:-1,Max:80},{Stat:\"speed\",Min:35,Max:-1},{Stat:\"luck\",Min:30,Max:60}]}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.55,
+                      0.06
+                    ]
+                  }
+                },
+                "slots": [
+                  {
+                    "index": 9,
+                    "item": "laowu:cat_taunt_bell"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "golden_offer_open",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "see_last_reward",
+              "type": "text",
+              "duration": 55,
+              "text": {
+                "zh_cn": "右侧是上一单换到的铃铛",
+                "en_us": "The Bell on the right came from the previous trade"
+              },
+              "point": [
+                0.14,
+                0.25
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "see_last_reward_read",
+              "type": "idle",
+              "duration": 65
+            },
+            {
+              "id": "see_new_preview",
+              "type": "text",
+              "duration": 60,
+              "text": {
+                "zh_cn": "这次刷出的奖励是金基咪 先点锁扣，把这单留下来",
+                "en_us": "The new reward is Golden Kimi Use the padlock to keep this offer"
+              },
+              "point": [
+                0.41,
+                0.63
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "see_new_preview_read",
+              "type": "idle",
+              "duration": 70
+            },
+            {
+              "id": "click_offer_lock",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.6,
+                0.39
+              ],
+              "direction": "up",
+              "action": "left"
+            },
+            {
+              "id": "click_offer_lock_hold",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "lock_offer",
+              "type": "set_interface_data",
+              "data": [
+                {
+                  "id": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": "lock_visible",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "read_max",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "锁定后，交易成功也会保留这组条件 MAX 检查的是属性上限",
+                "en_us": "Locked trades keep their conditions MAX checks stat limits"
+              },
+              "point": [
+                -0.4,
+                0.92
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "read_max_read",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "read_luck_range",
+              "type": "text",
+              "duration": 60,
+              "text": {
+                "zh_cn": "这笔交易的四项条件都要满足 比如幸运上限须在 30 到 60 之间",
+                "en_us": "All four conditions must match Here the Luck limit must be between 30 and 60"
+              },
+              "point": [
+                -0.4,
+                0.5
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "read_luck_range_read",
+              "type": "idle",
+              "duration": 70
+            },
+            {
+              "id": "try_pancake",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.6,
+                0.29
+              ],
+              "direction": "up",
+              "item": "laowu:cat_pancake"
+            },
+            {
+              "id": "try_pancake_hold",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "place_pancake_over_limit",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": {
+                    "id": "laowu:cat_pancake",
+                    "count": 1,
+                    "components": {
+                      "minecraft:custom_data": {
+                        "LaoWuCatVariant": "minecraft:black",
+                        "LaoWuCatTexture": "minecraft:textures/entity/cat/black.png",
+                        "LaoWuCatAttributes": {
+                          "Version": 3,
+                          "Current": {
+                            "attack": 41,
+                            "health": 46,
+                            "speed": 38,
+                            "stamina": 31,
+                            "intelligence": 42,
+                            "luck": 28
+                          },
+                          "Potential": {
+                            "attack": 72,
+                            "health": 75,
+                            "speed": 50,
+                            "stamina": 58,
+                            "intelligence": 62,
+                            "luck": 65
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "over_limit_visible",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "explain_no_exchange",
+              "type": "text",
+              "duration": 70,
+              "text": {
+                "zh_cn": "这张猫饼的幸运上限是 65，超出范围 所以它仍留在左侧",
+                "en_us": "This pancake’s Luck limit is 65, so it stays in the input slot"
+              },
+              "point": [
+                -0.6,
+                0.29
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "explain_no_exchange_read",
+              "type": "idle",
+              "duration": 80
+            },
+            {
+              "id": "remove_unmatched_pancake",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.6,
+                0.29
+              ],
+              "direction": "up",
+              "action": "left"
+            },
+            {
+              "id": "remove_unmatched_pancake_hold",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "clear_unmatched_pancake",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": "minecraft:air"
+                }
+              ]
+            },
+            {
+              "id": "unmatched_removed",
+              "type": "idle",
+              "duration": 10
+            },
+            {
+              "id": "offer_matching_pancake",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.6,
+                0.29
+              ],
+              "direction": "up",
+              "item": "laowu:cat_pancake"
+            },
+            {
+              "id": "offer_matching_pancake_hold",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "place_matching_pancake",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": {
+                    "id": "laowu:cat_pancake",
+                    "count": 1,
+                    "components": {
+                      "minecraft:custom_data": {
+                        "LaoWuCatVariant": "minecraft:red",
+                        "LaoWuCatTexture": "minecraft:textures/entity/cat/red.png",
+                        "LaoWuCatAttributes": {
+                          "Version": 3,
+                          "Current": {
+                            "attack": 41,
+                            "health": 46,
+                            "speed": 38,
+                            "stamina": 31,
+                            "intelligence": 42,
+                            "luck": 28
+                          },
+                          "Potential": {
+                            "attack": 72,
+                            "health": 75,
+                            "speed": 50,
+                            "stamina": 58,
+                            "intelligence": 62,
+                            "luck": 45
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "matching_pancake_visible",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "finish_exchange",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 10,
+                  "item": "laowu:cat_roly_poly"
+                }
+              ]
+            },
+            {
+              "id": "exchange_visible",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "explain_exchange",
+              "type": "text",
+              "duration": 85,
+              "text": {
+                "zh_cn": "合格的猫饼和随身物品会一起被领养 从右侧拿走金基咪",
+                "en_us": "A matching pancake and its gear are adopted Pick up Golden Kimi on the right"
+              },
+              "point": [
+                0.36,
+                0.25
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "explain_exchange_read",
+              "type": "idle",
+              "duration": 95
+            },
+            {
+              "id": "take_golden_kimi",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.36,
+                0.25
+              ],
+              "direction": "up",
+              "action": "left",
+              "item": "laowu:cat_roly_poly"
+            },
+            {
+              "id": "take_golden_kimi_hold",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "take_golden_kimi_result",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 10,
+                  "item": "minecraft:air"
+                }
+              ]
+            },
+            {
+              "id": "golden_kimi_taken",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "show_offer_still_locked",
+              "type": "text",
+              "duration": 55,
+              "text": {
+                "zh_cn": "锁扣仍然闭合 下次还可以用同样的条件兑换",
+                "en_us": "The padlock stays closed The same offer is ready for another trade"
+              },
+              "point": [
+                0.6,
+                0.39
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "show_offer_still_locked_read",
+              "type": "idle",
+              "duration": 65
+            }
+          ],
+          "panelCrop": [
+            0.08,
+            0.0,
+            0.84,
+            0.58
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.92
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.55,
+            2.06
+          ],
+          "direction": "down"
+        }
+      ]
+    }
+  ]
+}

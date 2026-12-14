@@ -1,0 +1,60 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3bda0c697a7f86bf"
+	group: "487AB19CBDD8E633"
+	icon: {
+		id: "create:linked_controller"
+	}
+	id: "3BDA0C697A7F86BF"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "44A5232BD9DEE07A"
+			tasks: [{
+				id: "36CF5E738454A7B6"
+				item: { count: 1, id: "create:stockpile_switch" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4BB6982A6BB7A343"
+			tasks: [{
+				id: "34938E06969B9848"
+				item: { count: 1, id: "create:pulse_timer" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4BB6982A6BB7A343"]
+			entity_vis_size: 1.0f
+			id: "1EF458B8B038E50A"
+			tasks: [{
+				id: "1B830157F3FD452C"
+				item: { count: 1, id: "create_connected:sequenced_pulse_generator" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "74F0E2279F77B3F5"
+			tasks: [{
+				id: "3ACA525EBEFDF9FD"
+				item: { count: 1, id: "create:linked_controller" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+	]
+}

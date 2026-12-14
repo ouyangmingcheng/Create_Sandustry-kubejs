@@ -1,0 +1,98 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mc"
+	group: "487AB19CBDD8E633"
+	icon: {
+		id: "minecraft:grass_block"
+	}
+	id: "278FCBDA96E6B681"
+	images: [ ]
+	order_index: 0
+	quest_links: [
+		{
+			id: "0988AA124D5155C2"
+			linked_quest: "1ABBF3009E12BD20"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "780CCF0E539822AC"
+			linked_quest: "45C766F512EA21B3"
+			x: 3.5d
+			y: 0.0d
+		}
+	]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "3DD02C1D42442569"
+			tasks: [{
+				id: "379ABD031E0300B0"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:raw_iron"
+			}
+			id: "765AC30515AA7DFB"
+			tasks: [{
+				id: "26B74F2CF6DB8CD5"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4A1E2814FC1C0D4D"
+			tasks: [{
+				id: "5084CAE63E42224F"
+				item: { count: 1, id: "minecraft:blaze_powder" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "013B5B5F672E6692"
+			tasks: [{
+				id: "2A9A85D9CA24666F"
+				item: { count: 1, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "40D6BF5769A4BA4A"
+			tasks: [{
+				id: "714602C20E0391A0"
+				item: { count: 1, id: "minecraft:ender_eye" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:end_portal_frame"
+			}
+			id: "37EE0AB2450CBDEC"
+			tasks: [{
+				id: "501B1D5913A88C6A"
+				type: "checkmark"
+			}]
+			x: 11.5d
+			y: 0.0d
+		}
+	]
+}

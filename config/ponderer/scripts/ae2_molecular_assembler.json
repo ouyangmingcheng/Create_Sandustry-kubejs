@@ -1,0 +1,647 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_molecular_assembler",
+  "internalId": "ponderer:ae2_molecular_assembler",
+  "exported": false,
+  "items": [
+    "ae2:molecular_assembler"
+  ],
+  "title": {
+    "zh_cn": "使用分子装配室",
+    "en_us": "Using the Molecular Assembler"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_molecular_assembler_standalone",
+    "ponderer:ae2_molecular_assembler_from_provider"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "standalone",
+      "title": {
+        "zh_cn": "在装配室内使用实体样板",
+        "en_us": "Use a pattern inside the assembler"
+      },
+      "steps": [
+        {
+          "id": "standalone_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "standalone_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "standalone_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_molecular_assembler_standalone",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "standalone_06",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "standalone_07",
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "zh_cn": "给分子装配室供电，右击打开界面",
+            "en_us": "Power the Molecular Assembler and right-click to open it"
+          },
+          "point": [
+            2.5,
+            1.55,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "standalone_08",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "standalone_09",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.55,
+            2.08
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "standalone_10",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "standalone_11",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "standalone_ui_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:molecular_assembler",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:molecular_assembler",
+                  "properties": {
+                    "powered": "true"
+                  },
+                  "nbt": "{id:\"ae2:molecular_assembler\",inv:{},visual:{}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                },
+                "interaction": "view"
+              }
+            },
+            {
+              "id": "standalone_ui_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "standalone_ui_03",
+              "type": "text",
+              "duration": 60,
+              "text": {
+                "zh_cn": "单独使用装配室时，把合成样板放进右上槽",
+                "en_us": "For standalone use, put the crafting pattern in its upper-right slot"
+              },
+              "point": [
+                0.52,
+                0.76
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "standalone_ui_04",
+              "type": "idle",
+              "duration": 70
+            },
+            {
+              "id": "standalone_ui_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.52,
+                0.76
+              ],
+              "direction": "up",
+              "item": "ae2:crafting_pattern"
+            },
+            {
+              "id": "standalone_ui_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "standalone_ui_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 14,
+                  "item": {
+                    "id": "ae2:crafting_pattern",
+                    "count": 1,
+                    "components": {
+                      "ae2:encoded_crafting_pattern": {
+                        "inputs": [
+                          {
+                            "id": "minecraft:oak_planks",
+                            "count": 1
+                          },
+                          {},
+                          {},
+                          {
+                            "id": "minecraft:oak_planks",
+                            "count": 1
+                          },
+                          {},
+                          {},
+                          {},
+                          {},
+                          {}
+                        ],
+                        "result": {
+                          "id": "minecraft:stick",
+                          "count": 4
+                        },
+                        "recipeId": "minecraft:stick",
+                        "canSubstitute": false,
+                        "canSubstituteFluids": true
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "standalone_ui_08",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "standalone_ui_09",
+              "type": "text",
+              "duration": 60,
+              "text": {
+                "zh_cn": "按样板在九宫格竖着放两块橡木木板",
+                "en_us": "Follow the pattern and place two oak planks vertically"
+              },
+              "point": [
+                -0.58,
+                0.61
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "standalone_ui_10",
+              "type": "idle",
+              "duration": 70
+            },
+            {
+              "id": "standalone_ui_11",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.58,
+                0.61
+              ],
+              "direction": "up",
+              "item": "minecraft:oak_planks"
+            },
+            {
+              "id": "standalone_ui_12",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "standalone_ui_13",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 5,
+                  "item": "minecraft:oak_planks"
+                }
+              ]
+            },
+            {
+              "id": "standalone_ui_14",
+              "type": "idle",
+              "duration": 10
+            },
+            {
+              "id": "standalone_ui_15",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.58,
+                0.43
+              ],
+              "direction": "up",
+              "item": "minecraft:oak_planks"
+            },
+            {
+              "id": "standalone_ui_16",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "standalone_ui_17",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 8,
+                  "item": "minecraft:oak_planks"
+                }
+              ]
+            },
+            {
+              "id": "standalone_ui_18",
+              "type": "idle",
+              "duration": 25
+            },
+            {
+              "id": "standalone_ui_19",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 5,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 8,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 15,
+                  "item": {
+                    "id": "minecraft:stick",
+                    "count": 4
+                  }
+                }
+              ]
+            },
+            {
+              "id": "standalone_ui_20",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "standalone_ui_21",
+              "type": "text",
+              "duration": 55,
+              "text": {
+                "zh_cn": "做好的 4 根木棍会从这里输出",
+                "en_us": "The four completed sticks come out here"
+              },
+              "point": [
+                0.52,
+                0.43
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "standalone_ui_22",
+              "type": "idle",
+              "duration": 65
+            }
+          ],
+          "panelCrop": [
+            0.09047938481675381,
+            0.008224455611390236,
+            0.9055816426701571,
+            0.4785762144053602
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.71,
+            2.12
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "standalone_12",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "standalone_13",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:molecular_assembler\",inv:{\"item0\":{\"id\":\"minecraft:oak_planks\",\"count\":1},\"item3\":{\"id\":\"minecraft:oak_planks\",\"count\":1},\"item10\":{\"id\":\"ae2:crafting_pattern\",\"count\":1,\"components\":{\"ae2:encoded_crafting_pattern\":{\"inputs\":[{\"id\":\"minecraft:oak_planks\",\"count\":1},{},{},{\"id\":\"minecraft:oak_planks\",\"count\":1},{},{},{},{},{}],\"result\":{\"id\":\"minecraft:stick\",\"count\":4},\"recipeId\":\"minecraft:stick\",\"canSubstitute\":false,\"canSubstituteFluids\":true}}}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "standalone_14",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            2.5,
+            2.0,
+            2.47
+          ],
+          "count": 7,
+          "particle": "minecraft:electric_spark",
+          "distribution": "point"
+        },
+        {
+          "id": "standalone_15",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "standalone_16",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:molecular_assembler\",inv:{\"item10\":{\"id\":\"ae2:crafting_pattern\",\"count\":1,\"components\":{\"ae2:encoded_crafting_pattern\":{\"inputs\":[{\"id\":\"minecraft:oak_planks\",\"count\":1},{},{},{\"id\":\"minecraft:oak_planks\",\"count\":1},{},{},{},{},{}],\"result\":{\"id\":\"minecraft:stick\",\"count\":4},\"recipeId\":\"minecraft:stick\",\"canSubstitute\":false,\"canSubstituteFluids\":true}}}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "standalone_17",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "nbt": "{id:\"minecraft:barrel\",Items:[{Slot:0b,id:\"minecraft:stick\",count:4}]}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "standalone_18",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "standalone_19",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.98,
+            2.5
+          ],
+          "direction": "up",
+          "item": "minecraft:stick"
+        },
+        {
+          "id": "standalone_20",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "standalone_21",
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "旁边有空容器时，装配室会尝试把成品送进去",
+            "en_us": "The assembler can push its output into an adjacent container with space"
+          },
+          "point": [
+            3.5,
+            1.98,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "standalone_22",
+          "type": "idle",
+          "duration": 65
+        }
+      ]
+    },
+    {
+      "id": "from_provider",
+      "title": {
+        "zh_cn": "接收供应器发来的配方",
+        "en_us": "Receive a recipe from the provider"
+      },
+      "steps": [
+        {
+          "id": "from_provider_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "from_provider_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "from_provider_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_molecular_assembler_from_provider",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "from_provider_10",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "from_provider_11",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "自动合成时，让装配室紧贴已经装好样板的供应器",
+            "en_us": "For autocrafting, place the assembler against a provider holding the pattern"
+          },
+          "point": [
+            3.5,
+            1.55,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "from_provider_12",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "from_provider_13",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{\"id\":\"ae2:item_storage_cell_1k\",\"count\":1,\"components\":{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",\"id\":\"minecraft:oak_planks\",\"#\":6}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "from_provider_14",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.55,
+            2.08
+          ],
+          "direction": "up",
+          "item": "minecraft:oak_planks"
+        },
+        {
+          "id": "from_provider_15",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "from_provider_16",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            4,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:molecular_assembler\",inv:{\"item0\":{\"id\":\"minecraft:oak_planks\",\"count\":1},\"item3\":{\"id\":\"minecraft:oak_planks\",\"count\":1}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "from_provider_17",
+          "type": "spawn_particles",
+          "duration": 10,
+          "pos": [
+            4.5,
+            2.0,
+            2.47
+          ],
+          "count": 7,
+          "particle": "minecraft:electric_spark",
+          "distribution": "point"
+        },
+        {
+          "id": "from_provider_18",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "from_provider_19",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            4,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:molecular_assembler\",inv:{},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "from_provider_20",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            3.5,
+            1.72,
+            2.08
+          ],
+          "direction": "up",
+          "item": "minecraft:stick"
+        },
+        {
+          "id": "from_provider_21",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "from_provider_22",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{\"id\":\"ae2:item_storage_cell_1k\",\"count\":1,\"components\":{\"ae2:storage_cell_inv\":[{\"#t\":\"ae2:i\",\"id\":\"minecraft:oak_planks\",\"#\":6},{\"#t\":\"ae2:i\",\"id\":\"minecraft:stick\",\"#\":4}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"not_empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "from_provider_23",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "from_provider_24",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "装配室按照供应器发来的配方合成，再把成品送回去",
+            "en_us": "The assembler follows the recipe sent by the provider and returns the result"
+          },
+          "point": [
+            4.5,
+            1.55,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "from_provider_25",
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ]
+}

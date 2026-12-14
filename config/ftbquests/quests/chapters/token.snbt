@@ -1,0 +1,188 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "token"
+	group: "5CCE5E3F311FA5B8"
+	icon: {
+		id: "csd:seekdeep"
+	}
+	id: "2FEDF79A7B46C8FC"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"2D518B91E8733683"
+				"4C4D3FAFBF6F56AE"
+				"2C9A7FF2764ECC61"
+			]
+			entity_vis_size: 1.0f
+			id: "3A23D9C4DE54A384"
+			size: 1.5d
+			tasks: [{
+				count: 666L
+				id: "37E2BEABB7D18BE8"
+				item: { count: 1, id: "poopsky:token" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["735FB7A1B785105C"]
+			entity_vis_size: 1.0f
+			id: "4C4D3FAFBF6F56AE"
+			size: 1.5d
+			tasks: [{
+				id: "47BBF8196DA95A5C"
+				item: { count: 1, id: "create:integrated_circuit" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4F89CD813F81044E"]
+			entity_vis_size: 1.0f
+			id: "2D518B91E8733683"
+			size: 1.5d
+			tasks: [{
+				id: "00464DB846DA1A7C"
+				item: { count: 1, id: "fluidlogistics:potato_server" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1AD3EABEE0C9DBC7"]
+			entity_vis_size: 1.0f
+			id: "735FB7A1B785105C"
+			size: 1.5d
+			tasks: [{
+				id: "0F7DC39DC64FCD35"
+				item: { count: 1, id: "csd:amethyst_integrated_circuit" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["272D58CB63508CFC"]
+			entity_vis_size: 1.0f
+			id: "1AD3EABEE0C9DBC7"
+			size: 1.5d
+			tasks: [{
+				id: "25CAA65DF8597BB9"
+				item: { count: 1, id: "createcraftedbeginning:amethyst_crystal_sheet" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "272D58CB63508CFC"
+			size: 1.5d
+			tasks: [{
+				id: "03761EDDD7EE084C"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4802ACC09F11DA22"]
+			entity_vis_size: 1.0f
+			id: "4F89CD813F81044E"
+			size: 1.5d
+			tasks: [{
+				id: "45612C4C10BD8013"
+				item: { count: 1, id: "create:copper_casing" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4802ACC09F11DA22"
+			size: 1.5d
+			tasks: [{
+				id: "19D8A062AF704165"
+				item: { count: 1, id: "minecraft:potato" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4EF360F2145C2049"]
+			entity_vis_size: 1.0f
+			id: "2C9A7FF2764ECC61"
+			size: 1.5d
+			tasks: [{
+				id: "30907C78A7AC82B6"
+				item: { count: 1, id: "minecraft:powder_snow_bucket" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4EF360F2145C2049"
+			size: 1.5d
+			tasks: [{
+				id: "48F320B342E7D232"
+				item: { count: 1, id: "minecraft:snow_block" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3A23D9C4DE54A384"
+				"590179220DD22C82"
+				"167D1250CC5191D6"
+			]
+			entity_vis_size: 1.0f
+			id: "1A9BA09CF9E951A5"
+			size: 1.5d
+			tasks: [{
+				id: "6CA75CB068BCF027"
+				item: { count: 1, id: "csd:seekdeep" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "590179220DD22C82"
+			size: 1.5d
+			tasks: [{
+				id: "486031E9E8ABEF72"
+				item: { count: 1, id: "kaleidoscope_cookery:cooked_rice" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "167D1250CC5191D6"
+			size: 1.5d
+			tasks: [{
+				id: "20EC8E331E1E4977"
+				item: { count: 1, id: "create_biotech:asurine_alloy" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -3.5d
+		}
+	]
+}

@@ -1,0 +1,123 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1b27c44a2b4e1093"
+	group: "66A41F5A854CCE0C"
+	icon: {
+		id: "csd:golden_cat"
+	}
+	id: "1B27C44A2B4E1093"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["51937D25D15C2658"]
+			entity_vis_size: 1.0f
+			id: "6401675B559E1E28"
+			tasks: [{
+				id: "304A5DDEA4AB37CB"
+				item: { count: 1, id: "laowu:infiltration_tank" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6401675B559E1E28"]
+			entity_vis_size: 1.0f
+			id: "7CDBD79F9FE6A232"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6D9E081CB5CFE382"
+				item: { count: 1, id: "csd:golden_cat" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"58B709E76B8B7808"
+				"27A60C35F14C2161"
+			]
+			entity_vis_size: 1.0f
+			id: "51937D25D15C2658"
+			tasks: [{
+				id: "1B8D8F2D6A02CC75"
+				item: { count: 1, id: "laowu:cat_ingot" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "58B709E76B8B7808"
+			tasks: [{
+				id: "32FFD2979BA9249C"
+				item: { count: 1, id: "laowu:cat_fur" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"679BFBA6EB06B927"
+				"4FC91D497A664140"
+			]
+			entity_vis_size: 1.0f
+			id: "27A60C35F14C2161"
+			tasks: [{
+				id: "42F2133D08B923DF"
+				item: { count: 1, id: "laowu:hissing_gas_bucket" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4FC91D497A664140"
+			tasks: [
+				{
+					id: "4098570EC2C2DAE5"
+					item: { count: 1, id: "laowu:hissing_collector" }
+					type: "item"
+				}
+				{
+					id: "40B11BAD4C6FAA1A"
+					item: { count: 1, id: "laowu:cat_carrier" }
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["245F04572E3211D4"]
+			entity_vis_size: 1.0f
+			id: "679BFBA6EB06B927"
+			tasks: [{
+				id: "4711448CEADCD245"
+				item: { components: { "minecraft:custom_data": { LaoWuCatAttributes: { Current: { attack: 82, health: 30, intelligence: 8, luck: 18, speed: 6, stamina: 25 }, Potential: { attack: 82, health: 76, intelligence: 74, luck: 20, speed: 11, stamina: 73 }, Version: 3 }, LaoWuCatGenome: { Regions: { body_front: "minecraft:red", body_rear: "minecraft:red", ears: "minecraft:red", front_legs: "minecraft:red", head_primary: "minecraft:red", head_secondary: "minecraft:red", hind_legs: "minecraft:red", left_eye: "minecraft:red", muzzle: "minecraft:red", right_eye: "minecraft:red", tail: "minecraft:red" }, Version: 2 }, LaoWuCatTexture: "minecraft:textures/entity/cat/red.png", LaoWuCatTraits: { Traits: [ { Id: "laowu:tail_held_high", Level: 1 }, { Id: "laowu:air_raid_siren", Level: 1 } ], Version: 1 }, LaoWuCatVariant: "minecraft:red" } }, count: 1, id: "laowu:cat_pancake" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "245F04572E3211D4"
+			tasks: [{
+				id: "5FA14733B3B35A7C"
+				item: { count: 1, id: "create:cardboard_sword" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 0.0d
+		}
+	]
+}

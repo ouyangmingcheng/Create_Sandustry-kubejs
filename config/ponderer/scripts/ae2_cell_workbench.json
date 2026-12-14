@@ -1,0 +1,387 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_cell_workbench",
+  "internalId": "ponderer:ae2_cell_workbench",
+  "exported": false,
+  "items": [
+    "ae2:cell_workbench"
+  ],
+  "title": {
+    "zh_cn": "使用元件工作台",
+    "en_us": "Using the Cell Workbench"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_cell_workbench_partition"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "partition",
+      "title": {
+        "zh_cn": "给存储元件设置分区",
+        "en_us": "Partition a storage cell"
+      },
+      "steps": [
+        {
+          "id": "partition_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "partition_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "partition_03",
+          "type": "set_block",
+          "direction": "down",
+          "block": "ae2:cell_workbench",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "partition_04",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "partition_05",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "右击元件工作台，就可以给存储元件设置分区",
+            "en_us": "Right-click the Cell Workbench to set a storage cell’s partition"
+          },
+          "point": [
+            2.5,
+            1.68,
+            2.2
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "partition_06",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "partition_07",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.68,
+            2.2
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "partition_08",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "partition_09",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "partition_ui_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:cellworkbench",
+                "interaction": "view",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cell_workbench",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.08
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "partition_ui_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "partition_ui_03",
+              "type": "text",
+              "duration": 50,
+              "text": {
+                "zh_cn": "把物品存储元件放进右上角的槽",
+                "en_us": "Place an item storage cell in the upper-right slot"
+              },
+              "point": [
+                0.82,
+                0.87
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "partition_ui_04",
+              "type": "idle",
+              "duration": 60
+            },
+            {
+              "id": "partition_ui_05",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.82,
+                0.87
+              ],
+              "direction": "up",
+              "item": "ae2:item_storage_cell_1k"
+            },
+            {
+              "id": "partition_ui_06",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "partition_ui_07",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 0,
+                  "item": "ae2:item_storage_cell_1k"
+                }
+              ]
+            },
+            {
+              "id": "partition_ui_08",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "partition_ui_09",
+              "type": "text",
+              "duration": 65,
+              "text": {
+                "zh_cn": "在分区网格放上圆石样品 这个元件以后只接收圆石",
+                "en_us": "Set a cobblestone filter in the partition grid The cell will now accept cobblestone only"
+              },
+              "point": [
+                -0.2,
+                0.71
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "partition_ui_10",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "partition_ui_11",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.2,
+                0.71
+              ],
+              "direction": "up",
+              "item": "minecraft:cobblestone"
+            },
+            {
+              "id": "partition_ui_12",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "partition_ui_13",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 12,
+                  "item": "minecraft:cobblestone"
+                }
+              ]
+            },
+            {
+              "id": "partition_ui_14",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "partition_ui_15",
+              "type": "text",
+              "duration": 55,
+              "text": {
+                "zh_cn": "规则会保存在元件里 取出元件，再装回驱动器",
+                "en_us": "The cell remembers its settings Take it out and put it back in the drive"
+              },
+              "point": [
+                0.82,
+                0.87
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "partition_ui_16",
+              "type": "idle",
+              "duration": 65
+            },
+            {
+              "id": "partition_ui_17",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.82,
+                0.87
+              ],
+              "direction": "up",
+              "action": "left"
+            },
+            {
+              "id": "partition_ui_18",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "partition_ui_19",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 12,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 0,
+                  "item": "minecraft:air"
+                }
+              ]
+            },
+            {
+              "id": "partition_ui_20",
+              "type": "idle",
+              "duration": 20
+            }
+          ],
+          "panelCrop": [
+            0.10078779450261792,
+            0.010777338603425522,
+            0.8892122054973821,
+            0.6061396574440054
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.67,
+            2.1
+          ],
+          "direction": "down"
+        },
+        {
+          "id": "partition_10",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "partition_11",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_cell_workbench_partition",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            3
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "partition_14",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "partition_15",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            1.5,
+            1.56,
+            3.08
+          ],
+          "direction": "up",
+          "item": "ae2:item_storage_cell_1k"
+        },
+        {
+          "id": "partition_16",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "partition_17",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1,components:{\"ae2:storage_cell_config_inv\":[{\"#t\":\"ae2:i\",id:\"minecraft:cobblestone\",\"#\":1L}]}}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "partition_18",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "partition_19",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "如果这是全网唯一的存储，终端只能存入圆石 其他物品需要另一处存储",
+            "en_us": "If this cell is the only storage on the network, the terminal can store cobblestone only Other items need another storage device"
+          },
+          "point": [
+            2.5,
+            1.52,
+            3.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "partition_20",
+          "type": "idle",
+          "duration": 80
+        }
+      ]
+    }
+  ]
+}

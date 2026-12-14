@@ -1,0 +1,960 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_pattern_encoding_terminal",
+  "internalId": "ponderer:ae2_pattern_encoding_terminal",
+  "exported": false,
+  "items": [
+    "ae2:pattern_encoding_terminal"
+  ],
+  "title": {
+    "zh_cn": "使用 ME 样板编码终端",
+    "en_us": "Using the ME Pattern Encoding Terminal"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:ae2_pattern_encoding_terminal_install_terminal",
+    "ponderer:ae2_pattern_encoding_terminal_encode_processing"
+  ],
+  "tags": [
+    "ponderer:ae_components"
+  ],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "install_terminal",
+      "title": {
+        "zh_cn": "把终端接入 ME 网络",
+        "en_us": "Connecting the terminal"
+      },
+      "steps": [
+        {
+          "id": "install_terminal_01",
+          "type": "show_structure"
+        },
+        {
+          "id": "install_terminal_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "install_terminal_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_pattern_encoding_terminal_install_terminal",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "install_terminal_06",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "install_terminal_07",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "把 ME 样板编码终端装在有电的 ME 线缆上",
+            "en_us": "Attach the ME Pattern Encoding Terminal to a powered ME cable"
+          },
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "install_terminal_08",
+          "type": "idle",
+          "duration": 55
+        },
+        {
+          "id": "install_terminal_09",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "direction": "up",
+          "item": "ae2:pattern_encoding_terminal"
+        },
+        {
+          "id": "install_terminal_10",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "install_terminal_11",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "light_level": "0"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,north:{id:\"ae2:pattern_encoding_terminal\",mode:\"CRAFTING\",spin:0b,substitute:0b,substituteFluids:1b,sort_by:\"NAME\",sort_direction:\"ASCENDING\",view_mode:\"ALL\",filter_type:\"ALL\",visual:{powered:0b,missingChannel:0b}},cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:2,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "install_terminal_connect_sound",
+          "type": "play_sound",
+          "pos": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "sound": "minecraft:block.metal.place",
+          "soundVolume": 0.5,
+          "source": "block"
+        },
+        {
+          "id": "install_terminal_wait_power",
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "id": "install_terminal_power_on",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "light_level": "9"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,north:{id:\"ae2:pattern_encoding_terminal\",mode:\"CRAFTING\",spin:0b,substitute:0b,substituteFluids:1b,sort_by:\"NAME\",sort_direction:\"ASCENDING\",view_mode:\"ALL\",filter_type:\"ALL\",visual:{powered:1b,missingChannel:0b}},cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:2,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "install_terminal_12",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "install_terminal_13",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "右击终端，打开样板编码界面",
+            "en_us": "Right-click the terminal to open the pattern encoding interface"
+          },
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "install_terminal_14",
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "id": "install_terminal_15",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "direction": "up",
+          "action": "right"
+        },
+        {
+          "id": "install_terminal_16",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "f8058b67-53c9-466c-995f-ed9339420725",
+          "type": "interface_panel",
+          "steps": [
+            {
+              "id": "f954b081-e033-4813-bb52-7971455d8b5e",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "9",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,north:{id:\"ae2:pattern_encoding_terminal\",mode:\"CRAFTING\",spin:0b,substitute:0b,substituteFluids:1b,sort_by:\"NAME\",sort_direction:\"ASCENDING\",view_mode:\"ALL\",filter_type:\"ALL\",visual:{powered:1b,missingChannel:0b}},cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:2,powered:1b,missingChannel:0b}},visual:{}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                },
+                "menuType": "ae2:patternterm",
+                "interaction": "view"
+              }
+            },
+            {
+              "id": "0f10f06d-1ca3-42c8-951b-076671391a34",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "e4ddb6ef-0b4e-4464-8f12-3b91afb8f3c5",
+              "type": "text",
+              "duration": 25,
+              "text": {
+                "zh_cn": "在右侧选择合成模式",
+                "en_us": "Select Crafting on the right"
+              },
+              "point": [
+                0.89,
+                0.3
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "f7e37651-a8dc-4169-af0c-8fb04c17f8d3",
+              "type": "idle",
+              "duration": 35
+            },
+            {
+              "id": "encode_pattern_blank_slot_text",
+              "type": "text",
+              "duration": 35,
+              "text": {
+                "zh_cn": "把空白样板放进上方的样板槽",
+                "en_us": "Put a Blank Pattern in the upper pattern slot"
+              },
+              "point": [
+                0.59,
+                0.25
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "encode_pattern_blank_slot_read",
+              "type": "idle",
+              "duration": 45
+            },
+            {
+              "id": "23b7c4c2-a905-4a34-84b1-139b646a53ea",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.59,
+                0.25
+              ],
+              "direction": "up",
+              "item": "ae2:blank_pattern"
+            },
+            {
+              "id": "97c1c826-b2e9-4d27-a745-a9be401c7af2",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "bfe60fba-72e3-4ad6-8a45-c69923eb9994",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 163,
+                  "item": "ae2:blank_pattern"
+                }
+              ]
+            },
+            {
+              "id": "1584d4b3-a7e9-4425-b880-408bb1b1dae6",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "60b5c0a6-d4b6-4be8-a42a-f0369fabf784",
+              "type": "text",
+              "duration": 40,
+              "text": {
+                "zh_cn": "在左边竖排两块橡木木板",
+                "en_us": "Place two Oak Planks vertically on the left"
+              },
+              "point": [
+                -0.76,
+                0.12
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "35b378a9-87bf-4c8d-a1ae-1939e061f148",
+              "type": "idle",
+              "duration": 50
+            },
+            {
+              "id": "0b93e243-0003-4cd7-93a7-9c3c4dfc4bf7",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                -0.76,
+                0.2
+              ],
+              "direction": "right",
+              "item": "minecraft:oak_planks"
+            },
+            {
+              "id": "dfa44b86-94d1-4c2b-8590-37705eda8400",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "a94863d9-4608-4f02-815d-a04fd4152e64",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 41,
+                  "item": "minecraft:oak_planks"
+                },
+                {
+                  "index": 44,
+                  "item": "minecraft:oak_planks"
+                },
+                {
+                  "index": 50,
+                  "item": {
+                    "id": "minecraft:stick",
+                    "count": 4
+                  }
+                }
+              ]
+            },
+            {
+              "id": "d3e5f704-6969-44c1-ab42-78e748308a41",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "30d3a235-4df9-4295-aaf3-3e5f1a54bbde",
+              "type": "text",
+              "duration": 40,
+              "text": {
+                "zh_cn": "点右边向下的箭头，编写样板",
+                "en_us": "Click the down arrow on the right to encode the pattern"
+              },
+              "point": [
+                0.59,
+                0.09
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "cd5ba7d0-80e4-402e-ba51-77a10cf4f5ac",
+              "type": "idle",
+              "duration": 50
+            },
+            {
+              "id": "32ecaeb1-f781-4cc8-9b69-55a4a943ab98",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.59,
+                0.09
+              ],
+              "direction": "left",
+              "action": "left"
+            },
+            {
+              "id": "8ce7ccf2-bb2d-486c-a704-32446bb55999",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "e2049860-0d8a-4fa4-9c6f-a1e03d35ba1c",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 163,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 164,
+                  "item": {
+                    "id": "ae2:crafting_pattern",
+                    "count": 1,
+                    "components": {
+                      "ae2:encoded_crafting_pattern": {
+                        "inputs": [
+                          {
+                            "id": "minecraft:oak_planks",
+                            "count": 1
+                          },
+                          {},
+                          {},
+                          {
+                            "id": "minecraft:oak_planks",
+                            "count": 1
+                          },
+                          {},
+                          {},
+                          {},
+                          {},
+                          {}
+                        ],
+                        "result": {
+                          "id": "minecraft:stick",
+                          "count": 4
+                        },
+                        "recipeId": "minecraft:stick",
+                        "canSubstitute": false,
+                        "canSubstituteFluids": true
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "1a53626e-5028-48e3-8246-3a3e1c1ac09d",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "ec623a14-2d0a-4548-870c-e0126ed7604b",
+              "type": "text",
+              "duration": 35,
+              "text": {
+                "zh_cn": "取出下方的合成样板",
+                "en_us": "Take the Crafting Pattern from the lower slot"
+              },
+              "point": [
+                0.59,
+                -0.12
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "97323683-edbb-40d0-85b4-678c4373b03e",
+              "type": "idle",
+              "duration": 45
+            },
+            {
+              "id": "808522e4-5916-49fc-a75c-2161c7812c64",
+              "type": "show_controls",
+              "duration": 15,
+              "point": [
+                0.59,
+                -0.12
+              ],
+              "direction": "left",
+              "action": "left"
+            },
+            {
+              "id": "d8e4df2c-9a80-4a83-98cb-304a6a74439a",
+              "type": "idle",
+              "duration": 5
+            },
+            {
+              "id": "c5b8383a-ec34-4220-99cc-f6a7a97138e0",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 164,
+                  "item": "minecraft:air"
+                }
+              ]
+            },
+            {
+              "id": "b3d161b1-f9c2-4ae0-a2e7-ac4eb6992bb6",
+              "type": "idle",
+              "duration": 15
+            },
+            {
+              "id": "ba98fa11-12c6-4782-8d40-18a35cbee69a",
+              "type": "text",
+              "duration": 45,
+              "text": {
+                "zh_cn": "把合成样板放进 ME 样板供应器，供自动合成使用",
+                "en_us": "Put the Crafting Pattern in a Pattern Provider for autocrafting"
+              },
+              "point": [
+                0.59,
+                -0.12
+              ],
+              "placeNearTarget": true
+            },
+            {
+              "id": "29dd99d4-6fcd-4b1f-bbc5-efcb0b2480fc",
+              "type": "idle",
+              "duration": 55
+            }
+          ],
+          "panelCrop": [
+            0.1,
+            0.29,
+            0.9,
+            0.34
+          ],
+          "panelTransform": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "point": [
+            2.5,
+            1.5,
+            2.0
+          ],
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "id": "encode_processing",
+      "title": {
+        "zh_cn": "编写熔炉处理样板",
+        "en_us": "Encode a furnace processing pattern"
+      },
+      "steps": [
+        {
+          "id": "encode_processing_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "encode_processing_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "encode_processing_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_pattern_encoding_terminal_encode_processing",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "encode_processing_06",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "encode_processing_07",
+          "type": "text",
+          "point": [
+            2.5,
+            1.55,
+            2.08
+          ],
+          "text": {
+            "zh_cn": "右击 ME 样板编码终端，编写熔炉的处理样板",
+            "en_us": "Right-click the ME Pattern Encoding Terminal to make a furnace processing pattern"
+          },
+          "duration": 55,
+          "placeNearTarget": true
+        },
+        {
+          "id": "encode_processing_08",
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "id": "encode_processing_09",
+          "type": "show_controls",
+          "point": [
+            2.5,
+            1.55,
+            2.08
+          ],
+          "direction": "up",
+          "duration": 15,
+          "action": "right"
+        },
+        {
+          "id": "encode_processing_10",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "encode_processing_11",
+          "type": "interface_panel",
+          "point": [
+            2.5,
+            1.65,
+            2.1
+          ],
+          "direction": "down",
+          "panelCrop": [
+            0.08,
+            0.28,
+            0.92,
+            0.35
+          ],
+          "panelTransform": [
+            0,
+            0,
+            0.9
+          ],
+          "panelBackground": true,
+          "panelAnimation": true,
+          "panelBlocking": true,
+          "steps": [
+            {
+              "id": "processing_encoding_ui_01",
+              "type": "show_interface",
+              "interface": {
+                "schema": 2,
+                "menuType": "ae2:patternterm",
+                "target": {
+                  "kind": "block",
+                  "block": "ae2:cable_bus",
+                  "properties": {
+                    "light_level": "9",
+                    "waterlogged": "false"
+                  },
+                  "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:2,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:pattern_encoding_terminal\",visual:{powered:1b,missingChannel:0b},filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",mode:\"PROCESSING\",substitute:0b,substituteFluids:1b}}",
+                  "hit": {
+                    "face": "north",
+                    "point": [
+                      0.5,
+                      0.5,
+                      0.12
+                    ]
+                  }
+                },
+                "interaction": "view"
+              }
+            },
+            {
+              "id": "processing_encoding_ui_02",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "processing_encoding_ui_03",
+              "type": "text",
+              "point": [
+                0.89,
+                0.3
+              ],
+              "text": {
+                "zh_cn": "右侧选择处理模式 原料和预期成品都要写进样板",
+                "en_us": "Select Processing mode on the right The pattern needs both the inputs and expected outputs"
+              },
+              "duration": 65,
+              "placeNearTarget": true
+            },
+            {
+              "id": "processing_encoding_ui_04",
+              "type": "idle",
+              "duration": 75
+            },
+            {
+              "id": "processing_encoding_ui_05",
+              "type": "text",
+              "point": [
+                0.59,
+                0.25
+              ],
+              "text": {
+                "zh_cn": "先把空白样板放进上方的槽",
+                "en_us": "Put a blank pattern in the upper slot"
+              },
+              "duration": 45,
+              "placeNearTarget": true
+            },
+            {
+              "id": "processing_encoding_ui_06",
+              "type": "idle",
+              "duration": 55
+            },
+            {
+              "id": "processing_encoding_ui_07",
+              "type": "show_controls",
+              "point": [
+                0.59,
+                0.25
+              ],
+              "direction": "up",
+              "duration": 15,
+              "item": "ae2:blank_pattern"
+            },
+            {
+              "id": "processing_encoding_ui_08",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "processing_encoding_ui_09",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 163,
+                  "item": "ae2:blank_pattern"
+                }
+              ]
+            },
+            {
+              "id": "processing_encoding_ui_10",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "processing_encoding_ui_11",
+              "type": "text",
+              "point": [
+                -0.67,
+                0.24
+              ],
+              "text": {
+                "zh_cn": "左边写入 1 个原铁",
+                "en_us": "Set one raw iron on the left"
+              },
+              "duration": 45,
+              "placeNearTarget": true
+            },
+            {
+              "id": "processing_encoding_ui_12",
+              "type": "idle",
+              "duration": 55
+            },
+            {
+              "id": "processing_encoding_ui_13",
+              "type": "show_controls",
+              "point": [
+                -0.67,
+                0.24
+              ],
+              "direction": "up",
+              "duration": 15,
+              "item": "minecraft:raw_iron"
+            },
+            {
+              "id": "processing_encoding_ui_14",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "processing_encoding_ui_15",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 51,
+                  "item": "minecraft:raw_iron"
+                }
+              ]
+            },
+            {
+              "id": "processing_encoding_ui_16",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "processing_encoding_ui_17",
+              "type": "text",
+              "point": [
+                0.2,
+                0.24
+              ],
+              "text": {
+                "zh_cn": "右边写入预期成品 1 个铁锭",
+                "en_us": "Set one iron ingot as the expected output on the right"
+              },
+              "duration": 50,
+              "placeNearTarget": true
+            },
+            {
+              "id": "processing_encoding_ui_18",
+              "type": "idle",
+              "duration": 60
+            },
+            {
+              "id": "processing_encoding_ui_19",
+              "type": "show_controls",
+              "point": [
+                0.2,
+                0.24
+              ],
+              "direction": "up",
+              "duration": 15,
+              "item": "minecraft:iron_ingot"
+            },
+            {
+              "id": "processing_encoding_ui_20",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "processing_encoding_ui_21",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 132,
+                  "item": "minecraft:iron_ingot"
+                }
+              ]
+            },
+            {
+              "id": "processing_encoding_ui_22",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "processing_encoding_ui_23",
+              "type": "text",
+              "point": [
+                0.59,
+                0.09
+              ],
+              "text": {
+                "zh_cn": "点向下的箭头，把这组输入和输出写入样板",
+                "en_us": "Click the down arrow to encode the inputs and outputs"
+              },
+              "duration": 55,
+              "placeNearTarget": true
+            },
+            {
+              "id": "processing_encoding_ui_24",
+              "type": "idle",
+              "duration": 65
+            },
+            {
+              "id": "processing_encoding_ui_25",
+              "type": "show_controls",
+              "point": [
+                0.59,
+                0.09
+              ],
+              "direction": "up",
+              "duration": 15,
+              "action": "left"
+            },
+            {
+              "id": "processing_encoding_ui_26",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "processing_encoding_ui_27",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 163,
+                  "item": "minecraft:air"
+                },
+                {
+                  "index": 164,
+                  "item": {
+                    "id": "ae2:processing_pattern",
+                    "count": 1,
+                    "components": {
+                      "ae2:encoded_processing_pattern": {
+                        "sparseInputs": [
+                          {
+                            "#t": "ae2:i",
+                            "id": "minecraft:raw_iron",
+                            "#": 1
+                          }
+                        ],
+                        "sparseOutputs": [
+                          {
+                            "#t": "ae2:i",
+                            "id": "minecraft:iron_ingot",
+                            "#": 1
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "processing_encoding_ui_28",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "processing_encoding_ui_29",
+              "type": "text",
+              "point": [
+                0.59,
+                -0.12
+              ],
+              "text": {
+                "zh_cn": "取出处理样板，装进能给熔炉送料的供应器",
+                "en_us": "Take the processing pattern and install it in a provider that can feed a furnace"
+              },
+              "duration": 60,
+              "placeNearTarget": true
+            },
+            {
+              "id": "processing_encoding_ui_30",
+              "type": "idle",
+              "duration": 70
+            },
+            {
+              "id": "processing_encoding_ui_31",
+              "type": "show_controls",
+              "point": [
+                0.59,
+                -0.12
+              ],
+              "direction": "up",
+              "duration": 15,
+              "action": "left"
+            },
+            {
+              "id": "processing_encoding_ui_32",
+              "type": "idle",
+              "duration": 20
+            },
+            {
+              "id": "processing_encoding_ui_33",
+              "type": "set_interface_slots",
+              "slots": [
+                {
+                  "index": 164,
+                  "item": "minecraft:air"
+                }
+              ]
+            },
+            {
+              "id": "processing_encoding_ui_34",
+              "type": "idle",
+              "duration": 20
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -2,3 +2,12 @@
 !/.gitignore
 !/README.md
 !/kubejs/
+
+!/config/
+/config/*
+!/config/ftbquests/
+!/config/fancymenu/
+!/config/incontrol/
+!/config/ponderer/
+!/config/jackseconomy_adminshop_colors.dat
+!/config/jackseconomy_prices.dat

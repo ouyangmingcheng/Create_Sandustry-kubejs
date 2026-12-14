@@ -1,0 +1,187 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1c284d5a2fea4b03"
+	group: "487AB19CBDD8E633"
+	icon: {
+		id: "create:cardboard_package_12x10"
+	}
+	id: "1C284D5A2FEA4B03"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "7026EC95496E3E6D"
+			tasks: [{
+				id: "4EAC7A7703BC821A"
+				item: { count: 1, id: "minecraft:slime_ball" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7026EC95496E3E6D"]
+			entity_vis_size: 1.0f
+			id: "0E37072F86167A0F"
+			tasks: [{
+				id: "78ECEE39F0C51071"
+				item: { count: 1, id: "create:super_glue" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7026EC95496E3E6D"
+				"6B89ECEF78AED4A8"
+			]
+			entity_vis_size: 1.0f
+			id: "45FFC5FC63B99A38"
+			tasks: [{
+				id: "49D39D87480D78DE"
+				item: { count: 1, id: "create:package_frogport" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["45FFC5FC63B99A38"]
+			entity_vis_size: 1.0f
+			id: "135101A2C7F734FC"
+			tasks: [{
+				id: "15897DF56B2A8C3D"
+				item: { count: 1, id: "minecraft:chain" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["135101A2C7F734FC"]
+			entity_vis_size: 1.0f
+			id: "5455566ABE1A85A9"
+			tasks: [{
+				id: "61D14B55E4F884E8"
+				item: { count: 1, id: "create:chain_conveyor" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6B89ECEF78AED4A8"]
+			entity_vis_size: 1.0f
+			id: "4D1E891868879AFD"
+			tasks: [{
+				id: "38D7DABAA0DD1E8C"
+				item: { count: 1, id: "create:stock_ticker" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4D1E891868879AFD"]
+			entity_vis_size: 1.0f
+			id: "234B8B899D6F76C1"
+			tasks: [{
+				id: "79FE37F94DCAD75D"
+				item: { count: 1, id: "create:stock_link" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0E37072F86167A0F"]
+			entity_vis_size: 1.0f
+			id: "308D978542128F27"
+			tasks: [{
+				id: "22984CF4F5D4B89B"
+				item: { count: 1, id: "create:mechanical_bearing" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["308D978542128F27"]
+			entity_vis_size: 1.0f
+			id: "78EA5F3123EC4626"
+			tasks: [{
+				id: "2684C23A2BC228E0"
+				item: { count: 1, id: "create:linear_chassis" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0E37072F86167A0F"]
+			entity_vis_size: 1.0f
+			id: "321080B50E4829A7"
+			tasks: [{
+				id: "4A82D43A4D667CA7"
+				item: { count: 1, id: "create:cart_assembler" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5C5A5134AAA4B539"
+			tasks: [{
+				id: "1BF09268F9E2FE71"
+				item: { count: 1, id: "create:cardboard" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5C5A5134AAA4B539"]
+			entity_vis_size: 1.0f
+			id: "6B89ECEF78AED4A8"
+			tasks: [{
+				id: "0C6F77B95C46F502"
+				item: { count: 1, id: "create:packager" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["234B8B899D6F76C1"]
+			entity_vis_size: 1.0f
+			id: "02D14CB535845603"
+			tasks: [{
+				id: "57F901085F1BD96C"
+				item: { count: 1, id: "create:factory_gauge" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"321080B50E4829A7"
+				"308D978542128F27"
+			]
+			entity_vis_size: 1.0f
+			id: "7A126595C67EC603"
+			tasks: [{
+				id: "2FBDB1BD254AC936"
+				item: { count: 1, id: "create:portable_storage_interface" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+	]
+}

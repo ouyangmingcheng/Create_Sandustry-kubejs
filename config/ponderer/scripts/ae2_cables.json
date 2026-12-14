@@ -1,0 +1,713 @@
+{
+  "formatVersion": 1,
+  "requiredCapabilities": [],
+  "id": "ponderer:ae2_cables",
+  "internalId": "ponderer:ae2_cables",
+  "exported": false,
+  "items": [
+    "#ae2:p2p_attunements/me_p2p_tunnel"
+  ],
+  "title": {
+    "zh_cn": "布置 ME 线缆与分配频道",
+    "en_us": "Connecting ME Cables and Routing Channels"
+  },
+  "structures": [
+    "ponderer:basic",
+    "ponderer:basic_l",
+    "ponderer:ae2_cables_glass",
+    "ponderer:ae2_cables_smart",
+    "ponderer:ae2_cables_dense",
+    "ponderer:ae2_cables_colors"
+  ],
+  "tags": [],
+  "customTags": {},
+  "editable": true,
+  "scenes": [
+    {
+      "id": "glass",
+      "title": {
+        "zh_cn": "用 ME 玻璃线缆把设备接起来",
+        "en_us": "Connect devices with ME Glass Cable"
+      },
+      "steps": [
+        {
+          "id": "glass_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "glass_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "glass_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_cables_glass",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "glass_07",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "glass_08",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "用 ME 玻璃线缆接通能源接收器和驱动器 线缆会传递 AE 能量和频道",
+            "en_us": "Connect the Energy Acceptor and the drive with ME Glass Cable It carries AE power and channels"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "glass_09",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "glass_10",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.5,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:fluix_glass_cable"
+        },
+        {
+          "id": "glass_11",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "glass_12",
+          "type": "set_block",
+          "direction": "down",
+          "block": "ae2:cable_bus",
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "0"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:1,channelsEast:1,powered:1b,missingChannel:0b}},visual:{}}",
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "glass_13",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "glass_14",
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:drive\",inv:{item0:{id:\"ae2:item_storage_cell_1k\",count:1}},visual:{online:1b,cell0:{id:\"ae2:item_storage_cell_1k\",state:\"empty\"}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "glass_15",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "glass_16",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "把终端装在线缆空着的一面 接通后，就能访问同一网络里的驱动器",
+            "en_us": "Attach a terminal to a free face It can then access the drive on the same network"
+          },
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "glass_17",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "glass_18",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "direction": "up",
+          "item": "ae2:terminal"
+        },
+        {
+          "id": "glass_19",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "glass_20",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "9"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:2,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "glass_21",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "glass_22",
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "这段玻璃线缆最多传 8 个频道，做起步网络已经够用",
+            "en_us": "This glass cable carries up to eight channels, enough for a starter network"
+          },
+          "point": [
+            2.5,
+            1.56,
+            2.3
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "glass_23",
+          "type": "idle",
+          "duration": 65
+        }
+      ]
+    },
+    {
+      "id": "smart",
+      "title": {
+        "zh_cn": "从智能线缆看频道占用",
+        "en_us": "Read channel use on Smart Cable"
+      },
+      "steps": [
+        {
+          "id": "smart_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "smart_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "smart_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_cables_smart",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "smart_08",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "smart_09",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "这套小网没有控制器 智能线缆的亮线显示全网用了几个频道，现在是 1 个",
+            "en_us": "This small network has no controller The lit lines show its total channel use, currently one"
+          },
+          "point": [
+            2.57,
+            1.62,
+            2.42
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "smart_10",
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "id": "smart_11",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.52,
+            2.08
+          ],
+          "direction": "up",
+          "item": "ae2:terminal"
+        },
+        {
+          "id": "smart_12",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "smart_13",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "9"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_smart_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:2,channelsEast:2,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "smart_14",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "smart_15",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "接上终端后亮线变成两条 普通智能线缆仍然最多传 8 个频道",
+            "en_us": "Connecting the terminal lights a second line Standard Smart Cable still carries up to eight channels"
+          },
+          "point": [
+            2.57,
+            1.62,
+            2.42
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "smart_16",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "legacy_16",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "当然亮线不明显，jade会直接显示"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "color": "green",
+          "placeNearTarget": true
+        }
+      ]
+    },
+    {
+      "id": "dense",
+      "title": {
+        "zh_cn": "用致密线缆给分支扩容",
+        "en_us": "Use Dense Cable to expand a trunk"
+      },
+      "steps": [
+        {
+          "id": "dense_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic_l",
+          "scale": 0.82
+        },
+        {
+          "id": "dense_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "dense_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_cables_dense",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            0,
+            1,
+            1
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "dense_12",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "dense_13",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "两条支线上一共装了 9 个终端 最右边这个有电，但缺 1 个频道",
+            "en_us": "Nine terminals share two branches This last one has power but no channel"
+          },
+          "point": [
+            5.5,
+            1.52,
+            3.06
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "dense_14",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "dense_15",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "控制器旁边的普通线缆只能过 8 个频道 把这一段也换成致密线缆",
+            "en_us": "The standard cable beside the controller carries only eight channels Replace it with Dense Cable"
+          },
+          "point": [
+            2.5,
+            1.61,
+            3.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "dense_16",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "dense_17",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.61,
+            3.5
+          ],
+          "direction": "up",
+          "item": "ae2:fluix_smart_dense_cable"
+        },
+        {
+          "id": "dense_18",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "dense_19",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "0"
+          },
+          "blockPos": [
+            2,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_smart_dense_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:9,channelsEast:9,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "dense_20",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "0"
+          },
+          "blockPos": [
+            3,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_smart_dense_cable\",visual:{connections:[\"west\",\"north\",\"east\"],channelsWest:9,channelsNorth:5,channelsEast:4,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "dense_21",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "9"
+          },
+          "blockPos": [
+            4,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:red_smart_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:4,channelsEast:2,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}},up:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "dense_22",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "9"
+          },
+          "blockPos": [
+            5,
+            1,
+            3
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:red_smart_cable\",visual:{connections:[\"west\"],channelsWest:2,powered:1b,missingChannel:0b}},visual:{},east:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}},north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "dense_23",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "dense_24",
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "第 9 个终端现在也上线了 致密主干最多传 32 个频道，每条普通支线仍各自最多传 8 个",
+            "en_us": "The ninth terminal is online The dense trunk carries up to 32 channels, and each standard branch carries up to eight"
+          },
+          "point": [
+            5.5,
+            1.52,
+            3.06
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "dense_25",
+          "type": "idle",
+          "duration": 85
+        },
+        {
+          "id": "dense_26",
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "用普通线缆装终端 致密智能线缆上的亮线每条代表最多 4 个频道",
+            "en_us": "Mount terminals on standard cable Each lit stripe on Dense Smart Cable represents up to four channels"
+          },
+          "point": [
+            3.5,
+            1.72,
+            3.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "dense_27",
+          "type": "idle",
+          "duration": 80
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "title": {
+        "zh_cn": "用颜色控制相邻线缆的连接",
+        "en_us": "Use color to control adjacent connections"
+      },
+      "steps": [
+        {
+          "id": "colors_01",
+          "type": "show_structure",
+          "structure": "ponderer:basic"
+        },
+        {
+          "id": "colors_02",
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "id": "colors_03",
+          "type": "show_extra_structure",
+          "structure": "ponderer:ae2_cables_colors",
+          "rotation": 0.0,
+          "direction": "down",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "replaceAir": false,
+          "spawnParticles": false,
+          "immediateDisplay": false,
+          "entranceAnimation": "simultaneous",
+          "entranceDuration": 15
+        },
+        {
+          "id": "colors_08",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "colors_09",
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "§c红色§r和§9蓝色§r线缆贴在一起，仍然各走各的 颜色用来控制连接",
+            "en_us": "The §cred§r and §9blue§r cables remain separate even when adjacent Color controls which cables connect"
+          },
+          "point": [
+            1.99,
+            1.51,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "colors_10",
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "id": "colors_11",
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "§d福鲁伊克斯色§r能和任一颜色相接\n换掉这段§c红线§r，§9蓝线§r就能通电",
+            "en_us": "§dFluix§r cable connects to any color Replace this §cred§r cable to power the §9blue§r line"
+          },
+          "point": [
+            2.5,
+            1.56,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "colors_12",
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "id": "colors_13",
+          "type": "show_controls",
+          "duration": 15,
+          "point": [
+            2.5,
+            1.56,
+            2.5
+          ],
+          "direction": "up",
+          "item": "ae2:fluix_glass_cable"
+        },
+        {
+          "id": "colors_14",
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "id": "colors_15",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "0"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:fluix_glass_cable\",visual:{connections:[\"west\",\"east\"],channelsWest:1,channelsEast:1,powered:1b,missingChannel:0b}},visual:{}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "colors_16",
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "waterlogged": "false",
+            "light_level": "9"
+          },
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "nbt": "{id:\"ae2:cable_bus\",hasRedstone:2,cable:{id:\"ae2:blue_glass_cable\",visual:{connections:[\"east\"],channelsEast:1,powered:1b,missingChannel:0b}},visual:{},north:{id:\"ae2:terminal\",filter_type:\"ALL\",sort_by:\"NAME\",sort_direction:\"ASCENDING\",spin:0b,view_mode:\"ALL\",visual:{powered:1b,missingChannel:0b}}}",
+          "reDrawBlocks": true
+        },
+        {
+          "id": "colors_17",
+          "type": "idle",
+          "duration": 25
+        },
+        {
+          "id": "colors_18",
+          "type": "text",
+          "duration": 45,
+          "text": {
+            "zh_cn": "现在§9蓝线§r上的终端也上线了",
+            "en_us": "The terminal on the §9blue§r cable is now online"
+          },
+          "point": [
+            1.5,
+            1.52,
+            2.08
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "id": "colors_19",
+          "type": "idle",
+          "duration": 55
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7ed975877645d2e6"
+	group: ""
+	icon: {
+		id: "minecraft:anvil"
+	}
+	id: "7ED975877645D2E6"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "7B5AF63E9A80EE83"
+			rewards: [{
+				auto: "invisible"
+				id: "7FE5371BCAC88993"
+				ignore_reward_blocking: true
+				stage: "使用铁砧"
+				team_reward: true
+				type: "gamestage"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:anvil"
+				}
+				id: "4BC7DD1ED208B266"
+				stat: "minecraft:interact_with_anvil"
+				type: "stat"
+				value: 1
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "43D6C02A22C0437B"
+			rewards: [{
+				auto: "invisible"
+				id: "343A90A8291B347A"
+				stage: "考古十次"
+				team_reward: true
+				type: "gamestage"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:brush"
+				}
+				id: "4824487E19756827"
+				stat: "createsandustry:archaeology_completed"
+				type: "stat"
+				value: 10
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3401268CB5194E96"
+			rewards: [{
+				auto: "invisible"
+				id: "6CDFD18E2FBAD7EF"
+				stage: "考古五十次"
+				team_reward: true
+				type: "gamestage"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:brush"
+				}
+				id: "52292BCF6A865B09"
+				stat: "createsandustry:archaeology_completed"
+				type: "stat"
+				value: 50
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0EB786456DF446E2"
+			rewards: [{
+				auto: "invisible"
+				id: "7A0D7A61E8351A3D"
+				stage: "考古一百次"
+				team_reward: true
+				type: "gamestage"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:brush"
+				}
+				id: "1625DEA931B8E424"
+				stat: "createsandustry:archaeology_completed"
+				type: "stat"
+				value: 100
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+	]
+}

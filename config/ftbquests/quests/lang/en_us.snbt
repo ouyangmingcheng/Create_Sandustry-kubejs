@@ -1,0 +1,751 @@
+{
+	chapter.265FFDB99A507B34.title: "Fluid Handling"
+	chapter.275E3EFEDEC29C57.title: "Golden Kimi Project"
+	chapter.3EADFF9C133B6881.title: "森罗物语：烧烤"
+	chapter.70C2068F71959622.title: "森罗物语：特色菜谱"
+	chapter.7F0A2A13FA87AF22.title: "森罗酒馆：世界名酒"
+	image.0A31A3C8E67FF1FA.title: "&6&l米面主食&r &7（2）&r"
+	image.13D708307DF66AB0.title: "&6&l末地龙蛋的五种吃法&r"
+	image.1400FC6B4D8C2327.title: "&6&l烤物小食&r &7（2）&r"
+	image.18F7F454D82DE368.title: "&6&l馒头的后续菜单&r &7（1）&r"
+	image.20D91DC20DCFF540.title: "&6&l炭火烤串&r &7（22）&r"
+	image.27211F2B66ACD160.title: "&6&l汤羹炖煮&r &7（1）&r"
+	image.2A7C4EB5C8322B0F.title: "&6&l一盘刺身 · 五方风味&r"
+	image.3397C617200C0553.title: "&6&l风味热菜&r &7（3）&r"
+	image.4278AE2C3BE62418.title: "&6&l凉拌小菜&r &7（2）&r"
+	image.50FD358B988BF387.title: "&6&l一碗米饭 · 各地浇头&r"
+	image.545808013D80F968.title: "&6&l黄金入馔&r"
+	image.6308CB3BE539E546.title: "&6&l家常面食&r"
+	image.677AB1EBD2D49F36.title: "&6&l三地猪儿虫&r"
+	quest.02AC49A53CF26D94.quest_desc: [
+		"糖醋里脊用肉条的外层酥感承接酸甜芡汁。糖与醋的平衡决定味型，芡汁浓度则决定挂汁程度；汁能包住肉，又保留一点脆，才吃得到层次。"
+		""
+		"&7酸甜双排，里脊负责把输出打满。&r"
+	]
+	quest.02AC49A53CF26D94.quest_subtitle: "风味热菜"
+	quest.02AC49A53CF26D94.title: "糖醋里脊"
+	quest.0334CE1F84D490C1.quest_desc: ["刷一刷可疑的龙蛋，有机会找到龙蛋液。煎、蒸、做舒芙蕾都用得上，末地的甜品师大概比谁都爱考古。"]
+	quest.0334CE1F84D490C1.quest_subtitle: "末地龙蛋 · 食材"
+	quest.0334CE1F84D490C1.title: "龙蛋液"
+	quest.065A8F5B93C36B9B.quest_desc: [
+		"烤鸡翅的皮、脂肪与肉贴得紧密，适合烤出表面焦香与内部肉汁的对照。翻面与刷料让受热和挂味更均匀，靠近骨头的肉也要给够成熟时间。"
+		""
+		"&7皮香、肉嫩，手指忙一点也很值得。&r"
+	]
+	quest.065A8F5B93C36B9B.quest_subtitle: "烤物小食"
+	quest.065A8F5B93C36B9B.title: "烤鸡翅"
+	quest.080DF1D2FB87DA86.quest_desc: [
+		"青椒炒肉盖饭把椒香、肉香与米饭组合起来。青椒保留一点脆，肉片保持嫩，炒出的汁水恰好润饭；主食让辣味有了落点，也让一盘小炒变成完整的一餐。"
+		""
+		"&7青椒负责叫醒味蕾，米饭负责把场子稳住。&r"
+	]
+	quest.080DF1D2FB87DA86.quest_subtitle: "米面主食"
+	quest.080DF1D2FB87DA86.title: "青椒炒肉盖饭"
+	quest.08EC104691E2FF2D.quest_desc: [
+		"滑蛋牛肉盖饭用柔嫩蛋液包裹牛肉，再铺在热饭上。鸡蛋凝固到轻柔顺滑，牛肉保持嫩口，汤汁又能润饭，整份主食因此有了很连贯的口感。"
+		""
+		"&7从第一口到最后一口，走的都是顺滑路线。&r"
+	]
+	quest.08EC104691E2FF2D.quest_subtitle: "米面主食"
+	quest.08EC104691E2FF2D.title: "滑蛋牛肉盖饭"
+	quest.0A8D9A7587418B6D.quest_desc: [
+		"红苕稀饭把红薯的清甜与谷物香煮成一碗，软烂薯块让粥更绵润。红薯切块的大小影响熟成速度，与米同煮后，甜味逐渐融进汤里，很有朴素的家常气息。"
+		""
+		"&7甜香来自食材本身，配点咸菜也很合拍。&r"
+	]
+	quest.0A8D9A7587418B6D.quest_subtitle: "米面主食"
+	quest.0A8D9A7587418B6D.title: "红苕稀饭"
+	quest.0B39841CFAB35019.quest_desc: ["「十串，谢谢。」看清价签上的「克」以后，我又数了一遍自己的余额。"]
+	quest.0B39841CFAB35019.quest_subtitle: "风味烤串"
+	quest.0B39841CFAB35019.title: "黄金烤串"
+	quest.0BE41F126AE63C03.quest_desc: [
+		"麻婆豆腐盖饭把嫩豆腐、麻辣酱汁与米饭连成一体。豆腐吸味又保留柔嫩，肉末和调味增添香气，浓汁顺着饭粒渗下去，一勺就能吃到丰富滋味。"
+		""
+		"&7豆腐认真入味，米饭认真收尾。&r"
+		""
+		"&8联动选收：配方依赖尚未启用的联动条件。&r"
+	]
+	quest.0BE41F126AE63C03.quest_subtitle: "米面主食 · 联动选收"
+	quest.0BE41F126AE63C03.title: "麻婆豆腐盖饭"
+	quest.0C61DFC62CCD3DCF.quest_desc: ["店家特意标了「本地鲜鱼」。我把地图放到最大，也没找到那条河。"]
+	quest.0C61DFC62CCD3DCF.quest_subtitle: "大盘宴席"
+	quest.0C61DFC62CCD3DCF.title: "沙漠风味刺身"
+	quest.0D173A79EC509FDF.quest_desc: [
+		"Pipes connect fluid sources to destinations. Make a few and leave room for a pump."
+		"Use a wrench on a straight pipe to add a window and keep adjacent pipes from connecting to it."
+	]
+	quest.0D173A79EC509FDF.title: "Fluid Pipes"
+	quest.0D5BD3E4131FDAB1.quest_desc: [
+		"番茄鸡蛋拌面让酸甜汤汁包住面条，鸡蛋则提供柔软口感与香气。把番茄炒出汁，再与面拌匀，能让每一根都吃到家常味，清爽又踏实。"
+		""
+		"&7一道会把家常小炒顺手升级成正餐的组合。&r"
+	]
+	quest.0D5BD3E4131FDAB1.quest_subtitle: "米面主食"
+	quest.0D5BD3E4131FDAB1.title: "西红柿鸡蛋拌面"
+	quest.0E1F396D0E590C00.quest_desc: [
+		"&6碳酸饮料 · 焦糖色与复合香气&r"
+		"可乐是一类具有复合香气、酸甜口感和碳酸气泡的软饮，而不只是一家公司的商标。著名的可口可乐诞生于 1886 年的美国亚特兰大，是这一饮料类别中很有代表性的品牌。"
+		""
+		"可乐在调饮中既提供甜度和酸度，也带来自己的香气与颜色，例如长岛冰茶就会用到它。可乐本身属于软饮，把它加入鸡尾酒后，才需要根据整杯配方理解其酒精含量。"
+	]
+	quest.0E1F396D0E590C00.quest_subtitle: "清凉饮品"
+	quest.0E1F396D0E590C00.title: "可乐"
+	quest.0E98F3343AF57FF5.quest_desc: ["要穿糖串，先找一条主世界猪儿虫。竹签串好后，把它往糖浆里一蘸，这串糖葫芦就有了自己的想法。"]
+	quest.0E98F3343AF57FF5.quest_subtitle: "猪儿虫 · 主世界食材"
+	quest.0E98F3343AF57FF5.title: "猪儿虫"
+	quest.0EA020DE4B52FB37.quest_desc: ["外卖晚了半小时。我给了好评，顺便问问什么时候能凉。"]
+	quest.0EA020DE4B52FB37.quest_subtitle: "米面主食"
+	quest.0EA020DE4B52FB37.title: "岩浆膏炒肉盖饭"
+	quest.0EBF14072220B159.quest_desc: [
+		"青椒炒肉重在椒香与肉香相互衬托。肉片切得均匀、炒到嫩熟，青椒保留清香与一点脆感，少量汁水把两者连起来，便是一盘很会下饭的小炒。"
+		""
+		"&7家常菜的含金量，经常体现在米饭消失速度上。&r"
+	]
+	quest.0EBF14072220B159.quest_subtitle: "风味热菜"
+	quest.0EBF14072220B159.title: "青椒炒肉"
+	quest.102CFF0CA54AD785.quest_desc: [
+		"Put a Cat Pancake that meets all four conditions into the left side of the Wish Adoption Box. Collect Golden Kimi from the right. The trade takes the pancake and its carried items, so remove any gear you want to keep first."
+		""
+		"Golden Kimi completes the quest when it enters your inventory. You keep the accessory."
+	]
+	quest.102CFF0CA54AD785.title: "Obtain Golden Kimi"
+	quest.112688671A3C4977.quest_desc: ["谁把鱼放门口解冻了？群里那张狐狸叼鱼的照片，我好像知道在哪拍的了。"]
+	quest.112688671A3C4977.quest_subtitle: "大盘宴席"
+	quest.112688671A3C4977.title: "苔原风味刺身"
+	quest.11775AF6B9CC94E4.quest_desc: [
+		"鱼香是川菜里很有代表性的复合味型，由泡椒、姜蒜、葱与糖醋等共同组成。肉丝与配菜都切得细，便于快速成熟、均匀挂汁，咸鲜酸甜在一口里接连登场。"
+		""
+		"&7鱼香是调味的功夫，点菜时可以顺便学个新词。&r"
+	]
+	quest.11775AF6B9CC94E4.quest_subtitle: "风味热菜"
+	quest.11775AF6B9CC94E4.title: "鱼香肉丝"
+	quest.134934F0C9304DDC.quest_desc: [
+		"肉丸串把圆润肉丸放上烤架，让表面香气与内部弹嫩形成对照。翻面时让各处都受热，调味料便能均匀附着，咬开后又有肉馅本身的鲜香。"
+		""
+		"&7圆归圆，烧烤业务照样办得很稳。&r"
+	]
+	quest.134934F0C9304DDC.quest_subtitle: "炭火烤串"
+	quest.134934F0C9304DDC.title: "烤丸子串"
+	quest.13B0203F5EC27DFB.quest_desc: [
+		"鸡皮串的看点是油脂香与适当的焦脆，穿得疏密合适，受热便更均匀。烤制时让多余油脂渐渐融出，香而有嚼感的口感就能更清楚地表现出来。"
+		""
+		"&7小小一串，气氛往往从烤架上就开始了。&r"
+	]
+	quest.13B0203F5EC27DFB.quest_subtitle: "炭火烤串"
+	quest.13B0203F5EC27DFB.title: "烤鸡皮串"
+	quest.1506F2F6055EE6B0.quest_desc: ["黄金烤串和黄金烤肉都要用整块金子。今天负责备菜的那位，可能刚从矿井下班。"]
+	quest.1506F2F6055EE6B0.quest_subtitle: "黄金菜 · 烤肉用料"
+	quest.1506F2F6055EE6B0.title: "金块"
+	quest.159B36A0E44C1A68.quest_desc: ["队友说扔珍珠出了个小怪，问我要不要留。我刚好煮了饭。"]
+	quest.159B36A0E44C1A68.quest_subtitle: "米面主食"
+	quest.159B36A0E44C1A68.title: "炒末影螨肉盖饭"
+	quest.1608F508A69269D3.quest_desc: ["黑曜石或哭泣的黑曜石配上龙尘，就能做一只龙蛋壳。它既能端热腾腾的龙蛋煲，也能盛冰淇淋。今天轮到哪样，得看后厨给它排了哪个班。"]
+	quest.1608F508A69269D3.quest_subtitle: "末地龙蛋 · 盛器"
+	quest.1608F508A69269D3.title: "龙蛋壳"
+	quest.1638B0771ADD0F44.quest_desc: [
+		"红烧牛肉盖饭把慢炖出的肉香与酱汁铺在白饭上。炖煮让结缔组织逐渐软化，浓汁再渗入米饭；牛肉负责扎实，饭负责把每一点酱香都留下。"
+		""
+		"&7汤汁拌饭，是这一盘公开的隐藏吃法。&r"
+	]
+	quest.1638B0771ADD0F44.quest_subtitle: "米面主食"
+	quest.1638B0771ADD0F44.title: "红烧牛肉盖饭"
+	quest.184771CDF6A556B4.quest_desc: [
+		"菜单特地给‘普通’加了引号，老板解释这是朴素风格，食客听完更想仔细看看配料。整根串安静地躺着，安静得像在等待一位真正懂它的勇者。"
+		""
+		"&7引号都已经给到位了，信息提示其实很充分。&r"
+	]
+	quest.184771CDF6A556B4.quest_subtitle: "炭火烤串"
+	quest.184771CDF6A556B4.title: "“普通”烤串"
+	quest.19C4F9AD22FA0090.quest_desc: ["远看是糖葫芦。点开大图，我默默取消了订单。"]
+	quest.19C4F9AD22FA0090.quest_subtitle: "果串与糖衣"
+	quest.19C4F9AD22FA0090.title: "裹糖猪儿虫串"
+	quest.19D1403AE3B1C697.quest_desc: [
+		"红薯烘烤后，水分逐渐散去，甜香和柔软口感更集中。外皮把内部包住，掰开时热气与薯香一同冒出，朴素食材也能有很强的街头吸引力。"
+		""
+		"&7摊位离得还远，鼻子已经提前找到了路。&r"
+	]
+	quest.19D1403AE3B1C697.quest_subtitle: "烤物小食"
+	quest.19D1403AE3B1C697.title: "烤红薯"
+	quest.1A053B0234EA7A03.quest_desc: [
+		"土豆炖牛肉让耐炖肉块与吸汁土豆在一锅里互相成就。牛肉逐渐软嫩，土豆的淀粉又使汤汁更醇厚，肉香、薯香和酱汁在时间里慢慢合拍。"
+		""
+		"&7同样一锅家常，各家都能炖出自己的性格。&r"
+	]
+	quest.1A053B0234EA7A03.quest_subtitle: "汤羹炖煮"
+	quest.1A053B0234EA7A03.title: "土豆炖牛肉（烟火版）"
+	quest.1AFE45E4AD76F49E.quest_desc: [
+		"羊肉泡馍把掰碎的馍投入羊肉汤中煮，让面香吸住肉汤。馍块大小会影响吸汁与咬感，汤、肉、馍一起入口，厚实感与热汤的鲜香便合在了一起。"
+		""
+		"&7吃饭前先动手，参与感从掰馍就开始了。&r"
+	]
+	quest.1AFE45E4AD76F49E.quest_subtitle: "汤羹炖煮"
+	quest.1AFE45E4AD76F49E.title: "羊肉泡馍"
+	quest.1CC5BACAAF0F1188.quest_desc: [
+		"&6趣味零食 · 名字与游戏配方的错位&r"
+		"这份‘妙脆角’是模组中的趣味点心，提示语写着‘何意味，海鲜味’。在当前版本的游戏配方里，它由曲奇与一圈金粒合成；海鲜风味的台词和金色材料，共同构成了这个食物彩蛋。"
+		""
+		"它使用了熟悉的零食叫法，却不意味着游戏配方可以说明现实同名商品的原料或生产工艺。这里的‘脆角’适合当作模组创作来认识：名字唤起零食印象，配方与效果则服务于游戏趣味。"
+	]
+	quest.1CC5BACAAF0F1188.quest_subtitle: "联动点心"
+	quest.1CC5BACAAF0F1188.title: "妙脆角"
+	quest.21346BBFAA162939.quest_desc: [
+		"小炒黄牛肉重视牛肉的嫩、椒类的香与短时间翻炒的利落。顺着肉的纹理判断切法，配料也切得均匀，才能让成熟速度接近，出锅时鲜香集中。"
+		""
+		"&7动作要快，肉香可以慢慢回味。&r"
+	]
+	quest.21346BBFAA162939.quest_subtitle: "风味热菜"
+	quest.21346BBFAA162939.title: "小炒黄牛肉"
+	quest.21C92EDDD0956DB9.quest_desc: ["朋友说这个蒸蛋不错，让我发个教程。光是第一步「进末地」，他就没再回我。"]
+	quest.21C92EDDD0956DB9.quest_subtitle: "大盘宴席"
+	quest.21C92EDDD0956DB9.title: "龙蛋羹"
+	quest.22158C9E6547D6DB.quest_desc: ["刚想给差评，发现咬到的是金子。打好的那行字先删了。"]
+	quest.22158C9E6547D6DB.quest_subtitle: "风味热菜"
+	quest.22158C9E6547D6DB.title: "野蛮烤肉"
+	quest.22278E42FB67CAFD.quest_desc: [
+		"红烧鸡翅在煎与焖之后吸收酱香，皮与肉形成软糯、细嫩的层次。最后把汁收得能附着在翅表，色泽与滋味一起到位，啃起来就很有满足感。"
+		""
+		"&7小小两根骨头，能让人认真对待一顿饭。&r"
+	]
+	quest.22278E42FB67CAFD.quest_subtitle: "风味热菜"
+	quest.22278E42FB67CAFD.title: "红烧鸡翅"
+	quest.245E56425A19CCE9.quest_desc: [
+		"烤鱼串借鱼皮与表面调味形成香气，内部鱼肉则保留细嫩。鱼的大小和厚度影响成熟速度，受热均匀时，便能吃到表面有味、内部鲜润的层次。"
+		""
+		"&7鱼鲜可以很温柔，烤香可以很热闹。&r"
+	]
+	quest.245E56425A19CCE9.quest_subtitle: "炭火烤串"
+	quest.245E56425A19CCE9.title: "烤鱼串"
+	quest.25564AEF547CFD88.quest_desc: [
+		"羊肉抓饭让米饭吸收羊肉与蔬菜的香气，油脂与汤汁都参与熟成。胡萝卜等配菜带来甜润，羊肉提供浓香，米饭把这些风味稳稳地收在一起。"
+		""
+		"&7米饭吸满香气后，存在感一点也不输肉。&r"
+	]
+	quest.25564AEF547CFD88.quest_subtitle: "米面主食"
+	quest.25564AEF547CFD88.title: "羊肉抓饭"
+	quest.260A37CF9E1F1B96.quest_desc: [
+		"&6Long Island Iced Tea · 名字有茶，配方未必有茶&r"
+		"长岛冰茶的经典配方把伏特加、龙舌兰酒、白朗姆、金酒和橙味利口酒组合起来，再加入柠檬汁、糖浆与可乐。国际调酒师协会列出的配方里，并没有真正的茶。"
+		""
+		"‘冰茶’这个名字与它类似茶汤的外观有关。它是认识调酒名称的好例子：名字可能描绘颜色或联想，并不直接列出原料；多种基酒混合后，也不能仅凭甜味与颜色判断浓度。"
+	]
+	quest.260A37CF9E1F1B96.quest_subtitle: "调制鸡尾酒"
+	quest.260A37CF9E1F1B96.title: "长岛冰茶"
+	quest.2616F14704D100DE.quest_desc: ["吃了口紫颂果，人到隔壁桌了。服务员，刚才那盘能帮我一起传过来吗？"]
+	quest.2616F14704D100DE.quest_subtitle: "大盘宴席"
+	quest.2616F14704D100DE.title: "末地风味刺身"
+	quest.27A5026F31280D50.quest_desc: [
+		"馒头切片再烤，表面逐渐失水、上色，内部仍保留面食的柔软。刷料能添香，薄厚则决定酥脆程度，让熟悉的蒸面点换上一套炭烤外衣。"
+		""
+		"&7馒头的再就业简历里，夜市经验相当加分。&r"
+	]
+	quest.27A5026F31280D50.quest_subtitle: "炭火烤串"
+	quest.27A5026F31280D50.title: "烤馒头片串"
+	quest.2C31B4696AA4DCD7.quest_desc: [
+		"黑暗烧烤带着浓烈的创作欲来到烤架，颜色很统一，主厨的解释很丰富。炭火认真燃烧，配料认真沉默，只有菜单坚持把这次发挥称为大胆突破。"
+		""
+		"&7烧烤界的抽象派，评论区暂不开放。&r"
+	]
+	quest.2C31B4696AA4DCD7.quest_subtitle: "炭火烤串"
+	quest.2C31B4696AA4DCD7.title: "黑暗烧烤"
+	quest.2D0418E4BBF9E84F.quest_desc: ["转盘每转一圈，我就和它对视一次。已经开始有点熟了。"]
+	quest.2D0418E4BBF9E84F.quest_subtitle: "大盘宴席"
+	quest.2D0418E4BBF9E84F.title: "末地猪儿虫刺身"
+	quest.2EDB8E1585E401AC.quest_desc: ["说好野餐每人带点水果。看到这盘，我把两个橘子放回了包里。"]
+	quest.2EDB8E1585E401AC.quest_subtitle: "拼盘与整盘点心"
+	quest.2EDB8E1585E401AC.title: "金苹果拼盘"
+	quest.30AC27C34E7E439A.quest_desc: ["备好刺身和末影薄荷，给这条虫留个盘子中间的位置。末地大厨管这叫摆盘，虫子可能另有意见。"]
+	quest.30AC27C34E7E439A.quest_subtitle: "猪儿虫 · 末地食材"
+	quest.30AC27C34E7E439A.title: "末地猪儿虫"
+	quest.32363E3CF516B631.quest_desc: [
+		"鸡蛋遇热时，蛋白质逐渐凝固，贴锅的一面又会形成焦香边缘。煎蛋的功夫就在火候：蛋白站得住，蛋黄保留自己喜欢的状态，一颗蛋也能有软硬分明的层次。"
+		""
+		"&7早餐界的基础职业，转职炒饭和烤串都很有前途。&r"
+	]
+	quest.32363E3CF516B631.quest_subtitle: "基础熟食"
+	quest.32363E3CF516B631.title: "煎蛋"
+	quest.326FB0FFDEB8B3E5.quest_desc: [
+		"鱼香味由泡椒、葱姜蒜、糖醋等调味组合出咸鲜酸甜的层次。把鱼香肉丝浇在饭上，浓稠芡汁便成了风味搬运工，让米饭也吃到这一套热闹的复合味。"
+		""
+		"&7一盘里最忙的，往往是那碗原本很淡定的白饭。&r"
+	]
+	quest.326FB0FFDEB8B3E5.quest_subtitle: "米面主食"
+	quest.326FB0FFDEB8B3E5.title: "鱼香肉丝盖饭"
+	quest.329C3EC4462DB147.quest_desc: [
+		"This pump uses rotation and reaches up to 24 blocks on either side. Scroll over its top selector to reverse the flow."
+		"Try it in a working water line and compare the arrows and reach of both pumps."
+	]
+	quest.329C3EC4462DB147.title: "Fluid Pump"
+	quest.331BA0EAF1006A26.quest_desc: [
+		"昆虫类烤食常利用表面烤香与内部柔软形成质地对比，串签又便于翻面和均匀调味。火候与香料相配，能让这类地方风味有更鲜明的烧烤气息。"
+		""
+		"&7名字很乡土，烤架上的职业态度很认真。&r"
+	]
+	quest.331BA0EAF1006A26.quest_subtitle: "炭火烤串"
+	quest.331BA0EAF1006A26.title: "烤猪儿虫串"
+	quest.34231291A79841CE.quest_desc: [
+		"Install the pulley above a pool. Apply rotation to lower the hose and reverse the rotation to retract it. Connect a pipe and pump to draw water into a tank."
+		"To fill the pool, pump toward the pulley. The hose tip sets the limit for how far the water level rises or falls."
+	]
+	quest.34231291A79841CE.title: "Hose Pulley"
+	quest.34828288BDAED109.quest_desc: ["群里七个人说想吃，盘里七条。吃完饭数了一下，还是七条。"]
+	quest.34828288BDAED109.quest_subtitle: "大盘宴席"
+	quest.34828288BDAED109.title: "油炸猪儿虫"
+	quest.34DBC5E0217D421B.quest_desc: ["点了加蛋，付款前才发现默认选的是龙蛋。难怪前面排队的人都点单那么久。"]
+	quest.34DBC5E0217D421B.quest_subtitle: "风味热菜"
+	quest.34DBC5E0217D421B.title: "煎龙蛋"
+	quest.368C4E44D16B5140.quest_desc: [
+		"小炒黄牛肉盖饭以鲜嫩牛肉、椒香与热饭构成主线。小炒讲究短时翻炒与及时出锅，牛肉的肉汁和酱香随后落在饭上，让主食也带一点热锅的精神。"
+		""
+		"&7这一盘很能说明，为什么小炒总和米饭关系好。&r"
+	]
+	quest.368C4E44D16B5140.quest_subtitle: "米面主食"
+	quest.368C4E44D16B5140.title: "小炒黄牛肉盖饭"
+	quest.37416F2A09A2A09C.quest_desc: [
+		"番茄炒蛋把酸甜多汁的番茄与柔软鸡蛋配在一起。鸡蛋先炒出蓬松感，番茄再炒出汁，最后合拢，能让两种食材既有自己的口感，又彼此浸润。"
+		""
+		"&7家常菜的入门考题，答案却常常写着家的味道。&r"
+	]
+	quest.37416F2A09A2A09C.quest_subtitle: "风味热菜"
+	quest.37416F2A09A2A09C.title: "番茄炒蛋"
+	quest.387996A90878654D.quest_desc: ["给猪灵夹了块肉，它没接。原来它盯的是烤盘上掉的那一点金。"]
+	quest.387996A90878654D.quest_subtitle: "风味热菜"
+	quest.387996A90878654D.title: "黄金烤肉"
+	quest.389685730A80CE0F.quest_desc: [
+		"糖拌番茄利用糖与番茄自身的酸甜形成清爽味型，拌后析出的汁水也很有滋味。番茄保持适口块形，略留时间让糖融开，简单一盘就有果味与鲜味的交汇。"
+		""
+		"&7主菜还没齐，这盘的汤汁常常已经被惦记上了。&r"
+	]
+	quest.389685730A80CE0F.quest_subtitle: "凉拌小菜"
+	quest.389685730A80CE0F.title: "糖拌番茄"
+	quest.389862859556B3BD.quest_desc: [
+		"牛肉串要兼顾肉香与嫩度，切块均匀、腌味适度，再让表面烤出香气。过久的加热容易失去柔嫩，翻面与火候配合好，才能保留扎实又不干柴的口感。"
+		""
+		"&7一根好串，能把大块肉的香集中成几小口。&r"
+	]
+	quest.389862859556B3BD.quest_subtitle: "炭火烤串"
+	quest.389862859556B3BD.title: "烤牛肉串"
+	quest.3B313AADF3D6FCA2.quest_desc: ["切一份拌黄金沙拉，留一份给羊肉抓饭。米饭里那点金灿灿的颜色，这回真能从账本里查出来。"]
+	quest.3B313AADF3D6FCA2.quest_subtitle: "黄金菜 · 蔬果用料"
+	quest.3B313AADF3D6FCA2.title: "金胡萝卜"
+	quest.3D094435499DF7F7.quest_desc: [
+		"煎蛋串先有煎制的蛋香，再借烤架添上表面调味与烤香。鸡蛋质地柔软，穿串与翻动要稳，让香料附着均匀，便能把早餐风味带进夜市。"
+		""
+		"&7白天在早餐摊上班，晚上到烧烤摊继续发光。&r"
+	]
+	quest.3D094435499DF7F7.quest_subtitle: "炭火烤串"
+	quest.3D094435499DF7F7.title: "烤煎蛋串"
+	quest.3ED7F5D8E93E62B5.quest_desc: [
+		"黄金烤串把夜宵预算拉到了贵宾席，金灿灿的主题连炭火都像跟着沾光。老板认真介绍规格，旁边村民认真看着价格牌，双方都很有职业敏感度。"
+		""
+		"&7一根签，吃出了宝箱刚打开的排面。&r"
+	]
+	quest.3ED7F5D8E93E62B5.quest_subtitle: "炭火烤串"
+	quest.3ED7F5D8E93E62B5.title: "黄金烤串"
+	quest.3F5FC9431EC91332.quest_desc: [
+		"烤苕皮利用淀粉制品的柔韧口感承接调味，外层烤出香气，内部仍留软糯。搭配折耳根、葱花或酸辣风味时，香、脆、韧便能在一口里一起出现。"
+		""
+		"&7一片苕皮卷起夜市，内容往往很丰富。&r"
+	]
+	quest.3F5FC9431EC91332.quest_subtitle: "炭火烤串"
+	quest.3F5FC9431EC91332.title: "烤苕皮串"
+	quest.40CB23ADAF8488D9.quest_desc: [
+		"酸辣粉用柔韧粉条承接醋香、辣油与鲜味，酸和辣形成鲜明开场。粉条吸味，花生等配料再带来脆感，既有顺滑，也有一口一口的口感变化。"
+		""
+		"&7一碗的热闹，往往先从香醋味开始。&r"
+	]
+	quest.40CB23ADAF8488D9.quest_subtitle: "米面主食"
+	quest.40CB23ADAF8488D9.title: "酸辣粉"
+	quest.42871FB93FC59CE3.quest_desc: [
+		"秘制烤串的配方被老板藏得很严，翻签手法却公开得很积极。炭火、调味与临场发挥一起工作，顾客刚想追问原料，老板就已经熟练地把话题转向了香气。"
+		""
+		"&7秘方不外传，香味在整条街公开巡演。&r"
+	]
+	quest.42871FB93FC59CE3.quest_subtitle: "炭火烤串"
+	quest.42871FB93FC59CE3.title: "秘制烤串"
+	quest.4464B3AC7C380516.quest_desc: [
+		"&6茶饮 · 红茶的颜色从哪里来&r"
+		"这款模组饮品适合从‘冰红茶’这个类别来认识。红茶制作中的关键变化是茶叶成分的酶促氧化，它参与形成较深的叶色、茶汤颜色与特有香气；英文 Black Tea 通常对应中文的红茶。"
+		""
+		"传统说法有时称红茶为‘全发酵茶’，但不能把这个词直接理解成酵母酿酒。把红茶冷却，再配合甜味或果香，就能构成冰茶风格；‘劲凉’是这个游戏物品的名称，并非固定的茶叶品种。"
+	]
+	quest.4464B3AC7C380516.quest_subtitle: "清凉饮品"
+	quest.4464B3AC7C380516.title: "劲凉冰红茶"
+	quest.449AD4ED87F8B387.quest_desc: [
+		"糖醋里脊的酸甜汁包住肉条，再铺到米饭上，便多了一份干湿交错的乐趣。里脊外层的酥感与饭粒的柔软互相映衬，趁酱汁刚刚挂牢时上桌尤其有精神。"
+		""
+		"&7先夹一块肉，再决定这顿饭要不要矜持。&r"
+	]
+	quest.449AD4ED87F8B387.quest_subtitle: "米面主食"
+	quest.449AD4ED87F8B387.title: "糖醋里脊盖饭"
+	quest.44A2B26E4EE3E1CC.quest_desc: ["我箱子里那几个会发光的苹果呢？等一下，你刚撤回了什么？"]
+	quest.44A2B26E4EE3E1CC.quest_subtitle: "拼盘与整盘点心"
+	quest.44A2B26E4EE3E1CC.title: "附魔金苹果拼盘"
+	quest.44A78F0704AF4860.quest_desc: [
+		"Use a multi-fluid tank to store up to eight different fluids in one structure."
+		"Use a smart fluid pipe to filter the output when a downstream machine needs a specific fluid."
+	]
+	quest.44A78F0704AF4860.title: "Multi-Fluid Tank"
+	quest.44E06C5FFEA7BC64.quest_desc: ["第一张照片还挺蓬松。等大家选好滤镜，已经可以当两道菜发了。"]
+	quest.44E06C5FFEA7BC64.quest_subtitle: "甜点小食"
+	quest.44E06C5FFEA7BC64.title: "龙舒芙蕾"
+	quest.469578481D7244FC.quest_desc: [
+		"Craft a Cat Filter with two Cat Pellets and a piece of wool. Right-click a Wish Adoption Box with it to clear the previous settings and import the offer's NOW or MAX ranges."
+		"Use the filter to find matching pancakes in your stock. A locked offer lets you keep using the same settings."
+	]
+	quest.469578481D7244FC.title: "Filter Matching Pancakes"
+	quest.47007E786EA1F7E7.quest_desc: [
+		"麻辣香锅盖饭把多种菜料的香辣滋味铺在米饭上，干香调味与饭粒的柔软相互衬托。荤素、脆嫩与浓淡搭得好，丰富配料就能在一份主食里各有位置。"
+		""
+		"&7香锅负责热闹，米饭负责让热闹有个着落。&r"
+	]
+	quest.47007E786EA1F7E7.quest_subtitle: "米面主食"
+	quest.47007E786EA1F7E7.title: "麻辣香锅盖饭"
+	quest.47DEF5747238D6A6.quest_desc: [
+		"迷之烤串把夜市的随机性串得明明白白，每一口都像刚打开一只还没写说明的补给箱。老板神色淡定，围观群众热情，你决定先看看谁愿意当开箱嘉宾。"
+		""
+		"&7主打一个缘分烹饪，体验由食客亲自解锁。&r"
+	]
+	quest.47DEF5747238D6A6.quest_subtitle: "炭火烤串"
+	quest.47DEF5747238D6A6.title: "迷之烤串"
+	quest.47E004684F07DCF0.quest_desc: [
+		"回锅肉先把猪肉煮到适合切片，再回锅煸炒出脂香，与豆瓣等调味融合。肉片边缘略卷、肥瘦相衬，配上青蒜或椒类，就有咸鲜浓香的家常气质。"
+		""
+		"&7回锅这两个字，把关键工序写得明明白白。&r"
+	]
+	quest.47E004684F07DCF0.quest_subtitle: "风味热菜"
+	quest.47E004684F07DCF0.title: "回锅肉"
+	quest.48185001395B0D22.quest_desc: [
+		"番茄炒蛋盖饭的灵魂，是让番茄汁顺着嫩蛋流进饭粒。番茄的酸甜打开胃口，鸡蛋增加柔软口感，米饭接住汤汁；一份盖饭里，配菜与主食已经谈好了合作。"
+		""
+		"&7评价标准很朴素：最后一口饭也要有汁。&r"
+	]
+	quest.48185001395B0D22.quest_subtitle: "米面主食"
+	quest.48185001395B0D22.title: "番茄炒蛋盖饭"
+	quest.484B9E208ED67E45.quest_desc: [
+		"土豆切薄后更易烤出表面焦香，也更容易挂住椒盐与香料。片的厚薄决定脆或绵的倾向，穿串时留出适当空间，能让两面受热更均匀。"
+		""
+		"&7土豆的夜市兼职，一根通常只是起步。&r"
+	]
+	quest.484B9E208ED67E45.quest_subtitle: "炭火烤串"
+	quest.484B9E208ED67E45.title: "烤土豆片串"
+	quest.486877B828AEBA7B.quest_desc: [
+		"凉拌折耳根突出根茎的脆与鲜明草本香气，醋、辣椒和其他调味把它调成酸辣爽口。切段后更容易拌匀，让独特风味直接而清楚地呈现。"
+		""
+		"&7一盘很有主见的凉菜，拥护者的筷子也很坚定。&r"
+	]
+	quest.486877B828AEBA7B.quest_subtitle: "凉拌小菜"
+	quest.486877B828AEBA7B.title: "凉拌折耳根"
+	quest.494B7B8E3CABFF4B.quest_desc: ["饮食记录写了「晚餐，沙拉一份」。教练点了赞。还好不用上传付款截图。"]
+	quest.494B7B8E3CABFF4B.quest_subtitle: "大盘宴席"
+	quest.494B7B8E3CABFF4B.title: "黄金沙拉"
+	quest.4BB30CC9E58B8DA1.quest_desc: [
+		"末影珍珠穿成串，摊主宣布今天提供高机动主题夜宵。食客听完先看签子，再看目的地方向，只有老板依旧从容地补了一句：本摊支持边走边吃的想象力。"
+		""
+		"&7一根串的旅行欲，可能比背包里的地图还强。&r"
+	]
+	quest.4BB30CC9E58B8DA1.quest_subtitle: "炭火烤串"
+	quest.4BB30CC9E58B8DA1.title: "烤末影珍珠串"
+	quest.4CB7157D17FDB862.quest_desc: [
+		"&6Highball · 威士忌与苏打水&r"
+		"嗨棒是 Highball 的音译。广义上它是一类烈酒搭配较多无酒精调和饮料的长饮；在日本饮酒文化中，‘嗨棒’尤其常指威士忌、冰与苏打水的组合。"
+		""
+		"这种组合把木桶风味放进带气泡的清爽口感里，杯中的冰也会同时影响温度与稀释程度。它和使用汤力水的金汤力不同：普通苏打水没有汤力水那样标志性的奎宁苦味。"
+	]
+	quest.4CB7157D17FDB862.quest_subtitle: "调制鸡尾酒"
+	quest.4CB7157D17FDB862.title: "嗨棒"
+	quest.4D00B92183CC77A9.quest_desc: [
+		"米粒吸水受热，淀粉逐渐糊化，生米便从坚硬变得柔软。水量决定干湿，米的品种影响黏性；一碗白饭看似安静，却能接住炒菜、卤汁和整桌人的胃口。"
+		""
+		"&7盖饭家族的公共地基，朴素但谁也绕不开。&r"
+	]
+	quest.4D00B92183CC77A9.quest_subtitle: "米面主食"
+	quest.4D00B92183CC77A9.title: "米饭"
+	quest.523627B0F4D08B66.quest_desc: [
+		"菌菇烤制时逐渐失水，鲜香与表面调味更集中。厚薄接近的菇块一起穿串，能让熟成速度更均匀，最后保留一点多汁感，便有软嫩与烤香的配合。"
+		""
+		"&7素串也能很有主角气场，尤其是在刚出炉时。&r"
+	]
+	quest.523627B0F4D08B66.quest_subtitle: "炭火烤串"
+	quest.523627B0F4D08B66.title: "烤蘑菇串"
+	quest.53153E4E64C9C259.quest_desc: [
+		"鸡中翅肉与皮贴合，适合在烤架上形成皮香与肉汁的对照。穿串让翻面方便，刷料再把调味铺匀，表面香、内部嫩，便是这份小食很踏实的追求。"
+		""
+		"&7看着规规矩矩，拿到手里就很难分心。&r"
+	]
+	quest.53153E4E64C9C259.quest_subtitle: "炭火烤串"
+	quest.53153E4E64C9C259.title: "烤中翅串"
+	quest.548CDC62864FA63C.quest_desc: [
+		"Connect an FE power supply by cable and install the pump in a pipe line. Its arrow points toward the outlet. Use a wrench to reverse the flow."
+		"Test it in an existing water line with the power on and off, then adjust its strength as needed."
+	]
+	quest.548CDC62864FA63C.title: "Electric Pump"
+	quest.54E4A75774A52E37.quest_desc: ["金苹果可以摆成金苹果拼盘，也能与金胡萝卜、闪烁的西瓜片拌成黄金沙拉。摆盘之前，先忍住咬一口的冲动。"]
+	quest.54E4A75774A52E37.quest_subtitle: "黄金菜 · 果盘用料"
+	quest.54E4A75774A52E37.title: "金苹果"
+	quest.560D71D953FF4A1C.quest_desc: [
+		"Put the valve in line with the pipe and toggle a lever to see when flow starts and stops."
+		"Place a valve on a machine's own branch when you want to pause its supply."
+	]
+	quest.560D71D953FF4A1C.title: "Redstone Fluid Valve"
+	quest.56390498EF4FD079.quest_desc: [
+		"青椒炒鱿鱼须把椒类的清香与鱿鱼的弹韧配在一起。切形和受热时间都影响口感，快炒到适口，再让调味汁轻轻挂住，鲜香与咬劲就都能保留。"
+		""
+		"&7一口脆、一口弹，筷子很容易继续下一轮。&r"
+	]
+	quest.56390498EF4FD079.quest_subtitle: "风味热菜"
+	quest.56390498EF4FD079.title: "青椒炒鱿鱼须"
+	quest.5852FC457219989D.quest_desc: ["一根竹签，一条虫。老板非说这是大份，因为它胖。"]
+	quest.5852FC457219989D.quest_subtitle: "果串与糖衣"
+	quest.5852FC457219989D.title: "猪儿虫串"
+	quest.58C6F2946D28B03E.quest_desc: [
+		"骨肉相连把鸡肉与软骨等搭配，重点在软嫩肉感与脆韧咬感的交替。切块和穿串保持均匀，烤香与调味才能充分覆盖，让同一口里有两种不同质地。"
+		""
+		"&7软与脆轮流登场，名字把搭档关系交代得很清楚。&r"
+	]
+	quest.58C6F2946D28B03E.quest_subtitle: "炭火烤串"
+	quest.58C6F2946D28B03E.title: "烤骨肉相连串"
+	quest.593FC267A686CEC3.quest_desc: [
+		"鱿鱼须烤串用弹韧质地接住酱香与炭火香，须的形状又让表面更容易挂料。受热时间要合适，既保留咬劲，也避免失去鲜嫩，入口才有弹而不硬的节奏。"
+		""
+		"&7一边烤一边卷，出场自带一点海边夜市的气氛。&r"
+	]
+	quest.593FC267A686CEC3.quest_subtitle: "炭火烤串"
+	quest.593FC267A686CEC3.title: "烤鱿鱼须串"
+	quest.5A2F0B77F515F0E0.quest_desc: [
+		"滑蛋牛肉把嫩牛肉与柔软蛋液配成一道菜。蛋液受热后逐渐凝固，掌握火候便能保留滑润质感；牛肉的香与鸡蛋的柔互相衬托，很适合搭热饭。"
+		""
+		"&7嫩和滑分别上岗，再一起完成这道菜。&r"
+	]
+	quest.5A2F0B77F515F0E0.quest_subtitle: "风味热菜"
+	quest.5A2F0B77F515F0E0.title: "滑蛋牛肉"
+	quest.5B2EA8DCC90779AE.quest_desc: [
+		"&6中国贵州 · 酱香型白酒&r"
+		"贵州茅台酒以高粱、小麦和水为原料，生产涵盖制曲、制酒、贮存与勾兑。高温制曲、堆积发酵和蒸馏等环节，共同参与形成它的酱香风格。"
+		""
+		"‘酱香’是对白酒香型的命名，并不是往酒里加入酱油。这里的‘勾兑’也有明确的工艺含义：将不同基酒进行组合，使成品风格协调稳定；单凭这个词，不能判断一瓶酒的好坏。"
+	]
+	quest.5B2EA8DCC90779AE.quest_subtitle: "世界名酒"
+	quest.5B2EA8DCC90779AE.title: "飞天茅台"
+	quest.5B44B965E7D99B83.quest_desc: ["这条虫在下界能吃三席，切进刺身、下锅挂焦糖，或者拿米饭接一份焦糖盖饭。糖罐和饭碗可以先摆好，让主角自己选。"]
+	quest.5B44B965E7D99B83.quest_subtitle: "猪儿虫 · 下界食材"
+	quest.5B44B965E7D99B83.title: "下界猪儿虫"
+	quest.5BD496F226150588.quest_desc: [
+		"羊肉串借炭火烤出脂香与表面焦香，肥瘦相间的小块能让口感更丰富。盐、孜然或辣椒等调味衬出肉味，翻烤均匀，香气就能一层层展开。"
+		""
+		"&7肉香一散开，夜市的方向就很清楚了。&r"
+	]
+	quest.5BD496F226150588.quest_subtitle: "炭火烤串"
+	quest.5BD496F226150588.title: "烤羊肉串"
+	quest.5C6A2CCBC53D0A95.quest_desc: [
+		"黏液串在烤架上显得很有弹性管理意识，主厨一翻面，整根签的气氛都跟着活跃。老板说这是口感创新，你看了看盘子，决定先确认它会不会自己跳着结账。"
+		""
+		"&7别人烤串看熟度，这串还得看动静。&r"
+	]
+	quest.5C6A2CCBC53D0A95.quest_subtitle: "炭火烤串"
+	quest.5C6A2CCBC53D0A95.title: "烤黏液串"
+	quest.5E2B4C7604496481.quest_desc: [
+		"地三鲜盖饭把茄子、土豆与青椒的不同质地放在白饭上。茄子吸汁、土豆绵香、青椒清爽，浓味酱汁再将三种口感连接起来，素菜也能很有主菜气场。"
+		""
+		"&7三位素食选手，联手承包一整碗饭。&r"
+	]
+	quest.5E2B4C7604496481.quest_subtitle: "米面主食"
+	quest.5E2B4C7604496481.title: "地三鲜盖饭"
+	quest.5F1EA034DAC63E47.quest_desc: [
+		"刺身重在食材本味、切片形态与入口质感。切法会改变咀嚼时纤维断开的方式，适当厚薄能让鲜味与弹性一起表现出来，少量佐料则负责衬托。"
+		""
+		"&7刀工很安静，细节全留在口感里。&r"
+	]
+	quest.5F1EA034DAC63E47.quest_subtitle: "风味热菜"
+	quest.5F1EA034DAC63E47.title: "刺身"
+	quest.61AF79D54795540B.quest_desc: [
+		"卤肉饭把细切肉与卤汁浇在白饭上，脂香、酱香与米香很容易融合。肉块的大小影响入口的软糯，卤汁的浓淡则决定拌饭的滋味，一碗里细节不少。"
+		""
+		"&7饭粒把卤汁接稳，满足感就有了基本盘。&r"
+	]
+	quest.61AF79D54795540B.quest_subtitle: "大盘宴席"
+	quest.61AF79D54795540B.title: "卤肉饭"
+	quest.6303EFC88F707A07.quest_desc: [
+		"回锅肉盖饭把豆瓣酱香、肉片脂香与白饭放在一起。肉片煸出的香气与酱汁被饭粒接住，配菜再带来脆感，浓味小炒便成了一份分工完整的主食。"
+		""
+		"&7饭是配角，续饭的人通常很多。&r"
+	]
+	quest.6303EFC88F707A07.quest_subtitle: "米面主食"
+	quest.6303EFC88F707A07.title: "回锅肉盖饭"
+	quest.662723EF0CEBDEE0.quest_desc: ["糖壳挺脆。有人问里面什么口感，这条评论先跳过。"]
+	quest.662723EF0CEBDEE0.quest_subtitle: "风味热菜"
+	quest.662723EF0CEBDEE0.title: "焦糖下界猪儿虫"
+	quest.669B767609A8B49E.quest_desc: ["冰淇淋归你，蛋壳归我。发截图的时候记得把勺子裁掉。"]
+	quest.669B767609A8B49E.quest_subtitle: "大盘宴席"
+	quest.669B767609A8B49E.title: "龙蛋冰淇淋"
+	quest.6770A7FB2F78CF8F.quest_desc: ["习惯性备注了「少饭，多加浇头」。现在撤回还来得及吗？"]
+	quest.6770A7FB2F78CF8F.quest_subtitle: "米面主食"
+	quest.6770A7FB2F78CF8F.title: "焦糖下界猪儿虫盖饭"
+	quest.698C6DE54714B3DD.quest_desc: [
+		"Power the pump through a shaft or cogwheel. Its arrow points toward the outlet. Use a wrench to reverse the flow."
+		"Higher RPM increases throughput. In this pack, a mechanical pump reaches up to 16 blocks on either side."
+	]
+	quest.698C6DE54714B3DD.title: "Mechanical Pump"
+	quest.6C39CFF19C142416.quest_desc: [
+		"馒头靠面团发酵产生气体，蒸制时固定出蓬松结构。揉面和发酵共同影响细腻程度，做得好的馒头有淡淡麦香，配咸菜、夹肉、切片再烤都能胜任。"
+		""
+		"&7基础面点的职业资格证，后续发展空间相当大。&r"
+	]
+	quest.6C39CFF19C142416.quest_subtitle: "面点小吃"
+	quest.6C39CFF19C142416.title: "馒头"
+	quest.6D34C082E2F1A905.quest_desc: [
+		"旅途再远，也要给自己留一个落脚的地方。"
+		""
+		"先在&b移动厕所&r设置出生点，随后离开几步，为自己调一杯&6长岛冰茶&r。"
+		"举杯，喝下它。听听命运会给你怎样的回响。"
+		""
+		"&8有些地方，你以为只是路过。&r"
+	]
+	quest.6D34C082E2F1A905.quest_subtitle: "一杯敬远方，一杯敬来处。"
+	quest.6D34C082E2F1A905.title: "宿命的回响"
+	quest.6D5D65279F5DDD2D.quest_desc: [
+		"面筋利用小麦蛋白形成韧性结构，烤制后很适合吸附酱汁与香料。表面有烤香，内部有弹韧咬感，层次和挂味能力使它成为很有存在感的素串。"
+		""
+		"&7肉串还在讨论分量，它已经把酱汁抓得很牢。&r"
+	]
+	quest.6D5D65279F5DDD2D.quest_subtitle: "炭火烤串"
+	quest.6D5D65279F5DDD2D.title: "烤面筋串"
+	quest.6E0A05336ED3EAB3.quest_desc: ["筷子敲上去挺响的。我先吃别的，这盘解冻了叫我。"]
+	quest.6E0A05336ED3EAB3.quest_subtitle: "大盘宴席"
+	quest.6E0A05336ED3EAB3.title: "寒带风味刺身"
+	quest.6EACA26E337B746E.quest_desc: ["刚才还有一块肉。我才拿起筷子，怎么就对我关闭访问了？"]
+	quest.6EACA26E337B746E.quest_subtitle: "米面主食"
+	quest.6EACA26E337B746E.title: "薄荷酱汁潜影贝质盖饭"
+	quest.6EF5438A54482B40.quest_desc: [
+		"&6冰茶 · 从热茶到冷饮&r"
+		"冰红茶以红茶茶汤为基础，冷却或加冰后饮用，甜味与柑橘风味都是常见变化。‘冰’描述温度，‘红茶’描述茶类；它与名字里有‘冰茶’的长岛鸡尾酒并不是同一种饮品。"
+		""
+		"这一杯还带有模组的‘肘击’趣味效果。那是游戏赋予物品的设定，不能当作现实茶饮的作用。认识现实冰茶时，关注茶底、糖与果汁等配料，比从游戏效果推断饮料特点更准确。"
+	]
+	quest.6EF5438A54482B40.quest_subtitle: "清凉饮品"
+	quest.6EF5438A54482B40.title: "冰红茶"
+	quest.702A02EB5C95C366.quest_desc: ["咱仨吃饭，你老给谁添筷子呢？"]
+	quest.702A02EB5C95C366.quest_subtitle: "米面主食"
+	quest.702A02EB5C95C366.title: "灵魂炒肉盖饭"
+	quest.71C8ABFAB74775FA.quest_desc: [
+		"&6东欧谷物饮品 · 面包也能成为风味起点&r"
+		"格瓦斯（Kvass）是一类与谷物、面包发酵有关的传统饮品，黑麦面包是常见原料之一。烘烤过的谷物带来面包皮与麦香，发酵则为它增加酸味和轻微气泡感。"
+		""
+		"格瓦斯的配方与工艺并不统一：自然发酵品和工业化调配饮料可能有明显差别，酒精含量也会随产品变化。因此，不能把所有格瓦斯都认作无酒精汽水，也不能仅凭颜色把它当成啤酒。"
+	]
+	quest.71C8ABFAB74775FA.quest_subtitle: "世界名酒"
+	quest.71C8ABFAB74775FA.title: "格瓦斯"
+	quest.727F64CE25705B6F.quest_desc: ["鱼确实新鲜。评论区都在问同一个问题：下界哪来的水？"]
+	quest.727F64CE25705B6F.quest_subtitle: "大盘宴席"
+	quest.727F64CE25705B6F.title: "下界风味刺身"
+	quest.74FE7231B4DD6F90.quest_desc: [
+		"地三鲜常以茄子、土豆、青椒组合成菜。土豆的绵、茄子的软与青椒的脆彼此区分，调味汁再把三者联系起来，素菜也能有很充足的香气和口感。"
+		""
+		"&7三种食材，各自管好一份鲜。&r"
+	]
+	quest.74FE7231B4DD6F90.quest_subtitle: "风味热菜"
+	quest.74FE7231B4DD6F90.title: "地三鲜"
+	quest.784B35DFC7E0F8E2.quest_desc: [
+		"肥牛切薄，才好用滚汤迅速烫熟。蘑菇添鲜，辣椒提味，牛肉捞起来还得带一勺汤。"
+		"沙金工艺这锅用熔融金打底。伙计，结账前先把锅底过个秤。"
+	]
+	quest.784B35DFC7E0F8E2.quest_subtitle: "黄金菜 · 整合包特色"
+	quest.784B35DFC7E0F8E2.title: "金汤肥牛"
+	quest.788D5C9711E828F2.quest_desc: [
+		"五花肉串利用肥瘦相间的结构，烤时脂肪逐渐融出，边缘也形成焦香。表面略脆、内部仍有柔软，配一点椒香与孜然，就很能体现炭烤的魅力。"
+		""
+		"&7烤架上的滋啦声，是它很会用的一种广告。&r"
+	]
+	quest.788D5C9711E828F2.quest_subtitle: "炭火烤串"
+	quest.788D5C9711E828F2.title: "烤五花肉串"
+	quest.7A8C6CAC2D82F41C.quest_desc: ["我知道刺身是什么意思。借个锅，我有自己的吃法。"]
+	quest.7A8C6CAC2D82F41C.quest_subtitle: "风味热菜"
+	quest.7A8C6CAC2D82F41C.title: "下界猪儿虫刺身"
+	quest.7AA6F49CDAC12B2C.quest_desc: [
+		"Join tank blocks to increase capacity. A connected tank holds one fluid type."
+		"In Survival, pump fluid in through a pipe. Use a wrench to open the window and watch the level rise."
+	]
+	quest.7AA6F49CDAC12B2C.title: "Fluid Tanks"
+	quest.7BB5ED3E1B3F2654.quest_desc: [
+		"红烧牛肉通过煎炒、调味与较长时间的炖煮，把肉块做得酱香浓郁。适合炖的部位带些筋膜，慢慢煮软后口感更丰富，最后收汁把味道牢牢挂在肉上。"
+		""
+		"&7小火负责耐心，大块牛肉负责回报。&r"
+	]
+	quest.7BB5ED3E1B3F2654.quest_subtitle: "风味热菜"
+	quest.7BB5ED3E1B3F2654.title: "红烧牛肉"
+	quest.7C496208C0D88D70.quest_desc: [
+		"折耳根炒肉把折耳根鲜明的草本气味与肉香组合起来，根茎的脆感又能调节肉片的柔嫩。翻炒时间合适，既保留个性，也让调味与脂香把整盘联系起来。"
+		""
+		"&7喜欢它的人，闻到锅气就知道该添饭了。&r"
+	]
+	quest.7C496208C0D88D70.quest_subtitle: "风味热菜"
+	quest.7C496208C0D88D70.title: "折耳根炒肉"
+	quest.7DE613FA40AFF7C1.quest_desc: ["点的时候以为「龙蛋」只是个菜名。直到朋友发消息问，展示架上怎么空了。"]
+	quest.7DE613FA40AFF7C1.quest_subtitle: "大盘宴席"
+	quest.7DE613FA40AFF7C1.title: "龙蛋煲"
+	quest.7E8B034A425CB03E.quest_desc: [
+		"&6中式饮品 · 乌梅的酸与桂花的香&r"
+		"酸梅汤常以乌梅为核心，搭配山楂、冰糖等熬煮，有些配方还会加入陈皮、甘草或桂花。它是煮制后过滤得到的饮品，并不是把新鲜梅子直接榨成果汁。"
+		""
+		"乌梅与山楂构成酸味骨架，糖用来调节酸甜，桂花则增加花香。各家配方和浓淡都有差别，因此‘酸梅汤’描述的是一类中式风味饮品，不是一张全国统一的配料表。"
+	]
+	quest.7E8B034A425CB03E.quest_subtitle: "清凉饮品"
+	quest.7E8B034A425CB03E.title: "酸梅汤"
+	quest.8C089B0D70FA4526.quest_desc: [
+		"Mix a Cat Strip and fish in a Mechanical Mixer to make Breeding Cat Food. Put two adult Cat Pancakes and the food in a Basic Breeding Box to get a kitten pancake in about two minutes."
+		"Hold Shift in the breeding screen to compare the parents' stat limits. Choose parents close to your target ranges. Stat-specific breeding food favors inheritance of that stat, so Luck Breeding Cat Food passes down the higher parental Luck."
+	]
+	quest.8C089B0D70FA4526.title: "Breed Cat Pancakes"
+	quest.9F9C980BE1414BD6.quest_desc: [
+		"Install a smart fluid pipe on an outlet branch. Use a container holding the required fluid to set its filter."
+		"Set it to water and then test the branch with a separate source of another fluid."
+	]
+	quest.9F9C980BE1414BD6.title: "Smart Fluid Pipe"
+	quest.B815E9F22F894C18.quest_desc: [
+		"Check the reward preview in the Wish Adoption Box. If it shows another accessory, complete the current offer while it is unlocked to reroll, or craft another box. Lock the offer when Golden Kimi appears."
+		""
+		"This epic trade checks four stats. Each must be inside its displayed range. NOW checks current base stats. Raise a low stat with the corresponding stat cat can, and check the upper end of the range before feeding. MAX checks stat limits. Screen your pancakes or breed new ones for those ranges."
+	]
+	quest.B815E9F22F894C18.title: "Find a Golden Kimi Offer"
+	quest.C580194E2955402B.quest_desc: [
+		"Place a water source with a bucket and face an open pipe end into it. Build a short line from the source through the pump and into the tank."
+		"Power the pump. Check off this task after the tank starts filling. If nothing moves, check the source, pipe connections, pump arrow and rotation."
+	]
+	quest.C580194E2955402B.title: "Pump Water into a Tank"
+	quest.CECB70D60E704EED.quest_desc: [
+		"Right-click the item drain with a water bucket to empty it into the drain's buffer. Pump that water into a tank."
+		"For automation, feed filled containers in from the side on a belt and collect the emptied containers."
+	]
+	quest.CECB70D60E704EED.title: "Item Drain"
+	quest.D0406F800FD142E4.quest_desc: [
+		"Build a line from an item drain through a pump, a tank and a second pump to a spout. Both pumps should point toward the spout."
+		"Empty one water bucket into the drain, then place the empty bucket on the depot below the spout. Check off the task once you collect the refilled bucket. One bucket is 1,000 mB."
+	]
+	quest.D0406F800FD142E4.title: "From Bucket to Bucket"
+	quest.D1D367B18EEC4F75.quest_desc: [
+		"Put one interface on the moving contraption with its tank and connect the stationary interface to your pipe network. Face the two interfaces toward each other with a gap of one or two blocks."
+		"When they engage, a pump on the stationary side can fill or drain the contraption."
+	]
+	quest.D1D367B18EEC4F75.title: "Portable Fluid Interface"
+	quest.E30FA6C5A70445FC.quest_desc: [
+		"Supply water to the spout through a pipe and pump. Put a depot or belt directly below it."
+		"Try filling an empty bucket. For other items, check JEI for the fluid, amount and input item."
+	]
+	quest.E30FA6C5A70445FC.title: "Spout"
+	quest.F530068F395C4431.quest_desc: [
+		"Craft an Adoption Box from a ring of eight Cardboard. Add a sheet of paper, two emeralds and another Cardboard to craft a Wish Adoption Box."
+		"Place it and right-click to see which Cat Pancake it wants and which accessory it offers."
+	]
+	quest.F530068F395C4431.title: "Wish Adoption Box"
+	quest.F8020BB28CB34B91.quest_desc: [
+		"Put a packager on a tank and pulse it with redstone to make a fluid package that moves like an item."
+		"Feed the package into another packager to unpack it. Check that the destination can accept the fluid and has room for the whole package."
+	]
+	quest.F8020BB28CB34B91.title: "Fluid Packager"
+	quest.FCDB496959994DA6.quest_desc: [
+		"Tap a cat with Create's Cardboard Sword and pick up the Cat Pancake it drops. Hover over the pancake to inspect its current stats and stat limits."
+		"Keep a few pancakes on hand so you can compare them when you find a Golden Kimi offer."
+	]
+	quest.FCDB496959994DA6.title: "Gather Cat Pancakes"
+	task.735F089ED4CB16A2.title: "饮下长岛冰茶，听见命运的回响"
+	task.D2BECBCC65E44879.title: "Collect the refilled water bucket"
+}
