@@ -93,6 +93,7 @@
 				"0E458E5A8CCB6B5F"
 				"316E2897CDCA17EA"
 			]
+			dependency_requirement: "one_completed"
 			entity_vis_size: 1.0f
 			ftbquestsentityvis_icon: {
 				cycle_seconds: 0.0f
@@ -136,7 +137,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "'minecraft:villager'"
+				to_observe: "minecraft:villager"
 				type: "observation"
 			}]
 			x: -2.5d

@@ -281,6 +281,8 @@
 		"可以真的控制时间的轴承"
 		""
 		"输入应力超过&e280000 su&r推动时间流动"
+		""
+		"（大约两个9级锅炉）"
 	]
 	quest.1B285BB9835B53F4.quest_subtitle: "驾驭时间"
 	quest.1CC5BACAAF0F1188.quest_desc: [""]
@@ -979,6 +981,7 @@
 	quest.6EF5438A54482B40.quest_desc: ["&eMan！！！&r"]
 	quest.6EF5438A54482B40.quest_subtitle: "孩子们"
 	quest.6EF5438A54482B40.title: "冰红茶"
+	quest.6FA740D64D0DF725.quest_subtitle: "真的不是兔子屎"
 	quest.7004A230BB685A7D.quest_subtitle: "挑粪专用工具"
 	quest.702A02EB5C95C366.quest_desc: ["吃这碗饭总觉得身边很热闹"]
 	quest.702A02EB5C95C366.quest_subtitle: "米面主食"

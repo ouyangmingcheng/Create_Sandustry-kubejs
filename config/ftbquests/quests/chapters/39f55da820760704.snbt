@@ -16,7 +16,7 @@
 				item: { count: 1, id: "createsandustry:moonhop" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -39,6 +39,18 @@
 				type: "item"
 			}]
 			x: -1.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "172E44159B54639F"
+			tasks: [{
+				id: "421B9659A43245BE"
+				item: { components: { "minecraft:custom_data": { CapturedEntity: { id: "minecraft:rabbit" }, CapturedEntityDescId: "entity.minecraft.rabbit" } }, count: 1, id: "create_biotech:large_cardboard_box" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 3.0d
 			y: 0.0d
 		}
 	]

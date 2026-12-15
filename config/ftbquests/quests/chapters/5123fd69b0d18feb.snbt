@@ -153,6 +153,7 @@
 			tasks: [{
 				id: "22E0CADE5184F236"
 				item: { components: { "minecraft:custom_data": { CapturedEntity: { id: "minecraft:spider" }, CapturedEntityDescId: "entity.minecraft.spider" } }, count: 1, id: "create_biotech:large_cardboard_box" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: 7.5d
