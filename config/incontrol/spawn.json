@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "when": "onjoin",
+    "firstjoin": true,
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:bogged",
+      "minecraft:pillager",
+      "minecraft:illusioner",
+      "minecraft:evoker",
+      "minecraft:witch",
+      "minecraft:blaze",
+      "minecraft:breeze",
+      "minecraft:ghast",
+      "minecraft:guardian",
+      "minecraft:elder_guardian",
+      "minecraft:shulker",
+      "minecraft:warden",
+      "minecraft:wither",
+      "minecraft:ender_dragon",
+      "minecraft:snow_golem",
+      "minecraft:llama",
+      "minecraft:trader_llama",
+      "illagerinvasion:alchemist",
+      "illagerinvasion:archivist",
+      "illagerinvasion:firecaller",
+      "illagerinvasion:invoker",
+      "illagerinvasion:marauder",
+      "illagerinvasion:necromancer",
+      "illagerinvasion:provoker",
+      "illagerinvasion:sorcerer",
+      "irons_artifice:gunslinger",
+      "irons_artifice:illificer",
+      "supplementaries:plunderer",
+      "supplementaries:red_merchant",
+      "touhou_little_maid:fairy",
+      "createsandustry:qunyou",
+      "createsandustry:qunyou_clone"
+    ],
+    "healthmultiply": 1.2,
+    "armoradd": 4,
+    "result": "default"
+  },
+  {
+    "when": "onjoin",
+    "firstjoin": true,
+    "scoreboardtags_all": ["csd.ranged_spawn"],
+    "healthmultiply": 1.2,
+    "armoradd": 4,
+    "result": "default"
+  }
+]
