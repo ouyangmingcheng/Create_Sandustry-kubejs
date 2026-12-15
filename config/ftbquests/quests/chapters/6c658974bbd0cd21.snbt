@@ -249,15 +249,25 @@
 			dependency_requirement: "one_completed"
 			entity_vis_size: 1.0f
 			id: "7415487007373109"
-			rewards: [{
-				amount: 1.0d
-				auto: "enabled"
-				icon: {
-					id: "jackseconomy:dollar_bill"
+			rewards: [
+				{
+					amount: 1.0d
+					auto: "enabled"
+					icon: {
+						id: "jackseconomy:dollar_bill"
+					}
+					id: "5A217331AC349BE4"
+					type: "jackseconomy:money"
 				}
-				id: "5A217331AC349BE4"
-				type: "jackseconomy:money"
-			}]
+				{
+					auto: "invisible"
+					id: "6DC29B0D63C8C04F"
+					ignore_reward_blocking: true
+					stage: "第一章"
+					team_reward: true
+					type: "gamestage"
+				}
+			]
 			shape: "placard_square"
 			size: 2.0d
 			tags: ["create"]

@@ -277,7 +277,12 @@
 	]
 	quest.1AFE45E4AD76F49E.quest_subtitle: "汤羹炖煮"
 	quest.1AFE45E4AD76F49E.title: "羊肉泡馍"
-	quest.1B285BB9835B53F4.quest_desc: ["可以真的控制时间的轴承"]
+	quest.1B285BB9835B53F4.quest_desc: [
+		"可以真的控制时间的轴承"
+		""
+		"输入应力超过&e280000 su&r推动时间流动"
+	]
+	quest.1B285BB9835B53F4.quest_subtitle: "驾驭时间"
 	quest.1CC5BACAAF0F1188.quest_desc: [""]
 	quest.1CC5BACAAF0F1188.quest_subtitle: "哪只小猫丢的"
 	quest.1CC5BACAAF0F1188.title: "妙脆角"
@@ -315,6 +320,15 @@
 	quest.2278D1EADDDB9B67.quest_subtitle: "黑色变种"
 	quest.22E306FEE379D7D1.quest_subtitle: "燃烧中的煤"
 	quest.23572A5B66110279.quest_subtitle: "你已经找到宝藏了"
+	quest.23FBEF00EF18A8AE.quest_desc: [
+		"喝下&6不详之瓶&r，获得&e不详之兆&r，进入&e村庄&r范围触发"
+		""
+		"必须至少有一个&e带有职业的村民&r"
+		""
+		"&e袭击之兆&r效果结束后开启&e袭击事件&r"
+	]
+	quest.23FBEF00EF18A8AE.quest_subtitle: "一大波掠夺者即将来临！"
+	quest.23FBEF00EF18A8AE.title: "袭击之兆"
 	quest.245E56425A19CCE9.quest_desc: [
 		"烤鱼串借鱼皮与表面调味形成香气，内部鱼肉则保留细嫩。鱼的大小和厚度影响成熟速度，受热均匀时，便能吃到表面有味、内部鲜润的层次。"
 		""
@@ -1109,6 +1123,7 @@
 	task.3366C3E5F07B0A1F.title: "观察雕刻南瓜"
 	task.379ABD031E0300B0.title: "Any #minecraft:logs"
 	task.37E2BEABB7D18BE8.title: "实现Token自由"
+	task.3814BA7AD4EB7114.title: "触发袭击之兆"
 	task.40A9E2576AC3B6E2.title: "概要"
 	task.40F27D0D02ED3F59.title: "任意植物"
 	task.4193786D2A5BA7A3.title: "有之碎片"

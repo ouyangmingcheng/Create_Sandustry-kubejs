@@ -50,7 +50,7 @@
 				auto: "invisible"
 				id: "6499EEA91E5B5856"
 				ignore_reward_blocking: true
-				stage: "第一章"
+				stage: "第二章"
 				team_reward: true
 				type: "gamestage"
 			}]

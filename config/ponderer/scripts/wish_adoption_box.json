@@ -21,7 +21,7 @@
     {
       "id": "read_offer",
       "title": {
-        "zh_cn": "看懂交易与刷新",
+        "zh_cn": "交易与刷新",
         "en_us": "Read and refresh an offer"
       },
       "steps": [

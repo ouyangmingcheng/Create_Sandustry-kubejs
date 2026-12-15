@@ -7,15 +7,39 @@
 	images: [ ]
 	order_index: 4
 	quest_links: [ ]
-	quests: [{
-		entity_vis_size: 1.0f
-		id: "6FA740D64D0DF725"
-		tasks: [{
-			id: "393711F928ABBB45"
-			item: { count: 1, id: "createsandustry:moonhop" }
-			type: "item"
-		}]
-		x: 3.0d
-		y: 0.0d
-	}]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "6FA740D64D0DF725"
+			tasks: [{
+				id: "393711F928ABBB45"
+				item: { count: 1, id: "createsandustry:moonhop" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "46DEA85ABC648C54"
+			tasks: [{
+				id: "525817149127BE60"
+				item: { count: 1, id: "createsandustry:mooncrystal" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7A36A150715A198A"
+			tasks: [{
+				id: "1F4772765A29B9A3"
+				item: { count: 1, id: "minecraft:prismarine_shard" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+	]
 }
