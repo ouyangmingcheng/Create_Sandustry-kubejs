@@ -48,7 +48,7 @@ StartupEvents.registry('item', event =>{
     //序列组装（完整）
     event.create("csd:golden_phi")
     event.create("csd:incomplete_golden_phi","create:sequenced_assembly")
-    event.create("csd:seekdeep")
+    // 金鲸在 Gun/seekdeep.js 中注册为改装件。
     event.create("csd:incomplete_seekdeep","create:sequenced_assembly")
     event.create("csd:burning_coal").burnTime(6400)
     event.create("csd:overburning_coal", "create:sequenced_assembly")

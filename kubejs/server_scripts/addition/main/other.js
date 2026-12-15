@@ -410,6 +410,22 @@ ServerEvents.recipes(event =>{
         .heatRequirement("superheated")
         .id("kirby")
     }
+    //时间轴承
+    S(
+        'create:clockwork_bearing', 
+        [
+            ' A ',
+            ' B ',
+            'CDE'
+        ], 
+        {
+            'A': '#minecraft:wooden_slabs',
+            'B': 'create:brass_casing',
+            'C': 'illagerinvasion:hallowed_gem',
+            'D': 'create:electron_tube',
+            'E': 'waystones:warp_stone'
+        }
+    ).id("csd:clockwork_bearing")
 
 })
 
