@@ -1,5 +1,6 @@
 //物品
 ServerEvents.tags('item', event => {
+    event.add('curios:feet', 'minecraft:leather_boots')
     event.add('curios:head', 'poopsky:golden_shit')
     event.add('curios:charm', 'poopsky:golden_poop')
     event.add('curios:charm', 'illagerinvasion:horn_of_sight')

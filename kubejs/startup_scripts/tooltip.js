@@ -129,6 +129,11 @@ CreateTooltipEvents.register(event => {
         'STANDARD_CREATE',
         'item.csd.horn_of_sight'
     )
+    event.addWithKey(
+        'minecraft:leather_boots',
+        'STANDARD_CREATE',
+        'item.csd.leather_boots'
+    )
     if (Platform.isLoaded('ae2') && Platform.isLoaded('ohmymeteors')) {
         event.addWithKey(
             'ae2:meteorite_compass',

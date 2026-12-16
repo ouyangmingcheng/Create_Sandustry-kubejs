@@ -23,6 +23,11 @@ StartupEvents.registry('item', event =>{
     event.create("csd:incomplete_bullet","create:sequenced_assembly")
     event.create("csd:incomplete_campfire","create:sequenced_assembly")
     event.create("csd:creative_blaze_cake_base","create:sequenced_assembly")
+    //枪械零件
+    event.create("csd:gun_barrel")
+    event.create("csd:gun_stock")
+    event.create("csd:revolver_cylinder")
+    event.create("csd:firing_mechanism")
     //普通物品
     event.create("csd:bar_of_baba_meat")
     event.create("csd:charged_amethyst_shard")

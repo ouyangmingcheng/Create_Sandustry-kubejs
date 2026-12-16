@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "irons_artifice:item/soulfire_coin_modifier"
+  },
+  "overrides": [
+    {
+      "predicate": { "csd:airborne_cursed_coin": 1 },
+      "model": "csd:item/cursed_coin"
+    },
+    {
+      "predicate": { "csd:airborne_blaze_coin": 1 },
+      "model": "csd:item/blaze_coin_modifier"
+    },
+    {
+      "predicate": { "csd:airborne_thunderfire_coin": 1 },
+      "model": "csd:item/thunderfire_coin_modifier"
+    }
+  ]
+}
