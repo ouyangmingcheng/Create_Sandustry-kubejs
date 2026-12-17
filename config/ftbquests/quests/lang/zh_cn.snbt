@@ -201,6 +201,13 @@
 	]
 	quest.1182849BC35785D9.quest_subtitle: "看来是噎着了"
 	quest.1182849BC35785D9.title: "获得沙化状态"
+	quest.1243CE16B42786D3.quest_desc: [
+		"在&6流沙中&r&e跳跃&r会&4扣血&r，"
+		"破坏流沙慢慢回到地面"
+		"穿戴&6皮革靴子&r，可以防止自己掉下流沙"
+	]
+	quest.1243CE16B42786D3.quest_subtitle: "慢慢来"
+	quest.1243CE16B42786D3.title: "小心！别动！"
 	quest.134934F0C9304DDC.quest_desc: [
 		"肉丸串把圆润肉丸放上烤架，让表面香气与内部弹嫩形成对照。翻面时让各处都受热，调味料便能均匀附着，咬开后又有肉馅本身的鲜香。"
 		""
@@ -1132,6 +1139,7 @@
 	task.40F27D0D02ED3F59.title: "任意植物"
 	task.4193786D2A5BA7A3.title: "有之碎片"
 	task.4252D20F9C507024.title: "进入海洋群系"
+	task.43551B10D07F67FB.title: "发现流沙"
 	task.44A8326F3CA48CB9.title: "概要"
 	task.4BC7DD1ED208B266.title: "使用铁砧"
 	task.503FA49F242C4545.title: "观察一只猫"

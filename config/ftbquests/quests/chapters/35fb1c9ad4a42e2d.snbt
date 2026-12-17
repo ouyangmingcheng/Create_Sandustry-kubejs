@@ -888,5 +888,36 @@
 			x: 1.5d
 			y: 3.5d
 		}
+		{
+			entity_vis_size: 1.0f
+			id: "1243CE16B42786D3"
+			size: 1.5d
+			tasks: [{
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					id: "quicksand:quicksand_bucket"
+				}
+				id: "43551B10D07F67FB"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "quicksand:quicksand"
+				type: "observation"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
 	]
 }
