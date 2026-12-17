@@ -16,20 +16,25 @@
         return false
     }
 
+    function reveal(enemies) {
+        for (let enemy of enemies) {
+            if (enemy.isAlive() && !enemy.isRemoved()) {
+                enemy.addEffect(new $MobEffectInstance($MobEffects.GLOWING, glowDuration))
+            }
+        }
+    }
+
     PlayerEvents.tick(event => {
         const player = event.player
-        if (player.isSpectator()) return
+        if (player.isSpectator() || !player.isAlive()) return
         const level = player.serverLevel()
         if (Number(level.getLevelData().getGameTime()) % refreshInterval !== 0) return
 
         const raid = level.getRaidAt(player.blockPosition())
-        if (raid == null || !raid.isActive() || raid.isOver() || !wearsHorn(player)) return
-
-        // 只刷新这场袭击的成员，也会覆盖之后生成的波次。
-        for (const raider of raid.getAllRaiders().toArray()) {
-            if (raider.isAlive() && !raider.isRemoved()) {
-                raider.addEffect(new $MobEffectInstance($MobEffects.GLOWING, glowDuration))
-            }
-        }
+        const vanilla = raid != null && raid.isActive() && !raid.isOver()
+        const enemies = global.csdDefense ? global.csdDefense.enemiesFor(player) : []
+        if ((!vanilla && !enemies.length) || !wearsHorn(player)) return
+        if (vanilla) reveal(raid.getAllRaiders().toArray())
+        reveal(enemies)
     })
 })()

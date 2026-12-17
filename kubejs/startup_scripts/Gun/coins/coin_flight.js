@@ -13,6 +13,7 @@
     const $Particles = Java.loadClass('net.minecraft.core.particles.ParticleTypes')
     const flame = $Particles.FLAME
     const spark = $Particles.ELECTRIC_SPARK
+    const gold = global.csdFireCoins.goldParticle
 
     NativeEvents.onEvent($TickPre, event => {
         const entity = event.getEntity()
@@ -55,10 +56,12 @@
             if (key === 'item.csd.cursed_coin.air') particle = purple
             else if (key === 'item.csd.blaze_coin_modifier.air') particle = flame
             else if (key === 'item.csd.thunderfire_coin_modifier.air') particle = spark
+            else if (key === 'item.csd.goldfire_coin_modifier.air') particle = gold
             else return
         } else if (coin.getTags().contains('csd.cursed_coin')) particle = purple
         else if (coin.getTags().contains('csd.blaze_coin')) particle = flame
         else if (coin.getTags().contains('csd.thunderfire_coin')) particle = spark
+        else if (coin.getTags().contains('csd.goldfire_coin')) particle = gold
         else return
 
         // SoulfireCoin.tick 在客户端沿途生成魂火，在服务端落地时再生成一次。

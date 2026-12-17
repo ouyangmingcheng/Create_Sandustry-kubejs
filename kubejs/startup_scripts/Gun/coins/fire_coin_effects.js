@@ -4,9 +4,13 @@
     const $StackModifier = Java.loadClass('io.redspace.irons_artifice.modifier.ValueStackModifier')
     const $Properties = Java.loadClass('net.minecraft.world.item.Item$Properties')
     const $HashMap = Java.loadClass('java.util.HashMap')
+    const $WeakHashMap = Java.loadClass('java.util.WeakHashMap')
     const $Tooltip = Java.loadClass('net.neoforged.neoforge.event.entity.player.ItemTooltipEvent')
     const $Translatable = Java.loadClass('net.minecraft.network.chat.contents.TranslatableContents')
     const $Pre = Java.loadClass('io.redspace.irons_artifice.api.GunShootEvent$Pre')
+    const $Impact = Java.loadClass('io.redspace.irons_artifice.api.BulletImpactEvent')
+    const $Priority = Java.loadClass('net.neoforged.bus.api.EventPriority')
+    const $SoulToken = Java.loadClass('io.redspace.irons_artifice.data.SoulToken')
     const $GunContainer = Java.loadClass('io.redspace.irons_artifice.menu.GunContainer')
     const $Components = Java.loadClass('io.redspace.irons_artifice.data.ShotComponents')
     const $Value = Java.loadClass('io.redspace.irons_artifice.data.ValueModifier')
@@ -19,21 +23,92 @@
     const $ServerPlayer = Java.loadClass('net.minecraft.server.level.ServerPlayer')
     const $FakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer')
     const $Particles = Java.loadClass('net.minecraft.core.particles.ParticleTypes')
+    const $Dust = Java.loadClass('net.minecraft.core.particles.DustParticleOptions')
+    const $Vec3 = Java.loadClass('net.minecraft.world.phys.Vec3')
     const $Sounds = Java.loadClass('io.redspace.irons_artifice.registry.IronsArtificeSounds')
     const $Source = Java.loadClass('net.minecraft.sounds.SoundSource')
 
     const penalty = new $Value(-0.75, $Operation.MULTIPLY_TOTAL)
     const blaze = 'csd.blaze_coin_redirected'
     const thunder = 'csd.thunderfire_coin_redirected'
+    const gold = 'csd.goldfire_coin_redirected'
+    const goldParticle = new $Dust($Vec3.fromRGB24(0xFFCE38).toVector3f(), 1.0)
+    const shots = new $WeakHashMap()
 
     function validPlayer(player) {
         return player instanceof $ServerPlayer && !(player instanceof $FakePlayer) && player.isAlive() && !player.isSpectator()
     }
 
-    function redirected(bullet) {
+    function redirected(bullet, allowSoul) {
         const tags = bullet.getTags()
-        return tags.contains(blaze) || tags.contains(thunder) || tags.contains('csd.cursed_coin_redirected') ||
-            bullet.getProfile().value($Components.SOUL_DAMAGE) > 0
+        return tags.contains(blaze) || tags.contains(thunder) || tags.contains(gold) || tags.contains('csd.cursed_coin_redirected') ||
+            (!allowSoul && bullet.getProfile().value($Components.SOUL_DAMAGE) > 0)
+    }
+
+    // 同枪弹丸共享 ON_HIT。记录开火时的配件和概率，延迟落雷不再读取手持物品。
+    function addLaunch(shot, id, chance, launch) {
+        const entry = { chance: chance, launch: launch }
+        let claimed = false
+        const rolled = 'csd.goldfire_roll.' + id.replace(':', '.')
+        shot.modify($Components.ON_HIT, effects => {
+            const key = shot.peek($Components.ON_HIT)
+            let plan = shots.get(key)
+            if (!plan) {
+                plan = { gold: false, entries: [] }
+                shots.put(key, plan)
+            }
+            if (id === 'csd:goldfire_coin_modifier') plan.gold = true
+            plan.entries.push(entry)
+            effects.add((level, bullet, hit, hits) => {
+                if (!(hit instanceof $EntityHit) || !(hit.getEntity() instanceof $Living)) return
+                if (plan.gold && redirected(bullet)) {
+                    // 装备金火时，每颗实际弹射的子弹都有一次新机会，穿透后不重复判定。
+                    if (bullet.getTags().contains(rolled)) return
+                    bullet.addTag(rolled)
+                } else if (claimed || redirected(bullet, id === 'csd:cursed_coin')) return
+                claimed = true
+                if (level.getRandom().nextDouble() < chance) launch(level, hit.getEntity(), bullet.getDeltaMovement())
+            })
+        })
+    }
+
+    function rollSoul(level, chance) {
+        return Math.floor(chance) + (level.getRandom().nextDouble() < chance % 1 ? 1 : 0)
+    }
+
+    // 原模组的魂火弹射会移除 SOUL_TOKEN。仅为本弹丸重抽一次，交给原生 ON_HIT 消费。
+    NativeEvents.onEvent($Priority.LOWEST, $Impact, event => {
+        if (event.isCanceled()) return
+        const hit = event.getRayTraceResult()
+        if (!(hit instanceof $EntityHit) || !(hit.getEntity() instanceof $Living)) return
+        const bullet = event.getBullet()
+        const level = bullet.getLevel()
+        if (level.isClientSide() || bullet.getTags().contains('csd.goldfire_roll.soul')) return
+        const shot = bullet.getProfile()
+        const plan = shots.get(shot.peek($Components.ON_HIT))
+        if (!plan || !plan.gold || !redirected(bullet)) return
+        const chance = shot.value($Components.SOUL_CHANCE)
+        if (chance <= 0) return
+        bullet.addTag('csd.goldfire_roll.soul')
+        const count = rollSoul(level, chance)
+        shot.components().set($Components.SOUL_TOKEN, count > 0 ? $SoulToken.available(count) : $SoulToken.spent())
+    })
+
+    // 接住回弹和金色落雷只复用弹币判定，避免再执行一遍伤害、爆炸或召雷回调。
+    function coinRolls(shot) {
+        const plan = shots.get(shot.peek($Components.ON_HIT))
+        const soul = shot.value($Components.SOUL_CHANCE)
+        return (level, target, velocity) => {
+            if (plan) {
+                for (let entry of plan.entries) {
+                    if (level.getRandom().nextDouble() < entry.chance) entry.launch(level, target, velocity)
+                }
+            }
+            if (soul > 0) {
+                const count = rollSoul(level, soul)
+                for (let i = 0; i < count; i++) $Coin.launchSoul(level, target, velocity)
+            }
+        }
     }
 
     function register(id, linesToShow, chanceForCount, launch, reduceDamage) {
@@ -60,7 +135,7 @@
                     break
                 }
             }
-            for (const line of linesToShow) {
+            for (let line of linesToShow) {
                 lines.add(index++, Text.translate(key + line))
             }
         })
@@ -71,17 +146,7 @@
             const count = new $GunContainer(shot.itemStack()).countItem(item)
             if (!count) return
             if (reduceDamage) shot.modifyValue($Components.DAMAGE, penalty)
-            const chance = chanceForCount(count)
-            // 一枪共享一次判定，散弹、穿透和弹射都不能反复刷币。
-            let claimed = false
-            shot.modify($Components.ON_HIT, effects => {
-                effects.add((level, bullet, hit, hits) => {
-                    if (claimed || !(hit instanceof $EntityHit) || !(hit.getEntity() instanceof $Living)) return
-                    if (redirected(bullet)) return
-                    claimed = true
-                    if (level.getRandom().nextDouble() < chance) launch(level, hit.getEntity(), bullet.getDeltaMovement())
-                })
-            })
+            addLaunch(shot, id, chanceForCount(count), launch)
         })
     }
 
@@ -131,7 +196,7 @@
 
     function steer(bullet, point, target) {
         const direction = target.getBoundingBox().getCenter().subtract(point)
-        const aim = target instanceof $Coin ? direction.normalize() :
+        const aim = target instanceof $Coin || bullet.getTags().contains(gold) ? direction.normalize() :
             $Utils.directionWithinCone(direction, $Coin.REDIRECT_SPREAD_DEGREES, bullet.getRandom())
         const speed = Math.min(bullet.getDeltaMovement().length(), $Coin.REDIRECT_MAX_SPEED)
         bullet.setDeltaMovement(aim.scale(speed))
@@ -150,18 +215,22 @@
         } else {
             event.setHitState($HitState.CONTINUE)
         }
-        // 当刻绘制的是来路，下一刻再增强出射段。
-        bullet.getPersistentData().putInt('csd_fire_trail_stage', stage)
-        bullet.addTag('csd.fire_coin_pending_trail')
+        // 金火回弹自行绘制轨迹，其余弹丸在下一刻增强出射段。
+        if (!bullet.getTags().contains(gold)) {
+            bullet.getPersistentData().putInt('csd_fire_trail_stage', stage)
+            bullet.addTag('csd.fire_coin_pending_trail')
+        }
         const pitch = 0.9 + 1.05 * (1 - Math.pow(0.82, stage - 1))
         level.playSound(null, point.x, point.y, point.z, $Sounds.BULLET_IMPACT_RICOCHET.get(), $Source.NEUTRAL, 2, pitch)
         level.playSound(null, point.x, point.y, point.z, $Sounds.SOULFIRE_COIN_HIT.get(), $Source.NEUTRAL, 2, pitch)
-        const sparks = bullet.getTags().contains(thunder) ? $Particles.ELECTRIC_SPARK : $Particles.FLAME
+        const sparks = bullet.getTags().contains(thunder) ? $Particles.ELECTRIC_SPARK :
+            bullet.getTags().contains(gold) ? goldParticle : $Particles.FLAME
         level.sendParticles(sparks, point.x, point.y, point.z, Math.min(32, 8 + 3 * stage), 0.18, 0.18, 0.18, 0.06)
     }
 
     global.csdFireCoins = {
         register: register, begin: begin, bounce: bounce, steer: steer, available: available, ignite: ignite,
-        validPlayer: validPlayer, redirected: redirected, blaze: blaze, thunder: thunder
+        validPlayer: validPlayer, redirected: redirected, blaze: blaze, thunder: thunder,
+        gold: gold, goldParticle: goldParticle, addLaunch: addLaunch, coinRolls: coinRolls
     }
 })()

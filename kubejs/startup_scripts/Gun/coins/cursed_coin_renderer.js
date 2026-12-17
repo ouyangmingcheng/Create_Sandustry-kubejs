@@ -26,6 +26,7 @@
         addModel('csd:airborne_cursed_coin', 'item.csd.cursed_coin.air')
         addModel('csd:airborne_blaze_coin', 'item.csd.blaze_coin_modifier.air')
         addModel('csd:airborne_thunderfire_coin', 'item.csd.thunderfire_coin_modifier.air')
+        addModel('csd:airborne_goldfire_coin', 'item.csd.goldfire_coin_modifier.air')
 
         event.registerEntityRenderer($Entities.SOUL.get(), context => {
             return new JavaAdapter($CoinRenderer, {

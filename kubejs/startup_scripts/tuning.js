@@ -41,17 +41,21 @@ ItemEvents.modification(event => {
   //基础工具数值
   event.modify('minecraft:wooden_sword', item => {
     item.setMaxDamage(5)
-    item.setAttackDamage(0)
+    item.setAttackDamage(1.5)
+  })
+
+  event.modify('minecraft:shield', item => {
+    item.setMaxDamage(100)
   })
 
   event.modify('minecraft:stone_sword', item => {
     item.setMaxDamage(13)
-    item.setAttackDamage(1)
+    item.setAttackDamage(1.5)
   })
 
   event.modify('minecraft:iron_sword', item => {
-    item.setMaxDamage(25)
-    item.setAttackDamage(2)
+    item.setMaxDamage(40)
+    item.setAttackDamage(2.5)
   })
 
   event.modify('minecraft:golden_sword', item => {

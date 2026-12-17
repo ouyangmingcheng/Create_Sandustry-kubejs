@@ -28,12 +28,13 @@
                 break
             }
         }
+        lines.add(insertAt++, Text.translate(key + 'launch'))
         if (!$Screen || !$Screen.hasControlDown()) {
             lines.add(insertAt++, Text.translate(key + 'summary'))
             lines.add(insertAt, Text.translate(key + 'ctrl'))
             return
         }
-        for (const line of ['launch', 'cost', 'heads', 'tails', 'edge', 'pity', 'prize', 'kill', 'bounty', 'blood']) {
+        for (const line of ['cost', 'heads', 'tails', 'edge', 'pity', 'prize', 'kill', 'bounty', 'blood']) {
             lines.add(insertAt++, Text.translate(key + line))
         }
     })
@@ -50,7 +51,6 @@
     const $SoulModifier = Java.loadClass('io.redspace.irons_artifice.modifier.modifiers.SoulfireCoinModifier')
     const $Utils = Java.loadClass('io.redspace.irons_artifice.utils.Utils')
     const $EntityHit = Java.loadClass('net.minecraft.world.phys.EntityHitResult')
-    const $Living = Java.loadClass('net.minecraft.world.entity.LivingEntity')
     const $Mob = Java.loadClass('net.minecraft.world.entity.Mob')
     const $GunContainer = Java.loadClass('io.redspace.irons_artifice.menu.GunContainer')
     const $Components = Java.loadClass('io.redspace.irons_artifice.data.ShotComponents')
@@ -171,28 +171,17 @@
         if (!(player instanceof $ServerPlayer) || player instanceof $FakePlayer || !player.isAlive()) return
         const shot = event.getShotProfile()
         if (!hasCoin(shot.itemStack())) return
-        let claimed = false
-        shot.modify($Components.ON_HIT, effects => {
-            effects.add((level, bullet, hit, hits) => {
-                if (claimed || !(hit instanceof $EntityHit) || bullet.getTags().contains(redirected) ||
-                    bullet.getTags().contains('csd.blaze_coin_redirected') ||
-                    bullet.getTags().contains('csd.thunderfire_coin_redirected')) return
-                const target = hit.getEntity()
-                if (!(target instanceof $Living)) return
-                claimed = true
-                if (level.getRandom().nextDouble() >= $SoulModifier.SOUL_CHANCE) return
-
-                const coin = $SoulCoin.launchSoul(level, target, bullet.getDeltaMovement())
-                coin.addTag(coinTag)
-                // 同步翻译键供客户端选择模型，空中不显示名称。
-                coin.setCustomName(Text.translate(key + 'air'))
-                coin.setCustomNameVisible(false)
-                // 弹出时尚未掷出结果，用原调轻响一次。
-                level.playSound(null, coin.getX(), coin.getY(), coin.getZ(), $ArtificeSounds.SOULFIRE_COIN_HIT.get(), $Source.NEUTRAL, 1, 1)
-                level.sendParticles(purple, coin.getX(), coin.getY(), coin.getZ(), 8, 0.2, 0.2, 0.2, 0.02)
-            })
-        })
+        global.csdFireCoins.addLaunch(shot, id, $SoulModifier.SOUL_CHANCE, launch)
     })
+
+    function launch(level, target, velocity) {
+        const coin = $SoulCoin.launchSoul(level, target, velocity)
+        coin.addTag(coinTag)
+        coin.setCustomName(Text.translate(key + 'air'))
+        coin.setCustomNameVisible(false)
+        level.playSound(null, coin.getX(), coin.getY(), coin.getZ(), $ArtificeSounds.SOULFIRE_COIN_HIT.get(), $Source.NEUTRAL, 1, 1)
+        level.sendParticles(purple, coin.getX(), coin.getY(), coin.getZ(), 8, 0.2, 0.2, 0.2, 0.02)
+    }
 
     function drawPrize(player, wallet) {
         if (player.getRandom().nextInt(100) >= 40) return false
@@ -203,12 +192,11 @@
     // 雷火串联只参加现金抽奖，余额不足时跳过，不进入掷币或击杀结算。
     global.csdFireCoins.drawCurse = player => {
         const wallet = $CuriosWallet.get(player)
-        if (!(wallet.getItem() instanceof $Wallet)) return null
+        if (!(wallet.getItem() instanceof $Wallet)) return
         const balance = $Wallet.getBalance(wallet)
-        if (balance.compareTo(stake) < 0) return null
+        if (balance.compareTo(stake) < 0) return
         $Wallet.setBalance(wallet, balance.subtract(stake))
-        const won = drawPrize(player, wallet)
-        return Text.translate(key + (won ? 'draw.win' : 'draw.miss'))
+        drawPrize(player, wallet)
     }
 
     function settle(player, bullet, hasTarget) {

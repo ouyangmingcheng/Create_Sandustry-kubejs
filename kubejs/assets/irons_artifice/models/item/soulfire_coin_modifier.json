@@ -15,6 +15,10 @@
     {
       "predicate": { "csd:airborne_thunderfire_coin": 1 },
       "model": "csd:item/thunderfire_coin_modifier"
+    },
+    {
+      "predicate": { "csd:airborne_goldfire_coin": 1 },
+      "model": "csd:item/goldfire_coin_modifier"
     }
   ]
 }

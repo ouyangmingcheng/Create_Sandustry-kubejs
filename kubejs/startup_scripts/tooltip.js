@@ -54,6 +54,14 @@ ItemEvents.modification(event => {
     event.modify('csd:eternal_flour', item => {
         item.setItemName(Text.translate('item.csd.eternal_flour').withColor(0xFF55FF))
     })
+    //雷火硬币
+    event.modify('csd:thunderfire_coin_modifier', item => {
+        item.setItemName(Text.translate('item.csd.thunderfire_coin_modifier').withColor(0xFF55FF))
+    })
+    //金火硬币
+    event.modify('csd:goldfire_coin_modifier', item => {
+        item.setItemName(Text.translate('item.csd.goldfire_coin_modifier').withColor(0xFFAA00))
+    })
     
 
     

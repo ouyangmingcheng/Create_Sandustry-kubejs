@@ -3,6 +3,7 @@
     const key = 'item.csd.thunderfire_coin_modifier.'
     const coinTag = 'csd.thunderfire_coin'
     const chainRadius = 8
+    const retargetRadius = 8
     const strikeInterval = 5
     const $WeakHashMap = Java.loadClass('java.util.WeakHashMap')
     const $Pre = Java.loadClass('io.redspace.irons_artifice.api.GunShootEvent$Pre')
@@ -10,6 +11,7 @@
     const $Impact = Java.loadClass('io.redspace.irons_artifice.api.BulletImpactEvent')
     const $Struck = Java.loadClass('net.neoforged.neoforge.event.entity.EntityStruckByLightningEvent')
     const $Living = Java.loadClass('net.minecraft.world.entity.LivingEntity')
+    const $Mob = Java.loadClass('net.minecraft.world.entity.Mob')
     const $TickPre = Java.loadClass('net.neoforged.neoforge.event.tick.EntityTickEvent$Pre')
     const $Bullet = Java.loadClass('io.redspace.irons_artifice.entity.Bullet')
     const $Priority = Java.loadClass('net.neoforged.bus.api.EventPriority')
@@ -92,16 +94,26 @@
     NativeEvents.onEvent($Priority.LOWEST, $Struck, event => {
         if (event.isCanceled()) return
         const bolt = event.getLightning()
-        const targets = struckByBolt.get(bolt)
-        if (!targets) return
+        const strike = struckByBolt.get(bolt)
+        if (!strike) return
         const target = event.getEntity()
+        // SoulfireCoin 受到伤害就会消失。跳过本次闪烁和后续落雷对空中硬币的伤害。
+        if (target instanceof $Coin) {
+            event.setCanceled(true)
+            return
+        }
         if (!(target instanceof $Living)) return
         event.setCanceled(true)
 
         // 同一道闪电可能闪烁多次。不同闪电各自独立，每道对每个生物只结算一次。
         const id = target.getId()
-        if (targets.has(id)) return
-        targets.add(id)
+        if (strike.targets.has(id)) return
+        strike.targets.add(id)
+
+        // 只在该道落雷实际劈中主目标时判定，闪烁、范围溅射和电芯电弧不重复弹币。
+        if (strike.roll && id === strike.primary && target.isAlive() && !target.isInvulnerable()) {
+            strike.roll(bolt.getLevel(), target, strike.velocity)
+        }
 
         // 仅复现 Entity.thunderHit 的基础引火与雷电伤害，跳过猪、村民、苦力怕等各自的转化逻辑。
         target.setRemainingFireTicks(target.getRemainingFireTicks() + 1)
@@ -115,20 +127,45 @@
         }
     })
 
-    // 第一击立即落雷，其余逐道跟随原目标。每个成功生成的闪电实体只判定一次联动。
-    function lightning(level, player, target, count, voltaic) {
+    // 以刚死亡的目标为中心，只在需要换目标时搜索，不穿墙、不锁定玩家或友军。
+    function nextMonster(level, player, origin) {
+        const box = origin.getBoundingBox()
+        const center = box.getCenter()
+        let nearest = null
+        let best = retargetRadius * retargetRadius
+        for (let other of level.getEntitiesWithin(box.inflate(retargetRadius))) {
+            if (!(other instanceof $Mob) || !other.isMonster() || !other.isAlive() || other.isRemoved() ||
+                other.isSpectator() || other.isInvulnerable() || !$Utils.canHarm(player, other)) continue
+            let distance = other.getBoundingBox().getCenter().distanceToSqr(center)
+            if (distance > best || !$Utils.hasLineOfSight(origin, other)) continue
+            nearest = other
+            best = distance
+        }
+        return nearest
+    }
+
+    // 每道落雷前检查当前目标，包括子弹已击杀目标的第一道。换目标不重置次数和间隔。
+    function lightning(level, player, target, count, voltaic, roll, velocity) {
         const server = level.getServer()
         function strike() {
             if (!fire.validPlayer(player) || player.isRemoved() || player.serverLevel() !== level ||
                 target.getLevel() !== level || !level.hasChunkAt(target.blockPosition())) return
-            if (target.isAlive() && (target.isRemoved() || target.isSpectator() || target.isInvulnerable() ||
-                !$Utils.canHarm(player, target))) return
+            if (target.isDeadOrDying()) {
+                target = nextMonster(level, player, target)
+                if (!target) return
+            }
+            if (!target.isAlive() || target.isRemoved() || target.isSpectator() || target.isInvulnerable() ||
+                !$Utils.canHarm(player, target)) return
             const bolt = level.createEntity('minecraft:lightning_bolt')
             if (!bolt) return
             bolt.setPos(target.getX(), target.getY(), target.getZ())
             bolt.setCause(player)
             bolt.setVisualOnly(false)
-            struckByBolt.put(bolt, new Set())
+            if (roll) {
+                bolt.setCustomName(Text.translate('entity.csd.goldfire_lightning'))
+                bolt.setCustomNameVisible(false)
+            }
+            struckByBolt.put(bolt, { targets: new Set(), primary: target.getId(), roll: roll, velocity: velocity })
             if (level.addFreshEntity(bolt) && voltaic && level.getRandom().nextDouble() < 0.5) {
                 chainLightning(level, player, target, bolt)
             }
@@ -144,7 +181,8 @@
         // 最终命中时读取整条链。每次串联只增加落雷数，不叠乘普通伤害。
         fire.begin(bullet, fire.thunder, 1, (level, projectile, hit, target, player) => {
             arc(level, chain.point, hit.getLocation())
-            lightning(level, player, target, chain.count, voltaic)
+            const roll = chain.gold ? fire.coinRolls(projectile.getProfile()) : null
+            lightning(level, player, target, chain.count, voltaic, roll, projectile.getDeltaMovement())
             fire.ignite(level, target, chain.igniteChance)
             if (chain.soul && target.isAlive()) {
                 new $SoulFire($Coin.SOUL_FIRE_TICKS).postHit(level, projectile, hit, target)
@@ -159,8 +197,11 @@
         if (tags.contains('csd.blaze_coin')) {
             chain.igniteChance = Math.min(1, chain.igniteChance + 0.5)
         } else if (tags.contains('csd.cursed_coin')) {
-            // 仅首枚诅咒硬币尝试抽奖。null 表示余额不足，本链不再尝试。
-            if (chain.drawMessage === undefined) chain.drawMessage = fire.drawCurse(player)
+            // 每枚诅咒硬币按命中时的余额独立抽奖，余额不足只跳过本枚。
+            fire.drawCurse(player)
+        } else if (tags.contains('csd.goldfire_coin')) {
+            // 串联只强化落雷，不转向玩家，也不直接发放增益。
+            chain.gold = true
         } else {
             // 原模组按 SOUL_DAMAGE 结算额外穿甲伤害。先复制，避免影响同枪其他弹丸。
             const shot = bullet.getProfile()
@@ -171,7 +212,7 @@
         }
     }
 
-    // 四种空中硬币共用 SoulfireCoin 实体。每段就近选择，实际击中后才消耗并计数。
+    // 空中硬币共用 SoulfireCoin 实体。每段就近选择，实际击中后才消耗并计数。
     function nextCoin(origin) {
         const box = origin.getBoundingBox().inflate(chainRadius)
         let best = null
@@ -245,8 +286,5 @@
             chains.remove(bullet)
         }
         fire.bounce(event, coin, chain.next || chain.target, chain.count)
-        const message = Text.translate(key + 'streak', String(chain.count))
-        if (chain.drawMessage) message.append('  ').append(chain.drawMessage)
-        player.displayClientMessage(message, true)
     })
 })()

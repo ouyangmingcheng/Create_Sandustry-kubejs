@@ -15,15 +15,17 @@
     const $Source = Java.loadClass('net.minecraft.sounds.SoundSource')
     const combos = new $WeakHashMap()
 
-    fire.register('csd:blaze_coin_modifier', ['direct', 'launch', 'damage', 'combo'],
+    fire.register('csd:blaze_coin_modifier', ['launch', 'damage', 'combo'],
         count => Math.min(1, count * 0.5), launch, true)
 
     function launch(level, target, velocity) {
-        // 随机旋转三个扇区，再独立扰动方向、水平速度和高度，避免三枚挤在一起。
+        // 按本次弹出的数量均分方向，再在各自扇区内随机偏转。
         const random = level.getRandom()
+        const count = 3 + random.nextInt(3)
+        const sector = Math.PI * 2 / count
         const rotation = random.nextDouble() * Math.PI * 2
-        for (let i = 0; i < 3; i++) {
-            let angle = rotation + i * Math.PI * 2 / 3 + (random.nextDouble() - 0.5) * 1.2
+        for (let i = 0; i < count; i++) {
+            let angle = rotation + (i + (random.nextDouble() - 0.5) * 0.6) * sector
             let speed = 0.19 + random.nextDouble() * 0.23
             let lift = 0.5 + random.nextDouble() * 0.34
             let coin = $Coin.launchSoul(level, target, velocity)
@@ -59,11 +61,10 @@
         const now = player.tickCount
         const combo = previous && now - previous.tick <= comboTicks ? Math.min(maxCombo, previous.combo + 1) : 1
         combos.put(player, { tick: now, combo: combo })
-        const multiplier = 1.5 + (combo - 1) * 0.5
+        const multiplier = 1 + (combo - 1) * 0.4
         fire.begin(bullet, fire.blaze, multiplier, (level, projectile, result, target) => {
             fire.ignite(level, target, 0.5)
         })
         fire.bounce(event, coin, coin.findRedirectTarget(player), combo)
-        player.displayClientMessage(Text.translate(key + 'streak', String(combo), String(multiplier)), true)
     })
 })()

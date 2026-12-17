@@ -1,4 +1,157 @@
 ServerEvents.recipes(event => {
+    // 仅移除模组自带的整枪配方，保留其他来源的同产物配方
+    for (const id of [
+        'irons_artifice:flintlock',
+        'irons_artifice:musket',
+        'irons_artifice:blunderbuss',
+        'irons_artifice:blackpowder_revolver',
+        'irons_artifice:six_shooter',
+        'irons_artifice:arquebus',
+        'irons_artifice:clockwork_rifle'
+    ]) {
+        event.remove({ id: id })
+    }
+
+    //燧发枪
+    C.mechanical_crafting(
+        'irons_artifice:flintlock', 
+        [
+            ' ABB',
+            'CD  '
+        ], 
+        {
+            A: 'create:iron_sheet',
+            B: 'csd:gun_barrel',
+            C: 'csd:gun_stock',
+            D: 'csd:firing_mechanism'
+        }
+    ).id("irons_artifice:flintlock")
+
+    //六发左轮
+    S(
+        'irons_artifice:six_shooter', 
+        [
+            '   ',
+            'EAB',
+            'CD '
+        ], 
+        {
+            'A': 'csd:revolver_cylinder',
+            'B': 'csd:gun_barrel',
+            'C': 'csd:gun_stock',
+            'D': 'csd:firing_mechanism',
+            'E': 'irons_artifice:mechanical_components'
+        }
+    ).id("irons_artifice:six_shooter")
+
+    //黑火药左轮
+    S(
+        'irons_artifice:blackpowder_revolver', 
+        [
+            '   ',
+            'ABC',
+            'DE '
+        ], 
+        {
+            'A': 'irons_artifice:blackpowder',
+            'B': 'csd:revolver_cylinder',
+            'C': 'csd:gun_barrel',
+            'D': 'csd:gun_stock',
+            'E': 'csd:firing_mechanism'
+        }
+    ).id("irons_artifice:blackpowder_revolver")
+
+    //双管雷铳
+    C.mechanical_crafting(
+        'irons_artifice:blunderbuss', 
+        [
+            ' ABCC',
+            'DEBCC'
+        ], 
+        {
+            A: 'irons_artifice:simple_mechanical_components',
+            B: 'create:iron_sheet',
+            C: 'csd:gun_barrel',
+            D: 'csd:gun_stock',
+            E: 'csd:firing_mechanism'
+        }
+    ).id("irons_artifice:blunderbuss")
+
+    //滑膛枪
+    C.mechanical_crafting(
+        'irons_artifice:musket', 
+        [
+            ' ABCCC',
+            'D E   '
+        ], 
+        {
+            A: 'irons_artifice:simple_mechanical_components',
+            B: 'create:iron_sheet',
+            C: 'csd:gun_barrel',
+            D: 'csd:gun_stock',
+            E: 'csd:firing_mechanism'
+        }
+    ).id("irons_artifice:musket")
+
+    //火绳枪
+    C.mechanical_crafting(
+        'irons_artifice:arquebus', 
+        [
+            ' ABCCC',
+            'DE    '
+        ], {
+            A: 'irons_artifice:mechanical_components',
+            B: 'create:iron_sheet',
+            C: 'csd:gun_barrel',
+            D: 'csd:gun_stock',
+            E: 'csd:firing_mechanism'
+        }
+    ).id("irons_artifice:arquebus")
+
+    //发条步枪
+    C.mechanical_crafting(
+        'irons_artifice:clockwork_rifle', 
+        [
+            ' ABCC',
+            'DEF  '
+        ], 
+        {
+            A: 'irons_artifice:clockwork_components',
+            B: 'create:brass_sheet',
+            C: 'csd:gun_barrel',
+            D: 'csd:gun_stock',
+            E: 'minecraft:netherite_ingot',
+            F: 'csd:firing_mechanism'
+        }
+    ).id("irons_artifice:clockwork_rifle")
+
+    // 枪械零件，在车床上选择产物
+    V.turning(['csd:revolver_cylinder'], ['createbigcannons:steel_ingot'], 100)
+        .id('csd:turning/revolver_cylinder')
+    V.turning(['csd:gun_barrel'], ['createbigcannons:steel_ingot'], 100)
+        .id('csd:turning/gun_barrel')
+
+    // 枪托
+    C.cutting('csd:gun_stock', 'create:andesite_casing')
+        .id('csd:cutting/gun_stock')
+
+    // 击发装置
+    const incomplete = 'csd:incomplete_firing_mechanism'
+    C.sequenced_assembly(
+        [
+            CreateItem.of('csd:firing_mechanism',1)
+        ], 
+        '#c:plates/iron', 
+        [
+            C.deploying(incomplete, [incomplete, 'create:precision_mechanism']),
+            C.deploying(incomplete, [incomplete, 'create:brass_sheet']),
+            C.deploying(incomplete, [incomplete, 'simulated:spring'])
+        ]
+    )
+        .transitionalItem(incomplete)
+        .loops(2)
+        .id('csd:sequenced_assembly/firing_mechanism')
+
     // 屎包蛆弹改装件
     event.shaped(
         'csd:poop_bullet', 

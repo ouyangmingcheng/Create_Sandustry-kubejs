@@ -29,11 +29,9 @@ ServerEvents.recipes(event =>{
                 max_charge_rate: 900
             }),
             event.custom({
-                type: 'vintageimprovements:laser_cutting',
+                type: 'createcraftedbeginning:laser_processing',
                 ingredients: [{ item: incomplete }],
-                results: [{ id: incomplete }],
-                energy: 2000,
-                max_charge_rate: 10
+                results: [{ id: incomplete }]
             }),
             C.deploying(incomplete, [incomplete, 'ae2:logic_processor']),
             C.deploying(incomplete, [incomplete, 'ae2:calculation_processor']),
