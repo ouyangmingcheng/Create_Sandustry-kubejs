@@ -1,0 +1,112 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "21cdf61d043b9a7d"
+	group: "0CE127BBB0892A4E"
+	icon: {
+		id: "irons_artifice:six_shooter"
+	}
+	id: "21CDF61D043B9A7D"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "7671DEE340110C45"
+			shape: "placard_square"
+			size: 1.5d
+			tags: ["create"]
+			tasks: [{
+				id: "548EAF9DE63A7EF7"
+				item: { count: 1, id: "irons_artifice:six_shooter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "08623921E4852B99"
+			shape: "placard_square"
+			size: 1.5d
+			tags: ["create"]
+			tasks: [{
+				id: "0EC2FF1C6E9BE775"
+				item: { count: 1, id: "irons_artifice:flintlock" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "44C31150BB4A9ED7"
+			shape: "placard_square"
+			size: 1.5d
+			tags: ["create"]
+			tasks: [{
+				id: "1ECE1A0E6CB89B0B"
+				item: { count: 1, id: "irons_artifice:blackpowder_revolver" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: -3.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "47865A4D4182C9C1"
+			shape: "placard_square"
+			size: 1.5d
+			tags: ["create"]
+			tasks: [{
+				id: "0C37A3FFA4FC3FCC"
+				item: { count: 1, id: "irons_artifice:musket" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "467F828C3A86B0E4"
+			shape: "placard_square"
+			size: 1.5d
+			tags: ["create"]
+			tasks: [{
+				id: "3AE9DCB3CD7CDB84"
+				item: { count: 1, id: "irons_artifice:arquebus" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4097F47B2228A13B"
+			shape: "placard_square"
+			size: 1.5d
+			tags: ["create"]
+			tasks: [{
+				id: "64DBCDAB2AE5D75D"
+				item: { count: 1, id: "irons_artifice:clockwork_rifle" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 0.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5E74A5B27F3E7783"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "432DFE51046A570C"
+				item: { count: 1, id: "irons_artifice:bullet" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+	]
+}

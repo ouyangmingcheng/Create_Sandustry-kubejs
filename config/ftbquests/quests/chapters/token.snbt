@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "token"
-	group: "5CCE5E3F311FA5B8"
+	group: "66A41F5A854CCE0C"
 	icon: {
 		id: "csd:seekdeep"
 	}
 	id: "2FEDF79A7B46C8FC"
 	images: [ ]
-	order_index: 2
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{

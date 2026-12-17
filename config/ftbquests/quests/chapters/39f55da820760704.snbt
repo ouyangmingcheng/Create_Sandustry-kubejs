@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "39f55da820760704"
 	group: "4243E9FACDE3B91E"
+	icon: {
+		id: "createsandustry:moonhop"
+	}
 	id: "39F55DA820760704"
 	images: [ ]
 	order_index: 4

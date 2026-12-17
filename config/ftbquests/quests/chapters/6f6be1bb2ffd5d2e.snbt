@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "6f6be1bb2ffd5d2e"
-	group: "61E2BD36CDE0E3FD"
+	group: "66A41F5A854CCE0C"
 	icon: {
 		id: "create_biotech:bionic_mechanism"
 	}
 	id: "6F6BE1BB2FFD5D2E"
 	images: [ ]
-	order_index: 0
+	order_index: 3
 	quest_links: [
 		{
 			id: "52446629E474D4AF"

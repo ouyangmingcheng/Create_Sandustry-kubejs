@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "707cee21ca74a4bf"
-	group: "5CCE5E3F311FA5B8"
+	group: "66A41F5A854CCE0C"
 	icon: {
 		id: "poopsky:golden_poop"
 	}
 	id: "707CEE21CA74A4BF"
 	images: [ ]
-	order_index: 0
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
