@@ -1,3 +1,6 @@
+//配方全局缩写加自动补齐
+
+
 // priority: 100
 
 /** @typedef {import('@package/dev/latvian/mods/kubejs/recipe').$RecipesKubeEvent} CsdRecipeEvent */
